@@ -1,0 +1,103 @@
+{
+  "level": "B2",
+  "part": 2,
+  "title": "Idioms & Expressions",
+  "desc": "Proverbs, idioms, everyday expressions and vivid words",
+  "lessons": [
+    {
+      "id": "b2-p2-l1",
+      "title": "Proverbs 1",
+      "icon": "📜",
+      "words": [
+        {"vi":"ăn quả nhớ kẻ trồng cây","en":"when eating fruit, remember who planted the tree (be grateful)","pron":"an kwah nyer keh chohng kay","ex":{"vi":"Ông bà dạy con cháu: ăn quả nhớ kẻ trồng cây.","en":"Grandparents teach: when eating fruit, remember who planted the tree."}},
+        {"vi":"uống nước nhớ nguồn","en":"when drinking water, remember its source (gratitude to one's roots)","pron":"oo-uhng neu-uhk nyer ngoo-uhn","ex":{"vi":"Người Việt luôn nhắc nhau uống nước nhớ nguồn.","en":"Vietnamese people remind each other to remember their roots."}},
+        {"vi":"có công mài sắt, có ngày nên kim","en":"grind iron long enough and it becomes a needle (practice pays off)","pron":"kaw kohng mai sat kaw ngai nayn keem","ex":{"vi":"Cứ cố lên, có công mài sắt, có ngày nên kim.","en":"Keep going: practice pays off."}},
+        {"vi":"nước chảy đá mòn","en":"flowing water wears down stone (persistence wins)","pron":"neu-uhk chai dah mawn","ex":{"vi":"Học mỗi ngày một chút, nước chảy đá mòn.","en":"Study a little every day: persistence wins."}},
+        {"vi":"đi một ngày đàng, học một sàng khôn","en":"travel one day, learn a basketful of wisdom","pron":"dee moht ngai dahng hawk moht sahng khohn","ex":{"vi":"Ông tôi hay nói: đi một ngày đàng, học một sàng khôn.","en":"My grandfather often says: travel broadens the mind."}},
+        {"vi":"tốt gỗ hơn tốt nước sơn","en":"good wood beats good paint (substance over looks)","pron":"toht goh hern toht neu-uhk sern","ex":{"vi":"Chọn bạn thì nhớ tốt gỗ hơn tốt nước sơn.","en":"When choosing friends, remember substance matters more than looks."}},
+        {"vi":"một con ngựa đau, cả tàu bỏ cỏ","en":"one horse is sick, the whole stable stops eating (solidarity)","pron":"moht kawn ngeu-uh dow kah tow baw kaw","ex":{"vi":"Cả lớp lo cho bạn ốm, đúng là một con ngựa đau, cả tàu bỏ cỏ.","en":"The whole class worried about the sick friend: true solidarity."}},
+        {"vi":"lá lành đùm lá rách","en":"the whole leaf wraps the torn leaf (help those in need)","pron":"lah laing doom lah zaik","ex":{"vi":"Mọi người góp tiền giúp vùng lũ, lá lành đùm lá rách.","en":"Everyone donated to the flood area, helping those in need."}},
+        {"vi":"thương người như thể thương thân","en":"love others as you love yourself","pron":"theu-uhng ngeu-ee nyeu thay theu-uhng thuhn","ex":{"vi":"Mẹ dạy tôi thương người như thể thương thân.","en":"My mother taught me to love others as myself."}},
+        {"vi":"học thầy không tày học bạn","en":"learning from friends is as good as learning from teachers","pron":"hawk thay khohng tai hawk bahn","ex":{"vi":"Học thầy không tày học bạn, nên hãy học nhóm.","en":"You learn as much from friends as from teachers, so study in groups."}},
+        {"vi":"ăn cây nào rào cây ấy","en":"fence the tree you eat from (be loyal)","pron":"an kay now zow kay ay","ex":{"vi":"Anh ấy rất trung thành, ăn cây nào rào cây ấy.","en":"He is very loyal to those who support him."}},
+        {"vi":"trăm nghe không bằng một thấy","en":"hearing a hundred times is not as good as seeing once","pron":"cham ngeh khohng bang moht thay","ex":{"vi":"Trăm nghe không bằng một thấy, bạn nên đến Hạ Long.","en":"Seeing is believing; you should go to Ha Long."}}
+      ]
+    },
+    {
+      "id": "b2-p2-l2",
+      "title": "Proverbs 2",
+      "icon": "🐸",
+      "words": [
+        {"vi":"gần mực thì đen, gần đèn thì sáng","en":"near ink you get black, near a lamp you get bright (you become like your company)","pron":"guhn meuk thee den guhn den thee sahng","ex":{"vi":"Chọn bạn mà chơi, gần mực thì đen, gần đèn thì sáng.","en":"Choose your friends well: you become like your company."}},
+        {"vi":"cha nào con nấy","en":"like father, like son","pron":"chah now kawn nay","ex":{"vi":"Hai bố con đều thích bóng đá, đúng là cha nào con nấy.","en":"Father and son both love football: like father, like son."}},
+        {"vi":"tai vách mạch rừng","en":"walls have ears","pron":"tai vaik maik zeung","ex":{"vi":"Nói nhỏ thôi, tai vách mạch rừng.","en":"Speak quietly, walls have ears."}},
+        {"vi":"ếch ngồi đáy giếng","en":"a frog sitting at the bottom of a well (narrow-minded)","pron":"ayk ngoy dai zee-uhng","ex":{"vi":"Đừng như ếch ngồi đáy giếng, hãy đi nhiều nơi.","en":"Don't be narrow-minded, go to many places."}},
+        {"vi":"nước đến chân mới nhảy","en":"only jump when the water reaches your feet (leave things to the last minute)","pron":"neu-uhk dayn chuhn mer-ee nyai","ex":{"vi":"Mai thi rồi mới học, đúng là nước đến chân mới nhảy.","en":"Studying only the day before the exam: leaving it to the last minute."}},
+        {"vi":"đầu voi đuôi chuột","en":"elephant's head, mouse's tail (great start, weak finish)","pron":"doh voy doo-oy choo-uht","ex":{"vi":"Kế hoạch này đầu voi đuôi chuột.","en":"This plan started big and fizzled out."}},
+        {"vi":"mất bò mới lo làm chuồng","en":"build the barn only after losing the cow (too late)","pron":"muht baw mer-ee law lahm choo-uhng","ex":{"vi":"Đừng để mất bò mới lo làm chuồng.","en":"Don't wait until it's too late."}},
+        {"vi":"được voi đòi tiên","en":"given an elephant, ask for a fairy (never satisfied)","pron":"deu-uhk voy doy tee-uhn","ex":{"vi":"Đã được tăng lương còn đòi thêm, đúng là được voi đòi tiên.","en":"Got a raise and still wants more: never satisfied."}},
+        {"vi":"vỏ quýt dày có móng tay nhọn","en":"thick tangerine peel meets a sharp fingernail (there's always someone tougher)","pron":"vaw kweet zai kaw mawng tai nyawn","ex":{"vi":"Anh ta gian nhưng vỏ quýt dày có móng tay nhọn.","en":"He's cunning, but there's always someone tougher."}},
+        {"vi":"nói có sách, mách có chứng","en":"speak with books, report with evidence (back up your claims)","pron":"noy kaw saik maik kaw cheung","ex":{"vi":"Muốn người ta tin thì phải nói có sách, mách có chứng.","en":"If you want people to believe you, back up your claims."}},
+        {"vi":"tiền nào của nấy","en":"you get what you pay for","pron":"tee-uhn now koo-uh nay","ex":{"vi":"Đồ rẻ hỏng nhanh, tiền nào của nấy.","en":"Cheap things break quickly: you get what you pay for."}},
+        {"vi":"vạn sự khởi đầu nan","en":"every beginning is hard","pron":"vahn seu kher-ee doh nahn","ex":{"vi":"Đừng nản, vạn sự khởi đầu nan.","en":"Don't give up, every beginning is hard."}}
+      ]
+    },
+    {
+      "id": "b2-p2-l3",
+      "title": "Idioms",
+      "icon": "🌄",
+      "words": [
+        {"vi":"đồng cam cộng khổ","en":"to share joys and hardships","pron":"dohng kahm kohng khoh","ex":{"vi":"Hai vợ chồng đồng cam cộng khổ suốt bao năm.","en":"The couple shared joys and hardships for many years."}},
+        {"vi":"chân cứng đá mềm","en":"strong legs, soft stones (have a safe journey)","pron":"chuhn keung dah maym","ex":{"vi":"Chúc anh lên đường chân cứng đá mềm.","en":"Have a safe journey."}},
+        {"vi":"ba chân bốn cẳng","en":"in a great hurry (lit. three legs, four limbs)","pron":"bah chuhn bohn kang","ex":{"vi":"Nghe tin, anh ấy ba chân bốn cẳng chạy về nhà.","en":"Hearing the news, he rushed home."}},
+        {"vi":"mẹ tròn con vuông","en":"mother and baby both safe and well (after a birth)","pron":"meh chawn kawn voo-uhng","ex":{"vi":"Chúc chị mẹ tròn con vuông.","en":"Wishing you a safe delivery."}},
+        {"vi":"bằng mặt không bằng lòng","en":"agreeing on the surface but not at heart","pron":"bang mat khohng bang lawng","ex":{"vi":"Họ bằng mặt không bằng lòng với nhau.","en":"They get along on the surface but not at heart."}},
+        {"vi":"dở khóc dở cười","en":"not knowing whether to laugh or cry","pron":"zer khawk zer keu-ee","ex":{"vi":"Chuyện này thật dở khóc dở cười.","en":"This situation makes you not know whether to laugh or cry."}},
+        {"vi":"lực bất tòng tâm","en":"the spirit is willing but the strength is lacking","pron":"leuk buht tawng tuhm","ex":{"vi":"Tôi muốn giúp nhưng lực bất tòng tâm.","en":"I want to help but I'm unable to."}},
+        {"vi":"an cư lạc nghiệp","en":"settle down and prosper in one's work","pron":"ahn keu lahk ngee-uhp","ex":{"vi":"Ai cũng mong an cư lạc nghiệp.","en":"Everyone hopes to settle down and prosper."}},
+        {"vi":"một nắng hai sương","en":"toiling from dawn to dusk (lit. one sun, two dews)","pron":"moht nang hai seu-uhng","ex":{"vi":"Bố mẹ tôi một nắng hai sương trên đồng ruộng.","en":"My parents toiled from dawn to dusk in the fields."}},
+        {"vi":"trên đe dưới búa","en":"between the anvil and the hammer (caught between two sides)","pron":"chayn deh zeu-ee boo-uh","ex":{"vi":"Tôi đang ở thế trên đe dưới búa.","en":"I'm caught between a rock and a hard place."}},
+        {"vi":"chậm mà chắc","en":"slow but sure","pron":"chuhm mah chak","ex":{"vi":"Học ngoại ngữ nên chậm mà chắc.","en":"Language learning should be slow but sure."}},
+        {"vi":"ăn nên làm ra","en":"to do good business; to prosper","pron":"an nayn lahm zah","ex":{"vi":"Chúc anh chị năm mới ăn nên làm ra.","en":"Wishing you a prosperous new year."}}
+      ]
+    },
+    {
+      "id": "b2-p2-l4",
+      "title": "Everyday Expressions",
+      "icon": "😮",
+      "words": [
+        {"vi":"trời ơi","en":"oh my god!; oh dear!","pron":"cher-ee er-ee","ex":{"vi":"Trời ơi, đẹp quá!","en":"Oh my, how beautiful!"}},
+        {"vi":"thôi chết","en":"oh no!","pron":"thoy chayt","ex":{"vi":"Thôi chết, tôi quên chìa khóa rồi!","en":"Oh no, I forgot my keys!"}},
+        {"vi":"thế à","en":"really?; is that so?","pron":"thay ah","ex":{"vi":"Thế à? Tôi không biết đấy.","en":"Really? I didn't know that."}},
+        {"vi":"đúng rồi","en":"that's right","pron":"doong zoy","ex":{"vi":"Đúng rồi, bạn nói đúng.","en":"That's right, you're correct."}},
+        {"vi":"tuyệt vời","en":"wonderful; excellent","pron":"twee-uht ver-ee","ex":{"vi":"Chuyến đi thật tuyệt vời!","en":"The trip was wonderful!"}},
+        {"vi":"kệ","en":"never mind; let it be","pron":"kay","ex":{"vi":"Kệ nó, đừng lo.","en":"Never mind it, don't worry."}},
+        {"vi":"ừ","en":"yeah (informal yes)","pron":"eu","ex":{"vi":"Ừ, mai gặp nhé.","en":"Yeah, see you tomorrow."},"note":"Only with friends or younger people."},
+        {"vi":"nhé","en":"(friendly particle: okay?)","pron":"nyeh","ex":{"vi":"Mai gặp nhé!","en":"See you tomorrow, okay?"}},
+        {"vi":"nhỉ","en":"(particle: isn't it?, right?)","pron":"nee","ex":{"vi":"Hôm nay đẹp trời nhỉ?","en":"Nice weather today, isn't it?"}},
+        {"vi":"chứ","en":"(particle: of course; surely)","pron":"cheu","ex":{"vi":"Đi chứ, sao lại không?","en":"Of course I'll go, why not?"}},
+        {"vi":"thế nào","en":"how; what is it like","pron":"thay now","ex":{"vi":"Món này thế nào?","en":"How is this dish?"}},
+        {"vi":"không sao đâu","en":"it's nothing; no worries","pron":"khohng sow doh","ex":{"vi":"Không sao đâu, đừng lo.","en":"It's nothing, don't worry."}}
+      ]
+    },
+    {
+      "id": "b2-p2-l5",
+      "title": "Vivid Words",
+      "icon": "✨",
+      "words": [
+        {"vi":"xinh xắn","en":"pretty; cute","pron":"sing san","ex":{"vi":"Cô bé rất xinh xắn.","en":"The little girl is very pretty."}},
+        {"vi":"lung linh","en":"shimmering; sparkling (lights)","pron":"loong ling","ex":{"vi":"Phố cổ lung linh ánh đèn lồng.","en":"The old town shimmers with lanterns."}},
+        {"vi":"lấp lánh","en":"glittering; twinkling","pron":"luhp laing","ex":{"vi":"Sao lấp lánh trên trời.","en":"Stars twinkle in the sky."}},
+        {"vi":"rực rỡ","en":"brilliant; vibrant (color)","pron":"zeuk zer","ex":{"vi":"Hoa nở rực rỡ.","en":"The flowers bloom brilliantly."}},
+        {"vi":"nho nhỏ","en":"smallish; little","pron":"nyaw nyaw","ex":{"vi":"Tôi có một ước mơ nho nhỏ.","en":"I have a little dream."}},
+        {"vi":"đo đỏ","en":"reddish","pron":"daw daw","ex":{"vi":"Má em bé đo đỏ.","en":"The baby's cheeks are reddish."}},
+        {"vi":"vội vàng","en":"hurried; in a rush","pron":"voy vahng","ex":{"vi":"Đừng vội vàng, cứ từ từ.","en":"Don't rush, take your time."}},
+        {"vi":"từ từ","en":"slowly; gradually","pron":"teu teu","ex":{"vi":"Ăn từ từ thôi.","en":"Eat slowly."}},
+        {"vi":"ầm ĩ","en":"noisy; loud","pron":"uhm ee","ex":{"vi":"Hàng xóm hát karaoke ầm ĩ.","en":"The neighbors are singing karaoke loudly."}},
+        {"vi":"lặng lẽ","en":"quiet; silent","pron":"lang leh","ex":{"vi":"Cô ấy lặng lẽ rời đi.","en":"She quietly left."}},
+        {"vi":"tươi tắn","en":"fresh; radiant","pron":"teu-ee tan","ex":{"vi":"Nụ cười tươi tắn.","en":"A radiant smile."}},
+        {"vi":"mạnh mẽ","en":"strong; powerful","pron":"maing meh","ex":{"vi":"Cô ấy là người phụ nữ mạnh mẽ.","en":"She is a strong woman."}}
+      ]
+    }
+  ]
+}

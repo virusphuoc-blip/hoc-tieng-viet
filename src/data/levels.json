@@ -1,0 +1,8 @@
+{
+  "levels": [
+    { "id": "A1", "title": "Beginner", "desc": "Greetings, numbers, family, food, time, colors and everyday basics", "color": "#22c55e", "test": { "questions": 20, "minutes": 10, "pass": 70 } },
+    { "id": "A2", "title": "Elementary", "desc": "Shopping, getting around, home life, work, health and weather", "color": "#0ea5e9", "test": { "questions": 25, "minutes": 12, "pass": 70 } },
+    { "id": "B1", "title": "Intermediate", "desc": "Opinions, relationships, study, Tết, customs and the environment", "color": "#f59e0b", "test": { "questions": 30, "minutes": 15, "pass": 70 } },
+    { "id": "B2", "title": "Upper Intermediate", "desc": "History, society, formal speech, business, proverbs and idioms", "color": "#ef4444", "test": { "questions": 30, "minutes": 15, "pass": 70 } }
+  ]
+}

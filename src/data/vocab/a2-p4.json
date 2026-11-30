@@ -1,0 +1,160 @@
+{
+  "level": "A2",
+  "part": 4,
+  "title": "Work, Health & Weather",
+  "desc": "Jobs, the office, the body and health, weather and feelings",
+  "lessons": [
+    {
+      "id": "a2-p4-l1",
+      "title": "Jobs 1",
+      "icon": "💼",
+      "words": [
+        {"vi":"công việc","en":"work; job","pron":"kohng vee-uhk","ex":{"vi":"Công việc của bạn thế nào?","en":"How is your work?"}},
+        {"vi":"nghề","en":"occupation; trade","pron":"ngay","ex":{"vi":"Bạn làm nghề gì?","en":"What do you do for a living?"}},
+        {"vi":"giáo viên","en":"teacher","pron":"zow vee-uhn","ex":{"vi":"Mẹ tôi là giáo viên tiểu học.","en":"My mother is a primary school teacher."}},
+        {"vi":"bác sĩ","en":"doctor","pron":"bahk see","ex":{"vi":"Anh trai tôi là bác sĩ.","en":"My older brother is a doctor."}},
+        {"vi":"y tá","en":"nurse","pron":"ee tah","ex":{"vi":"Chị ấy làm y tá ở bệnh viện Bạch Mai.","en":"She works as a nurse at Bach Mai Hospital."}},
+        {"vi":"kỹ sư","en":"engineer","pron":"kee seu","ex":{"vi":"Bố tôi là kỹ sư xây dựng.","en":"My father is a civil engineer."}},
+        {"vi":"nông dân","en":"farmer","pron":"nohng zuhn","ex":{"vi":"Ông bà tôi là nông dân.","en":"My grandparents are farmers."}},
+        {"vi":"công nhân","en":"factory worker","pron":"kohng nyuhn","ex":{"vi":"Anh ấy là công nhân nhà máy.","en":"He is a factory worker."}},
+        {"vi":"nhân viên","en":"employee; staff member","pron":"nyuhn vee-uhn","ex":{"vi":"Tôi là nhân viên văn phòng.","en":"I am an office worker."}},
+        {"vi":"sinh viên","en":"university student","pron":"sing vee-uhn","ex":{"vi":"Em gái tôi là sinh viên năm hai.","en":"My younger sister is a second-year student."}},
+        {"vi":"học sinh","en":"pupil; school student","pron":"hawk sing","ex":{"vi":"Học sinh đang ở trong lớp.","en":"The pupils are in class."}},
+        {"vi":"đầu bếp","en":"chef; cook","pron":"doh bayp","ex":{"vi":"Đầu bếp ở nhà hàng này rất giỏi.","en":"The chef at this restaurant is very good."}}
+      ]
+    },
+    {
+      "id": "a2-p4-l2",
+      "title": "Jobs 2",
+      "icon": "👩‍⚕️",
+      "words": [
+        {"vi":"luật sư","en":"lawyer","pron":"lwuht seu","ex":{"vi":"Chị tôi muốn làm luật sư.","en":"My sister wants to be a lawyer."}},
+        {"vi":"nhà báo","en":"journalist","pron":"nyah bow","ex":{"vi":"Anh ấy là nhà báo.","en":"He is a journalist."}},
+        {"vi":"ca sĩ","en":"singer","pron":"kah see","ex":{"vi":"Cô ấy là ca sĩ nổi tiếng.","en":"She is a famous singer."}},
+        {"vi":"lái xe tắc xi","en":"taxi driver","pron":"lai seh tak see","ex":{"vi":"Chú tôi là lái xe tắc xi.","en":"My uncle is a taxi driver."},"note":"South: \"tài xế tắc xi\"."},
+        {"vi":"cảnh sát","en":"police officer","pron":"kaing saht","ex":{"vi":"Cảnh sát đang điều khiển giao thông.","en":"The police are directing traffic."}},
+        {"vi":"thợ","en":"worker; craftsman","pron":"ther","ex":{"vi":"Thợ sửa xe đang làm việc.","en":"The mechanic is working."}},
+        {"vi":"người bán hàng","en":"shop assistant","pron":"ngeu-ee bahn hahng","ex":{"vi":"Người bán hàng rất nhiệt tình.","en":"The shop assistant is very enthusiastic."}},
+        {"vi":"nội trợ","en":"homemaker","pron":"noy cher","ex":{"vi":"Mẹ tôi là nội trợ.","en":"My mother is a homemaker."}},
+        {"vi":"giám đốc","en":"director; manager","pron":"zahm dohk","ex":{"vi":"Giám đốc đang họp.","en":"The director is in a meeting."}},
+        {"vi":"thư ký","en":"secretary","pron":"theu kee","ex":{"vi":"Thư ký sẽ gọi lại cho anh.","en":"The secretary will call you back."}},
+        {"vi":"lập trình viên","en":"programmer","pron":"luhp ching vee-uhn","ex":{"vi":"Tôi là lập trình viên.","en":"I am a programmer."}},
+        {"vi":"hướng dẫn viên","en":"tour guide","pron":"heu-uhng zuhn vee-uhn","ex":{"vi":"Hướng dẫn viên nói tiếng Anh rất tốt.","en":"The tour guide speaks English very well."}}
+      ]
+    },
+    {
+      "id": "a2-p4-l3",
+      "title": "At the Office",
+      "icon": "🏢",
+      "words": [
+        {"vi":"văn phòng","en":"office","pron":"van fawng","ex":{"vi":"Văn phòng của tôi ở tầng mười.","en":"My office is on the tenth floor."}},
+        {"vi":"công ty","en":"company","pron":"kohng tee","ex":{"vi":"Tôi làm việc cho một công ty du lịch.","en":"I work for a travel company."}},
+        {"vi":"làm việc","en":"to work","pron":"lahm vee-uhk","ex":{"vi":"Tôi làm việc từ thứ hai đến thứ sáu.","en":"I work from Monday to Friday."}},
+        {"vi":"cuộc họp","en":"meeting","pron":"koo-uhk hawp","ex":{"vi":"Cuộc họp bắt đầu lúc chín giờ.","en":"The meeting starts at nine."}},
+        {"vi":"đồng nghiệp","en":"colleague","pron":"dohng ngee-uhp","ex":{"vi":"Đồng nghiệp của tôi rất vui tính.","en":"My colleagues are very cheerful."}},
+        {"vi":"lương","en":"salary","pron":"leu-uhng","ex":{"vi":"Lương ở đây có cao không?","en":"Is the salary high here?"}},
+        {"vi":"thư điện tử","en":"email","pron":"theu dee-uhn teu","ex":{"vi":"Tôi sẽ gửi thư điện tử cho anh.","en":"I'll send you an email."},"note":"Often just \"email\"."},
+        {"vi":"gửi","en":"to send","pron":"geu-ee","ex":{"vi":"Tôi đã gửi hồ sơ rồi.","en":"I have already sent the application."}},
+        {"vi":"nghỉ phép","en":"to take leave","pron":"ngee fep","ex":{"vi":"Tuần sau tôi nghỉ phép.","en":"I'm on leave next week."}},
+        {"vi":"tăng ca","en":"to work overtime","pron":"tang kah","ex":{"vi":"Hôm nay tôi phải tăng ca.","en":"I have to work overtime today."}},
+        {"vi":"xin việc","en":"to apply for a job","pron":"seen vee-uhk","ex":{"vi":"Anh ấy đang xin việc.","en":"He is applying for jobs."}},
+        {"vi":"phỏng vấn","en":"interview","pron":"fawng vuhn","ex":{"vi":"Ngày mai tôi có buổi phỏng vấn.","en":"I have an interview tomorrow."}}
+      ]
+    },
+    {
+      "id": "a2-p4-l4",
+      "title": "Health 1",
+      "icon": "🤒",
+      "words": [
+        {"vi":"ốm","en":"sick; ill","pron":"ohm","ex":{"vi":"Hôm nay tôi bị ốm.","en":"I'm sick today."},"note":"South: \"bệnh\"."},
+        {"vi":"đau","en":"to hurt; painful","pron":"dow","ex":{"vi":"Tôi bị đau đầu.","en":"I have a headache."}},
+        {"vi":"sốt","en":"fever","pron":"soht","ex":{"vi":"Con tôi bị sốt cao.","en":"My child has a high fever."}},
+        {"vi":"ho","en":"to cough","pron":"haw","ex":{"vi":"Tôi bị ho ba ngày rồi.","en":"I've been coughing for three days."}},
+        {"vi":"cảm cúm","en":"flu; cold","pron":"kahm koom","ex":{"vi":"Mùa đông nhiều người bị cảm cúm.","en":"Many people get the flu in winter."}},
+        {"vi":"sổ mũi","en":"runny nose","pron":"soh moo-ee","ex":{"vi":"Tôi bị sổ mũi.","en":"I have a runny nose."}},
+        {"vi":"thuốc","en":"medicine","pron":"thoo-uhk","ex":{"vi":"Uống thuốc sau khi ăn.","en":"Take the medicine after eating."}},
+        {"vi":"khám bệnh","en":"to see a doctor; medical check","pron":"khahm bayng","ex":{"vi":"Tôi đi khám bệnh.","en":"I'm going to see a doctor."}},
+        {"vi":"đơn thuốc","en":"prescription","pron":"dern thoo-uhk","ex":{"vi":"Bác sĩ viết đơn thuốc cho tôi.","en":"The doctor wrote me a prescription."}},
+        {"vi":"dị ứng","en":"allergy; allergic","pron":"zee eung","ex":{"vi":"Tôi bị dị ứng tôm.","en":"I'm allergic to shrimp."}},
+        {"vi":"sức khỏe","en":"health","pron":"seuk khweh","ex":{"vi":"Sức khỏe là quan trọng nhất.","en":"Health is the most important thing."}},
+        {"vi":"khỏi bệnh","en":"to recover","pron":"khoy bayng","ex":{"vi":"Chúc bạn mau khỏi bệnh.","en":"Get well soon."}}
+      ]
+    },
+    {
+      "id": "a2-p4-l5",
+      "title": "Health 2",
+      "icon": "🩺",
+      "words": [
+        {"vi":"bị thương","en":"to be injured","pron":"bee theu-uhng","ex":{"vi":"Anh ấy bị thương ở chân.","en":"He injured his leg."}},
+        {"vi":"gãy","en":"broken (bone)","pron":"gai","ex":{"vi":"Tôi bị gãy tay.","en":"I broke my arm."}},
+        {"vi":"chóng mặt","en":"dizzy","pron":"chawng mat","ex":{"vi":"Tôi thấy chóng mặt.","en":"I feel dizzy."}},
+        {"vi":"buồn nôn","en":"nauseous","pron":"boo-uhn nohn","ex":{"vi":"Tôi hơi buồn nôn.","en":"I feel a little nauseous."}},
+        {"vi":"tiêu chảy","en":"diarrhea","pron":"tee-oo chai","ex":{"vi":"Tôi bị tiêu chảy.","en":"I have diarrhea."}},
+        {"vi":"đau bụng","en":"stomachache","pron":"dow boong","ex":{"vi":"Ăn nhiều quá nên bị đau bụng.","en":"I ate too much and got a stomachache."}},
+        {"vi":"xe cấp cứu","en":"ambulance","pron":"seh kuhp keu-oo","ex":{"vi":"Gọi xe cấp cứu ngay!","en":"Call an ambulance now!"}},
+        {"vi":"nằm viện","en":"to be in hospital","pron":"nam vee-uhn","ex":{"vi":"Bà tôi đang nằm viện.","en":"My grandmother is in hospital."}},
+        {"vi":"tiêm","en":"to inject; injection","pron":"tee-uhm","ex":{"vi":"Bé phải đi tiêm phòng.","en":"The baby has to get vaccinated."},"note":"South: \"chích\"."},
+        {"vi":"khỏe mạnh","en":"healthy; strong","pron":"khweh maing","ex":{"vi":"Ông tôi vẫn khỏe mạnh.","en":"My grandfather is still healthy."}},
+        {"vi":"nghỉ ngơi đầy đủ","en":"to get enough rest","pron":"ngee nger-ee day doo","ex":{"vi":"Bạn cần nghỉ ngơi đầy đủ.","en":"You need to get enough rest."}},
+        {"vi":"bảo hiểm","en":"insurance","pron":"bow hee-uhm","ex":{"vi":"Bạn có bảo hiểm du lịch không?","en":"Do you have travel insurance?"}}
+      ]
+    },
+    {
+      "id": "a2-p4-l6",
+      "title": "Weather 1",
+      "icon": "🌦️",
+      "words": [
+        {"vi":"thời tiết","en":"weather","pron":"ther-ee tee-uht","ex":{"vi":"Thời tiết hôm nay thế nào?","en":"What's the weather like today?"}},
+        {"vi":"mưa","en":"rain; to rain","pron":"meu-uh","ex":{"vi":"Trời đang mưa to.","en":"It's raining heavily."}},
+        {"vi":"nắng","en":"sunny; sunshine","pron":"nang","ex":{"vi":"Hôm nay trời nắng đẹp.","en":"It's nice and sunny today."}},
+        {"vi":"gió","en":"wind","pron":"zaw","ex":{"vi":"Hôm nay gió mạnh.","en":"The wind is strong today."}},
+        {"vi":"mây","en":"cloud","pron":"may","ex":{"vi":"Trời nhiều mây.","en":"It's very cloudy."}},
+        {"vi":"bão","en":"storm; typhoon","pron":"bow","ex":{"vi":"Tuần sau có bão.","en":"There will be a storm next week."}},
+        {"vi":"ấm","en":"warm","pron":"uhm","ex":{"vi":"Mùa xuân ở Hà Nội rất ấm.","en":"Spring in Hanoi is very warm."}},
+        {"vi":"mát","en":"cool","pron":"maht","ex":{"vi":"Buổi tối trời mát.","en":"It's cool in the evening."}},
+        {"vi":"ẩm","en":"humid","pron":"uhm","ex":{"vi":"Mùa hè ở đây rất ẩm.","en":"Summer here is very humid."}},
+        {"vi":"độ","en":"degree","pron":"doh","ex":{"vi":"Hôm nay ba mươi lăm độ.","en":"It's thirty-five degrees today."}},
+        {"vi":"nhiệt độ","en":"temperature","pron":"nee-uht doh","ex":{"vi":"Nhiệt độ giảm mạnh.","en":"The temperature has dropped sharply."}},
+        {"vi":"dự báo thời tiết","en":"weather forecast","pron":"zeu bow ther-ee tee-uht","ex":{"vi":"Dự báo thời tiết nói mai có mưa.","en":"The weather forecast says it will rain tomorrow."}}
+      ]
+    },
+    {
+      "id": "a2-p4-l7",
+      "title": "Weather & Nature",
+      "icon": "🌳",
+      "words": [
+        {"vi":"trời","en":"sky; weather","pron":"cher-ee","ex":{"vi":"Trời xanh quá!","en":"The sky is so blue!"}},
+        {"vi":"mặt trời","en":"the sun","pron":"mat cher-ee","ex":{"vi":"Mặt trời mọc lúc năm giờ sáng.","en":"The sun rises at five a.m."}},
+        {"vi":"mặt trăng","en":"the moon","pron":"mat chang","ex":{"vi":"Đêm nay mặt trăng rất sáng.","en":"The moon is very bright tonight."}},
+        {"vi":"sao","en":"star","pron":"sow","ex":{"vi":"Trên trời có nhiều sao.","en":"There are many stars in the sky."}},
+        {"vi":"sông","en":"river","pron":"sohng","ex":{"vi":"Sông Hồng chảy qua Hà Nội.","en":"The Red River flows through Hanoi."}},
+        {"vi":"rừng","en":"forest","pron":"zeung","ex":{"vi":"Rừng Cúc Phương rất đẹp.","en":"Cuc Phuong Forest is very beautiful."}},
+        {"vi":"hoa","en":"flower","pron":"hwah","ex":{"vi":"Hoa sen là quốc hoa của Việt Nam.","en":"The lotus is Vietnam's national flower."}},
+        {"vi":"lá","en":"leaf","pron":"lah","ex":{"vi":"Mùa thu lá vàng rơi.","en":"In autumn yellow leaves fall."}},
+        {"vi":"ruộng lúa","en":"rice field","pron":"zoo-uhng loo-uh","ex":{"vi":"Ruộng lúa ở Sa Pa rất đẹp.","en":"The rice fields in Sa Pa are beautiful."}},
+        {"vi":"lũ lụt","en":"flood","pron":"loo loot","ex":{"vi":"Miền Trung hay bị lũ lụt.","en":"Central Vietnam often has floods."}},
+        {"vi":"sấm","en":"thunder","pron":"suhm","ex":{"vi":"Tôi nghe tiếng sấm.","en":"I hear thunder."}},
+        {"vi":"cầu vồng","en":"rainbow","pron":"koh vohng","ex":{"vi":"Sau cơn mưa có cầu vồng.","en":"After the rain there's a rainbow."}}
+      ]
+    },
+    {
+      "id": "a2-p4-l8",
+      "title": "Feelings",
+      "icon": "😊",
+      "words": [
+        {"vi":"cảm thấy","en":"to feel","pron":"kahm thay","ex":{"vi":"Hôm nay bạn cảm thấy thế nào?","en":"How do you feel today?"}},
+        {"vi":"vui vẻ","en":"cheerful; happy","pron":"voo-ee veh","ex":{"vi":"Cô ấy luôn vui vẻ.","en":"She is always cheerful."}},
+        {"vi":"buồn","en":"sad","pron":"boo-uhn","ex":{"vi":"Sao bạn buồn thế?","en":"Why are you so sad?"}},
+        {"vi":"tức giận","en":"angry","pron":"teuk zuhn","ex":{"vi":"Anh ấy rất tức giận.","en":"He is very angry."}},
+        {"vi":"sợ","en":"to be afraid","pron":"ser","ex":{"vi":"Tôi sợ chó.","en":"I'm afraid of dogs."}},
+        {"vi":"lo lắng","en":"worried","pron":"law lang","ex":{"vi":"Đừng lo lắng quá.","en":"Don't worry too much."}},
+        {"vi":"ngạc nhiên","en":"surprised","pron":"ngahk nee-uhn","ex":{"vi":"Tôi rất ngạc nhiên.","en":"I'm very surprised."}},
+        {"vi":"hạnh phúc","en":"happy (deeply)","pron":"haing fook","ex":{"vi":"Gia đình tôi rất hạnh phúc.","en":"My family is very happy."}},
+        {"vi":"chán","en":"bored","pron":"chahn","ex":{"vi":"Ở nhà mãi chán quá.","en":"Staying at home all the time is so boring."}},
+        {"vi":"nhớ","en":"to miss; to remember","pron":"nyer","ex":{"vi":"Tôi nhớ nhà.","en":"I miss home."}},
+        {"vi":"xấu hổ","en":"embarrassed; shy","pron":"soh hoh","ex":{"vi":"Em bé xấu hổ quá.","en":"The little one is so shy."}},
+        {"vi":"hài lòng","en":"satisfied","pron":"hai lawng","ex":{"vi":"Tôi rất hài lòng với khách sạn này.","en":"I'm very satisfied with this hotel."}}
+      ]
+    }
+  ]
+}

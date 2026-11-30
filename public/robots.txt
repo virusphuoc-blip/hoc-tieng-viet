@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hoc-tieng-viet.vercel.app/sitemap.xml

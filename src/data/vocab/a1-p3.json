@@ -1,0 +1,141 @@
+{
+  "level": "A1",
+  "part": 3,
+  "title": "Time & Colors",
+  "desc": "Time of day, the clock, days, months, seasons, colors and the body",
+  "lessons": [
+    {
+      "id": "a1-p3-l1",
+      "title": "Time of Day",
+      "icon": "🌅",
+      "words": [
+        {"vi":"hôm nay","en":"today","pron":"hohm nai","ex":{"vi":"Hôm nay trời đẹp.","en":"The weather is nice today."}},
+        {"vi":"ngày mai","en":"tomorrow","pron":"ngai mai","ex":{"vi":"Ngày mai tôi đi làm.","en":"Tomorrow I go to work."}},
+        {"vi":"hôm qua","en":"yesterday","pron":"hohm kwah","ex":{"vi":"Hôm qua tôi ở nhà.","en":"Yesterday I stayed home."}},
+        {"vi":"buổi sáng","en":"morning","pron":"boo-oy sahng","ex":{"vi":"Buổi sáng tôi uống cà phê.","en":"In the morning I drink coffee."}},
+        {"vi":"buổi trưa","en":"noon","pron":"boo-oy cheu-uh","ex":{"vi":"Buổi trưa tôi ngủ một chút.","en":"At noon I nap a little."}},
+        {"vi":"buổi chiều","en":"afternoon","pron":"boo-oy chee-oo","ex":{"vi":"Buổi chiều tôi đi bơi.","en":"In the afternoon I go swimming."}},
+        {"vi":"buổi tối","en":"evening","pron":"boo-oy toy","ex":{"vi":"Buổi tối tôi xem phim.","en":"In the evening I watch films."}},
+        {"vi":"đêm","en":"night","pron":"daym","ex":{"vi":"Đêm qua tôi ngủ không ngon.","en":"Last night I didn't sleep well."}},
+        {"vi":"bây giờ","en":"now","pron":"bay zer","ex":{"vi":"Bây giờ là mấy giờ?","en":"What time is it now?"}},
+        {"vi":"sớm","en":"early","pron":"serm","ex":{"vi":"Tôi dậy sớm.","en":"I get up early."}},
+        {"vi":"muộn","en":"late","pron":"moo-uhn","ex":{"vi":"Đừng về muộn nhé.","en":"Don't come home late."},"note":"South: \"trễ\"."},
+        {"vi":"ngày","en":"day","pron":"ngai","ex":{"vi":"Một ngày có hai mươi bốn giờ.","en":"A day has twenty-four hours."}}
+      ]
+    },
+    {
+      "id": "a1-p3-l2",
+      "title": "The Clock",
+      "icon": "⏰",
+      "words": [
+        {"vi":"giờ","en":"hour; o'clock","pron":"zer","ex":{"vi":"Tôi làm việc tám giờ một ngày.","en":"I work eight hours a day."}},
+        {"vi":"phút","en":"minute","pron":"foot","ex":{"vi":"Đợi tôi năm phút.","en":"Wait for me five minutes."}},
+        {"vi":"giây","en":"second","pron":"zay","ex":{"vi":"Một phút có sáu mươi giây.","en":"A minute has sixty seconds."}},
+        {"vi":"rưỡi","en":"and a half","pron":"zeu-ee","ex":{"vi":"Bây giờ là bảy giờ rưỡi.","en":"It's half past seven."}},
+        {"vi":"kém","en":"to (before the hour); less","pron":"kem","ex":{"vi":"Bây giờ là tám giờ kém mười.","en":"It's ten to eight."},"note":"South usually says \"bảy giờ năm mươi\"."},
+        {"vi":"đúng","en":"exactly; correct","pron":"doong","ex":{"vi":"Chúng ta gặp nhau lúc chín giờ đúng.","en":"Let's meet at nine sharp."}},
+        {"vi":"lúc","en":"at (a time)","pron":"look","ex":{"vi":"Tôi ăn sáng lúc bảy giờ.","en":"I have breakfast at seven."}},
+        {"vi":"đồng hồ","en":"clock; watch","pron":"dohng hoh","ex":{"vi":"Đồng hồ của tôi chạy chậm.","en":"My watch is slow."}},
+        {"vi":"tiếng","en":"hour (duration); language; sound","pron":"tee-uhng","ex":{"vi":"Tôi học hai tiếng mỗi ngày.","en":"I study two hours a day."}},
+        {"vi":"khi nào","en":"when","pron":"khee now","ex":{"vi":"Khi nào bạn về nước?","en":"When do you go back to your country?"}},
+        {"vi":"mấy giờ","en":"what time","pron":"may zer","ex":{"vi":"Mấy giờ bạn đi làm?","en":"What time do you go to work?"}},
+        {"vi":"thời gian","en":"time","pron":"ther-ee zahn","ex":{"vi":"Tôi không có thời gian.","en":"I don't have time."}}
+      ]
+    },
+    {
+      "id": "a1-p3-l3",
+      "title": "Days of the Week",
+      "icon": "📅",
+      "words": [
+        {"vi":"thứ hai","en":"Monday","pron":"theu hai","ex":{"vi":"Thứ hai tôi có lớp tiếng Việt.","en":"On Monday I have Vietnamese class."}},
+        {"vi":"thứ ba","en":"Tuesday","pron":"theu bah","ex":{"vi":"Thứ ba này bạn rảnh không?","en":"Are you free this Tuesday?"}},
+        {"vi":"thứ tư","en":"Wednesday","pron":"theu teu","ex":{"vi":"Thứ tư chúng ta họp.","en":"We have a meeting on Wednesday."}},
+        {"vi":"thứ năm","en":"Thursday","pron":"theu nam","ex":{"vi":"Thứ năm tôi đi bơi.","en":"On Thursday I go swimming."}},
+        {"vi":"thứ sáu","en":"Friday","pron":"theu sow","ex":{"vi":"Thứ sáu tôi về sớm.","en":"On Friday I go home early."}},
+        {"vi":"thứ bảy","en":"Saturday","pron":"theu bai","ex":{"vi":"Thứ bảy chúng ta đi chơi nhé.","en":"Let's go out on Saturday."}},
+        {"vi":"chủ nhật","en":"Sunday","pron":"choo nyuht","ex":{"vi":"Chủ nhật tôi nghỉ.","en":"I rest on Sunday."}},
+        {"vi":"tuần","en":"week","pron":"twuhn","ex":{"vi":"Tuần này tôi rất bận.","en":"This week I'm very busy."}},
+        {"vi":"cuối tuần","en":"weekend","pron":"koo-oy twuhn","ex":{"vi":"Cuối tuần bạn làm gì?","en":"What do you do on the weekend?"}},
+        {"vi":"tuần sau","en":"next week","pron":"twuhn sow","ex":{"vi":"Tuần sau tôi đi Huế.","en":"Next week I go to Hue."}},
+        {"vi":"tuần trước","en":"last week","pron":"twuhn cheu-uhk","ex":{"vi":"Tuần trước tôi bị ốm.","en":"Last week I was sick."}},
+        {"vi":"thứ mấy","en":"what day (of the week)","pron":"theu may","ex":{"vi":"Hôm nay là thứ mấy?","en":"What day is it today?"}}
+      ]
+    },
+    {
+      "id": "a1-p3-l4",
+      "title": "Months & Dates",
+      "icon": "🗓️",
+      "words": [
+        {"vi":"tháng","en":"month","pron":"thahng","ex":{"vi":"Một năm có mười hai tháng.","en":"A year has twelve months."}},
+        {"vi":"tháng một","en":"January","pron":"thahng moht","ex":{"vi":"Tháng một ở Hà Nội rất lạnh.","en":"January in Hanoi is very cold."},"note":"The first lunar month is \"tháng giêng\"."},
+        {"vi":"tháng hai","en":"February","pron":"thahng hai","ex":{"vi":"Tháng hai có hai mươi tám ngày.","en":"February has twenty-eight days."}},
+        {"vi":"tháng tư","en":"April","pron":"thahng teu","ex":{"vi":"Tôi sinh vào tháng tư.","en":"I was born in April."},"note":"Say \"tư\", not \"bốn\"."},
+        {"vi":"tháng chín","en":"September","pron":"thahng cheen","ex":{"vi":"Học sinh đi học vào tháng chín.","en":"Students start school in September."}},
+        {"vi":"tháng mười hai","en":"December","pron":"thahng meu-ee hai","ex":{"vi":"Tháng mười hai có lễ Giáng sinh.","en":"December has Christmas."}},
+        {"vi":"ngày mấy","en":"what date","pron":"ngai may","ex":{"vi":"Hôm nay là ngày mấy?","en":"What's the date today?"}},
+        {"vi":"năm nay","en":"this year","pron":"nam nai","ex":{"vi":"Năm nay tôi hai mươi lăm tuổi.","en":"This year I'm twenty-five."}},
+        {"vi":"năm ngoái","en":"last year","pron":"nam ngwai","ex":{"vi":"Năm ngoái tôi đến Việt Nam.","en":"Last year I came to Vietnam."}},
+        {"vi":"năm sau","en":"next year","pron":"nam sow","ex":{"vi":"Năm sau tôi sẽ đi Sài Gòn.","en":"Next year I will go to Saigon."}},
+        {"vi":"tháng sau","en":"next month","pron":"thahng sow","ex":{"vi":"Tháng sau tôi chuyển nhà.","en":"Next month I'm moving house."}},
+        {"vi":"lịch","en":"calendar","pron":"lik","ex":{"vi":"Tôi xem lịch để biết ngày Tết.","en":"I check the calendar to find the date of Tet."}}
+      ]
+    },
+    {
+      "id": "a1-p3-l5",
+      "title": "Seasons & How Often",
+      "icon": "🍂",
+      "words": [
+        {"vi":"mùa","en":"season","pron":"moo-uh","ex":{"vi":"Bạn thích mùa nào nhất?","en":"Which season do you like most?"}},
+        {"vi":"mùa xuân","en":"spring","pron":"moo-uh swuhn","ex":{"vi":"Mùa xuân có Tết.","en":"Spring has Tet."}},
+        {"vi":"mùa hè","en":"summer","pron":"moo-uh heh","ex":{"vi":"Mùa hè ở Hà Nội rất nóng.","en":"Summer in Hanoi is very hot."},"note":"Also \"mùa hạ\" (more formal)."},
+        {"vi":"mùa thu","en":"autumn","pron":"moo-uh thoo","ex":{"vi":"Mùa thu Hà Nội rất đẹp.","en":"Hanoi in autumn is very beautiful."}},
+        {"vi":"mùa đông","en":"winter","pron":"moo-uh dohng","ex":{"vi":"Mùa đông ở miền Nam không lạnh.","en":"Winter in the South is not cold."}},
+        {"vi":"luôn luôn","en":"always","pron":"loo-uhn loo-uhn","ex":{"vi":"Cô ấy luôn luôn đúng giờ.","en":"She is always on time."}},
+        {"vi":"thường","en":"usually","pron":"theu-uhng","ex":{"vi":"Tôi thường đi làm bằng xe máy.","en":"I usually go to work by motorbike."}},
+        {"vi":"đôi khi","en":"sometimes","pron":"doy khee","ex":{"vi":"Đôi khi tôi nấu ăn ở nhà.","en":"Sometimes I cook at home."}},
+        {"vi":"ít khi","en":"rarely","pron":"eet khee","ex":{"vi":"Tôi ít khi uống rượu.","en":"I rarely drink alcohol."}},
+        {"vi":"không bao giờ","en":"never","pron":"khohng bow zer","ex":{"vi":"Tôi không bao giờ hút thuốc.","en":"I never smoke."}},
+        {"vi":"mỗi ngày","en":"every day","pron":"moy ngai","ex":{"vi":"Tôi chạy bộ mỗi ngày.","en":"I go jogging every day."}},
+        {"vi":"bao lâu","en":"how long","pron":"bow loh","ex":{"vi":"Bạn học tiếng Việt bao lâu rồi?","en":"How long have you been studying Vietnamese?"}}
+      ]
+    },
+    {
+      "id": "a1-p3-l6",
+      "title": "Colors",
+      "icon": "🎨",
+      "words": [
+        {"vi":"màu","en":"color","pron":"mow","ex":{"vi":"Bạn thích màu gì?","en":"What color do you like?"}},
+        {"vi":"đỏ","en":"red","pron":"daw","ex":{"vi":"Cờ Việt Nam màu đỏ.","en":"The Vietnamese flag is red."}},
+        {"vi":"vàng","en":"yellow; gold","pron":"vahng","ex":{"vi":"Ngôi sao trên cờ màu vàng.","en":"The star on the flag is yellow."}},
+        {"vi":"xanh lá cây","en":"green","pron":"saing lah kay","ex":{"vi":"Tôi mua một cái áo xanh lá cây.","en":"I bought a green shirt."}},
+        {"vi":"xanh dương","en":"blue","pron":"saing zeu-uhng","ex":{"vi":"Bầu trời màu xanh dương.","en":"The sky is blue."},"note":"\"xanh\" alone can mean blue or green; North also says \"xanh da trời\"."},
+        {"vi":"trắng","en":"white","pron":"chang","ex":{"vi":"Áo dài trắng rất đẹp.","en":"The white ao dai is very beautiful."}},
+        {"vi":"đen","en":"black","pron":"den","ex":{"vi":"Tôi thích cà phê đen.","en":"I like black coffee."}},
+        {"vi":"nâu","en":"brown","pron":"noh","ex":{"vi":"Con chó nhà tôi màu nâu.","en":"Our dog is brown."}},
+        {"vi":"hồng","en":"pink; rose","pron":"hohng","ex":{"vi":"Cô ấy thích màu hồng.","en":"She likes pink."}},
+        {"vi":"tím","en":"purple","pron":"teem","ex":{"vi":"Hoa này màu tím.","en":"This flower is purple."}},
+        {"vi":"màu cam","en":"orange (color)","pron":"mow kahm","ex":{"vi":"Áo của anh ấy màu cam.","en":"His shirt is orange."}},
+        {"vi":"xám","en":"grey","pron":"sahm","ex":{"vi":"Trời hôm nay màu xám.","en":"The sky is grey today."}}
+      ]
+    },
+    {
+      "id": "a1-p3-l7",
+      "title": "The Body",
+      "icon": "🧍",
+      "words": [
+        {"vi":"đầu","en":"head","pron":"doh","ex":{"vi":"Tôi bị đau đầu.","en":"I have a headache."}},
+        {"vi":"mắt","en":"eye","pron":"mat","ex":{"vi":"Cô ấy có đôi mắt đẹp.","en":"She has beautiful eyes."}},
+        {"vi":"mũi","en":"nose","pron":"moo-ee","ex":{"vi":"Tôi bị sổ mũi.","en":"I have a runny nose."}},
+        {"vi":"miệng","en":"mouth","pron":"mee-uhng","ex":{"vi":"Mở miệng ra nào.","en":"Open your mouth."}},
+        {"vi":"tai","en":"ear","pron":"tai","ex":{"vi":"Tai tôi hơi đau.","en":"My ear hurts a little."}},
+        {"vi":"tay","en":"hand; arm","pron":"tai","ex":{"vi":"Rửa tay trước khi ăn.","en":"Wash your hands before eating."}},
+        {"vi":"chân","en":"leg; foot","pron":"chuhn","ex":{"vi":"Chân tôi mỏi quá.","en":"My legs are so tired."}},
+        {"vi":"tóc","en":"hair","pron":"tawk","ex":{"vi":"Tóc cô ấy rất dài.","en":"Her hair is very long."}},
+        {"vi":"răng","en":"tooth","pron":"zang","ex":{"vi":"Đánh răng hai lần mỗi ngày.","en":"Brush your teeth twice a day."}},
+        {"vi":"bụng","en":"belly; stomach","pron":"boong","ex":{"vi":"Tôi bị đau bụng.","en":"I have a stomachache."}},
+        {"vi":"lưng","en":"back","pron":"leung","ex":{"vi":"Lưng tôi đau quá.","en":"My back really hurts."}},
+        {"vi":"mặt","en":"face","pron":"mat","ex":{"vi":"Rửa mặt bằng nước lạnh.","en":"Wash your face with cold water."}}
+      ]
+    }
+  ]
+}

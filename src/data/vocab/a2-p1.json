@@ -1,0 +1,160 @@
+{
+  "level": "A2",
+  "part": 1,
+  "title": "Shopping & Money",
+  "desc": "Shops, prices, sizes, money and the market",
+  "lessons": [
+    {
+      "id": "a2-p1-l1",
+      "title": "Shopping 1",
+      "icon": "🛍️",
+      "words": [
+        {"vi":"bao nhiêu tiền","en":"how much (money)","pron":"bow nee-oo tee-uhn","ex":{"vi":"Cái này bao nhiêu tiền?","en":"How much is this?"}},
+        {"vi":"giá","en":"price; to cost","pron":"zah","ex":{"vi":"Giá cái áo này là hai trăm nghìn.","en":"The price of this shirt is two hundred thousand."}},
+        {"vi":"mặc cả","en":"to bargain","pron":"mak kah","ex":{"vi":"Ở chợ bạn nên mặc cả.","en":"At the market you should bargain."},"note":"South also: \"trả giá\"."},
+        {"vi":"giảm giá","en":"discount; on sale","pron":"zahm zah","ex":{"vi":"Hôm nay cửa hàng giảm giá năm mươi phần trăm.","en":"Today the shop has fifty percent off."}},
+        {"vi":"cửa hàng","en":"shop; store","pron":"keu-uh hahng","ex":{"vi":"Cửa hàng này bán quần áo trẻ em.","en":"This shop sells children's clothes."}},
+        {"vi":"khách hàng","en":"customer","pron":"khaik hahng","ex":{"vi":"Khách hàng luôn luôn đúng.","en":"The customer is always right."}},
+        {"vi":"người bán","en":"seller","pron":"ngeu-ee bahn","ex":{"vi":"Người bán rất thân thiện.","en":"The seller is very friendly."}},
+        {"vi":"trả tiền","en":"to pay","pron":"chah tee-uhn","ex":{"vi":"Tôi trả tiền bằng thẻ.","en":"I pay by card."}},
+        {"vi":"tiền mặt","en":"cash","pron":"tee-uhn mat","ex":{"vi":"Ở chợ chỉ nhận tiền mặt.","en":"The market only takes cash."}},
+        {"vi":"thẻ","en":"card","pron":"theh","ex":{"vi":"Ở đây có nhận thẻ không?","en":"Do you accept cards here?"}},
+        {"vi":"hóa đơn","en":"receipt; bill","pron":"hwah dern","ex":{"vi":"Cho tôi xin hóa đơn.","en":"Could I have the receipt, please?"}},
+        {"vi":"mua sắm","en":"to go shopping","pron":"moo-uh sam","ex":{"vi":"Cuối tuần tôi thường đi mua sắm.","en":"I usually go shopping on weekends."}}
+      ]
+    },
+    {
+      "id": "a2-p1-l2",
+      "title": "Shopping 2",
+      "icon": "🏷️",
+      "words": [
+        {"vi":"thử","en":"to try (on)","pron":"theu","ex":{"vi":"Tôi có thể thử cái váy này không?","en":"Can I try on this dress?"}},
+        {"vi":"vừa","en":"to fit; just right","pron":"veu-uh","ex":{"vi":"Đôi giày này vừa lắm.","en":"These shoes fit very well."}},
+        {"vi":"rộng","en":"wide; loose","pron":"zohng","ex":{"vi":"Cái áo này hơi rộng.","en":"This shirt is a bit loose."}},
+        {"vi":"chật","en":"tight","pron":"chuht","ex":{"vi":"Quần này chật quá.","en":"These trousers are too tight."}},
+        {"vi":"cỡ","en":"size","pron":"ker","ex":{"vi":"Bạn mặc cỡ nào?","en":"What size do you wear?"}},
+        {"vi":"đổi","en":"to change; to exchange","pron":"doy","ex":{"vi":"Tôi muốn đổi cái áo này.","en":"I'd like to exchange this shirt."}},
+        {"vi":"trả lại","en":"to return; to give back","pron":"chah lai","ex":{"vi":"Tôi muốn trả lại đôi giày này.","en":"I'd like to return these shoes."}},
+        {"vi":"chọn","en":"to choose","pron":"chawn","ex":{"vi":"Bạn chọn màu nào?","en":"Which color do you choose?"}},
+        {"vi":"loại","en":"kind; type","pron":"lwai","ex":{"vi":"Bạn muốn loại nào?","en":"Which kind would you like?"}},
+        {"vi":"hàng","en":"goods; merchandise","pron":"hahng","ex":{"vi":"Hàng này mới về hôm qua.","en":"These goods arrived yesterday."}},
+        {"vi":"miễn phí","en":"free (of charge)","pron":"mee-uhn fee","ex":{"vi":"Giao hàng miễn phí.","en":"Free delivery."}},
+        {"vi":"gói","en":"to wrap; package","pron":"goy","ex":{"vi":"Chị gói giúp em nhé.","en":"Please wrap it for me."}}
+      ]
+    },
+    {
+      "id": "a2-p1-l3",
+      "title": "Money",
+      "icon": "💵",
+      "words": [
+        {"vi":"đồng","en":"dong (Vietnamese currency)","pron":"dohng","ex":{"vi":"Một ổ bánh mì giá hai mươi nghìn đồng.","en":"A banh mi costs twenty thousand dong."}},
+        {"vi":"tiền lẻ","en":"small change","pron":"tee-uhn leh","ex":{"vi":"Bạn có tiền lẻ không?","en":"Do you have small change?"}},
+        {"vi":"tiền thừa","en":"change (money back)","pron":"tee-uhn theu-uh","ex":{"vi":"Đây là tiền thừa của anh.","en":"Here is your change."},"note":"South: \"tiền thối\"."},
+        {"vi":"rút tiền","en":"to withdraw money","pron":"zoot tee-uhn","ex":{"vi":"Tôi cần rút tiền ở cây ATM.","en":"I need to withdraw money at the ATM."}},
+        {"vi":"chuyển khoản","en":"bank transfer","pron":"chwee-uhn khwahn","ex":{"vi":"Tôi trả bằng chuyển khoản được không?","en":"Can I pay by bank transfer?"}},
+        {"vi":"tài khoản","en":"account","pron":"tai khwahn","ex":{"vi":"Tôi muốn mở tài khoản ngân hàng.","en":"I want to open a bank account."}},
+        {"vi":"tiết kiệm","en":"to save (money)","pron":"tee-uht kee-uhm","ex":{"vi":"Tôi đang tiết kiệm tiền để đi du lịch.","en":"I'm saving money to travel."}},
+        {"vi":"tiêu","en":"to spend (money)","pron":"tee-oo","ex":{"vi":"Tháng này tôi tiêu nhiều quá.","en":"I spent too much this month."}},
+        {"vi":"nợ","en":"to owe; debt","pron":"ner","ex":{"vi":"Tôi nợ bạn năm mươi nghìn.","en":"I owe you fifty thousand."}},
+        {"vi":"vay","en":"to borrow (money)","pron":"vai","ex":{"vi":"Anh ấy vay tiền để mua nhà.","en":"He borrowed money to buy a house."}},
+        {"vi":"tổng cộng","en":"in total","pron":"tohng kohng","ex":{"vi":"Tổng cộng là ba trăm nghìn.","en":"It's three hundred thousand in total."}},
+        {"vi":"tiền boa","en":"tip","pron":"tee-uhn bwah","ex":{"vi":"Ở Việt Nam tiền boa không bắt buộc.","en":"In Vietnam tipping is not required."}}
+      ]
+    },
+    {
+      "id": "a2-p1-l4",
+      "title": "At the Market",
+      "icon": "⚖️",
+      "words": [
+        {"vi":"cân","en":"kilogram; to weigh","pron":"kuhn","ex":{"vi":"Cho tôi một cân cam.","en":"One kilo of oranges, please."},"note":"South: \"ký\" (kilo)."},
+        {"vi":"lạng","en":"100 grams","pron":"lahng","ex":{"vi":"Tôi mua ba lạng thịt bò.","en":"I'm buying 300 grams of beef."}},
+        {"vi":"hộp","en":"box","pron":"hohp","ex":{"vi":"Một hộp bánh bao nhiêu tiền?","en":"How much is a box of cakes?"}},
+        {"vi":"đôi","en":"pair","pron":"doy","ex":{"vi":"Tôi mua một đôi dép.","en":"I bought a pair of sandals."}},
+        {"vi":"chiếc","en":"(classifier for vehicles, single items)","pron":"chee-uhk","ex":{"vi":"Tôi có một chiếc xe đạp.","en":"I have a bicycle."}},
+        {"vi":"bộ","en":"set; suit","pron":"boh","ex":{"vi":"Tôi mua một bộ quần áo mới.","en":"I bought a new outfit."}},
+        {"vi":"thêm","en":"more; extra","pron":"thaym","ex":{"vi":"Cho tôi thêm một bát cơm.","en":"Give me one more bowl of rice."}},
+        {"vi":"bớt","en":"to reduce; less","pron":"bert","ex":{"vi":"Chị bớt cho em một chút nhé.","en":"Please give me a little discount."}},
+        {"vi":"tất cả","en":"all; everything","pron":"tuht kah","ex":{"vi":"Tất cả bao nhiêu tiền?","en":"How much is everything?"}},
+        {"vi":"mỗi","en":"each; every","pron":"moy","ex":{"vi":"Mỗi quả giá mười nghìn.","en":"Each one costs ten thousand."}},
+        {"vi":"cái","en":"(classifier for objects); thing","pron":"kai","ex":{"vi":"Cái này là cái gì?","en":"What is this?"}},
+        {"vi":"túi ni lông","en":"plastic bag","pron":"too-ee nee lohng","ex":{"vi":"Tôi không cần túi ni lông.","en":"I don't need a plastic bag."}}
+      ]
+    },
+    {
+      "id": "a2-p1-l5",
+      "title": "Buying Things",
+      "icon": "🧴",
+      "words": [
+        {"vi":"xà phòng","en":"soap","pron":"sah fawng","ex":{"vi":"Tôi cần mua xà phòng.","en":"I need to buy soap."},"note":"South: \"xà bông\"."},
+        {"vi":"kem đánh răng","en":"toothpaste","pron":"kem daing zang","ex":{"vi":"Kem đánh răng ở quầy nào?","en":"Which counter has toothpaste?"}},
+        {"vi":"bàn chải","en":"brush","pron":"bahn chai","ex":{"vi":"Tôi quên mang bàn chải đánh răng.","en":"I forgot to bring my toothbrush."}},
+        {"vi":"dầu gội","en":"shampoo","pron":"zoh goy","ex":{"vi":"Dầu gội này rất thơm.","en":"This shampoo smells very nice."}},
+        {"vi":"khăn","en":"towel; scarf","pron":"khan","ex":{"vi":"Cho tôi thêm một cái khăn.","en":"Give me one more towel."}},
+        {"vi":"giấy","en":"paper","pron":"zay","ex":{"vi":"Bạn có giấy và bút không?","en":"Do you have paper and a pen?"}},
+        {"vi":"pin","en":"battery","pron":"peen","ex":{"vi":"Điện thoại của tôi sắp hết pin.","en":"My phone is almost out of battery."}},
+        {"vi":"quà","en":"gift","pron":"kwah","ex":{"vi":"Tôi mua quà cho mẹ.","en":"I bought a gift for my mother."}},
+        {"vi":"đồ chơi","en":"toy","pron":"doh cher-ee","ex":{"vi":"Con tôi thích đồ chơi mới.","en":"My child loves the new toy."}},
+        {"vi":"đồ lưu niệm","en":"souvenir","pron":"doh leu-oo nee-uhm","ex":{"vi":"Tôi muốn mua đồ lưu niệm ở Hội An.","en":"I want to buy souvenirs in Hoi An."}},
+        {"vi":"nước hoa","en":"perfume","pron":"neu-uhk hwah","ex":{"vi":"Chai nước hoa này rất đắt.","en":"This bottle of perfume is very expensive."}},
+        {"vi":"ô","en":"umbrella","pron":"oh","ex":{"vi":"Trời sắp mưa, mang ô đi.","en":"It's going to rain, take an umbrella."},"note":"South: \"dù\"."}
+      ]
+    },
+    {
+      "id": "a2-p1-l6",
+      "title": "Shopping Phrases",
+      "icon": "💬",
+      "words": [
+        {"vi":"quầy","en":"counter","pron":"kway","ex":{"vi":"Quầy thu ngân ở đâu?","en":"Where is the checkout counter?"}},
+        {"vi":"còn","en":"still; remaining; to have left","pron":"kawn","ex":{"vi":"Còn cỡ nhỏ không chị?","en":"Do you still have a small size?"}},
+        {"vi":"hết","en":"to run out; finished","pron":"hayt","ex":{"vi":"Hết hàng rồi.","en":"It's sold out."}},
+        {"vi":"lấy","en":"to take","pron":"lay","ex":{"vi":"Tôi lấy cái này.","en":"I'll take this one."}},
+        {"vi":"xem thử","en":"to have a look","pron":"sem theu","ex":{"vi":"Cho em xem thử cái kia.","en":"Let me have a look at that one."}},
+        {"vi":"đắt quá","en":"too expensive","pron":"dat kwah","ex":{"vi":"Đắt quá, chị bớt đi.","en":"Too expensive, please lower the price."}},
+        {"vi":"được không","en":"is that okay?; can (I)?","pron":"deu-uhk khohng","ex":{"vi":"Năm mươi nghìn được không?","en":"Is fifty thousand okay?"}},
+        {"vi":"thôi","en":"that's all; just","pron":"thoy","ex":{"vi":"Thôi, cảm ơn chị.","en":"No thanks, that's all."}},
+        {"vi":"chỉ","en":"only","pron":"chee","ex":{"vi":"Tôi chỉ xem thôi.","en":"I'm just looking."}},
+        {"vi":"mở cửa","en":"to open (business)","pron":"mer keu-uh","ex":{"vi":"Cửa hàng mở cửa lúc mấy giờ?","en":"What time does the shop open?"}},
+        {"vi":"đóng cửa","en":"to close (business)","pron":"dawng keu-uh","ex":{"vi":"Chợ đóng cửa lúc sáu giờ chiều.","en":"The market closes at six p.m."}},
+        {"vi":"giao hàng","en":"to deliver","pron":"zow hahng","ex":{"vi":"Cửa hàng có giao hàng tận nhà không?","en":"Does the shop deliver to your home?"}}
+      ]
+    },
+    {
+      "id": "a2-p1-l7",
+      "title": "Classifiers & Amounts",
+      "icon": "📦",
+      "words": [
+        {"vi":"quyển","en":"(classifier for books)","pron":"kwee-uhn","ex":{"vi":"Tôi mua hai quyển sách.","en":"I bought two books."},"note":"South: \"cuốn\"."},
+        {"vi":"tờ","en":"(classifier for sheets: paper, newspaper)","pron":"ter","ex":{"vi":"Cho tôi một tờ báo.","en":"A newspaper, please."}},
+        {"vi":"bức","en":"(classifier for pictures, letters)","pron":"beuk","ex":{"vi":"Bức tranh này rất đẹp.","en":"This painting is very beautiful."}},
+        {"vi":"ngôi","en":"(classifier for houses, stars, temples)","pron":"ngoy","ex":{"vi":"Ngôi nhà này rất cổ.","en":"This house is very old."}},
+        {"vi":"cây","en":"(classifier for trees, long things); tree","pron":"kay","ex":{"vi":"Trong vườn có một cây xoài.","en":"There is a mango tree in the garden."}},
+        {"vi":"đứa","en":"(classifier for children)","pron":"deu-uh","ex":{"vi":"Nhà chị có mấy đứa con?","en":"How many children do you have?"}},
+        {"vi":"ổ","en":"loaf; (classifier for bread)","pron":"oh","ex":{"vi":"Cho tôi hai ổ bánh mì.","en":"Two banh mi, please."}},
+        {"vi":"miếng","en":"piece; slice","pron":"mee-uhng","ex":{"vi":"Ăn thêm một miếng nữa đi.","en":"Have one more piece."}},
+        {"vi":"một ít","en":"a little; some","pron":"moht eet","ex":{"vi":"Cho tôi một ít đường.","en":"Give me a little sugar."}},
+        {"vi":"vài","en":"a few; several","pron":"vai","ex":{"vi":"Tôi ở Huế vài ngày.","en":"I'm staying in Hue for a few days."}},
+        {"vi":"những","en":"(plural marker)","pron":"nyeung","ex":{"vi":"Những người này là bạn tôi.","en":"These people are my friends."}},
+        {"vi":"các","en":"all the; (plural marker)","pron":"kahk","ex":{"vi":"Chào các bạn!","en":"Hello, everyone!"}}
+      ]
+    },
+    {
+      "id": "a2-p1-l8",
+      "title": "Comparing",
+      "icon": "⚖",
+      "words": [
+        {"vi":"hơn","en":"more than; -er","pron":"hern","ex":{"vi":"Cái này rẻ hơn cái kia.","en":"This one is cheaper than that one."}},
+        {"vi":"nhất","en":"the most; -est","pron":"nyuht","ex":{"vi":"Đây là cái đẹp nhất.","en":"This is the most beautiful one."}},
+        {"vi":"bằng","en":"as … as; by (means)","pron":"bang","ex":{"vi":"Tôi cao bằng anh trai tôi.","en":"I am as tall as my brother."}},
+        {"vi":"giống","en":"similar; like","pron":"zohng","ex":{"vi":"Hai cái này giống nhau.","en":"These two are the same."}},
+        {"vi":"khác","en":"different; other","pron":"khahk","ex":{"vi":"Cho tôi xem cái khác.","en":"Show me another one."}},
+        {"vi":"lắm","en":"very (after adjective)","pron":"lam","ex":{"vi":"Cái này đẹp lắm.","en":"This one is very pretty."}},
+        {"vi":"quá","en":"too; so","pron":"kwah","ex":{"vi":"Nóng quá!","en":"It's so hot!"}},
+        {"vi":"hơi","en":"a bit; slightly","pron":"her-ee","ex":{"vi":"Cái này hơi đắt.","en":"This one is a bit expensive."}},
+        {"vi":"khá","en":"quite; fairly","pron":"khah","ex":{"vi":"Tiếng Việt của bạn khá tốt.","en":"Your Vietnamese is quite good."}},
+        {"vi":"nhẹ","en":"light (weight)","pron":"nyeh","ex":{"vi":"Cái túi này rất nhẹ.","en":"This bag is very light."}},
+        {"vi":"nặng","en":"heavy","pron":"nang","ex":{"vi":"Va li của tôi nặng quá.","en":"My suitcase is too heavy."}},
+        {"vi":"tốt hơn","en":"better","pron":"toht hern","ex":{"vi":"Cái này tốt hơn.","en":"This one is better."}}
+      ]
+    }
+  ]
+}

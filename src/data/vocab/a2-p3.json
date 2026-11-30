@@ -1,0 +1,160 @@
+{
+  "level": "A2",
+  "part": 3,
+  "title": "Home & Daily Life",
+  "desc": "The house, furniture, housework, routines and hobbies",
+  "lessons": [
+    {
+      "id": "a2-p3-l1",
+      "title": "The House",
+      "icon": "🏡",
+      "words": [
+        {"vi":"phòng khách","en":"living room","pron":"fawng khaik","ex":{"vi":"Phòng khách nhà tôi rất rộng.","en":"Our living room is very big."}},
+        {"vi":"phòng ngủ","en":"bedroom","pron":"fawng ngoo","ex":{"vi":"Nhà có ba phòng ngủ.","en":"The house has three bedrooms."}},
+        {"vi":"nhà bếp","en":"kitchen","pron":"nyah bayp","ex":{"vi":"Mẹ đang nấu ăn trong nhà bếp.","en":"Mom is cooking in the kitchen."}},
+        {"vi":"phòng tắm","en":"bathroom","pron":"fawng tam","ex":{"vi":"Phòng tắm ở cuối hành lang.","en":"The bathroom is at the end of the hall."}},
+        {"vi":"ban công","en":"balcony","pron":"bahn kohng","ex":{"vi":"Tôi trồng hoa ở ban công.","en":"I grow flowers on the balcony."}},
+        {"vi":"sân","en":"yard; courtyard","pron":"suhn","ex":{"vi":"Bọn trẻ đang chơi ngoài sân.","en":"The kids are playing in the yard."}},
+        {"vi":"vườn","en":"garden","pron":"veu-uhn","ex":{"vi":"Ông tôi có một khu vườn nhỏ.","en":"My grandfather has a small garden."}},
+        {"vi":"cửa sổ","en":"window","pron":"keu-uh soh","ex":{"vi":"Mở cửa sổ ra cho mát.","en":"Open the window to let in some cool air."}},
+        {"vi":"mái nhà","en":"roof","pron":"mai nyah","ex":{"vi":"Mái nhà bị dột.","en":"The roof is leaking."}},
+        {"vi":"cầu thang","en":"stairs","pron":"koh thahng","ex":{"vi":"Cầu thang này rất dốc.","en":"These stairs are very steep."}},
+        {"vi":"căn hộ","en":"apartment; flat","pron":"kan hoh","ex":{"vi":"Tôi thuê một căn hộ ở quận Ba Đình.","en":"I rent an apartment in Ba Dinh District."}},
+        {"vi":"thuê","en":"to rent; to hire","pron":"thway","ex":{"vi":"Thuê nhà ở đây có đắt không?","en":"Is renting a house here expensive?"}}
+      ]
+    },
+    {
+      "id": "a2-p3-l2",
+      "title": "Furniture",
+      "icon": "🛋️",
+      "words": [
+        {"vi":"giường","en":"bed","pron":"zeu-uhng","ex":{"vi":"Cái giường này rất êm.","en":"This bed is very comfortable."}},
+        {"vi":"tủ lạnh","en":"fridge","pron":"too laing","ex":{"vi":"Sữa ở trong tủ lạnh.","en":"The milk is in the fridge."}},
+        {"vi":"tủ quần áo","en":"wardrobe","pron":"too kwuhn ow","ex":{"vi":"Tủ quần áo đầy rồi.","en":"The wardrobe is full."}},
+        {"vi":"ghế sô pha","en":"sofa","pron":"gay soh fah","ex":{"vi":"Bố đang ngủ trên ghế sô pha.","en":"Dad is sleeping on the sofa."}},
+        {"vi":"đèn","en":"lamp; light","pron":"den","ex":{"vi":"Tắt đèn đi.","en":"Turn off the light."}},
+        {"vi":"quạt","en":"fan","pron":"kwaht","ex":{"vi":"Bật quạt lên, nóng quá.","en":"Turn on the fan, it's too hot."}},
+        {"vi":"gương","en":"mirror","pron":"geu-uhng","ex":{"vi":"Cô ấy đang soi gương.","en":"She is looking in the mirror."}},
+        {"vi":"ti vi","en":"television","pron":"tee vee","ex":{"vi":"Tối nào ông cũng xem ti vi.","en":"Grandpa watches TV every evening."}},
+        {"vi":"máy giặt","en":"washing machine","pron":"mai zat","ex":{"vi":"Máy giặt đang chạy.","en":"The washing machine is running."}},
+        {"vi":"gối","en":"pillow","pron":"goy","ex":{"vi":"Cho tôi thêm một cái gối.","en":"Give me another pillow."}},
+        {"vi":"chăn","en":"blanket","pron":"chan","ex":{"vi":"Trời lạnh, đắp chăn vào.","en":"It's cold, cover yourself with a blanket."},"note":"South: \"mền\"."},
+        {"vi":"bếp","en":"stove; kitchen","pron":"bayp","ex":{"vi":"Đừng để bếp cháy.","en":"Don't leave the stove burning."}}
+      ]
+    },
+    {
+      "id": "a2-p3-l3",
+      "title": "Housework",
+      "icon": "🧹",
+      "words": [
+        {"vi":"dọn dẹp","en":"to tidy up; to clean","pron":"zawn zep","ex":{"vi":"Cuối tuần chúng tôi dọn dẹp nhà cửa.","en":"We clean the house on weekends."}},
+        {"vi":"quét nhà","en":"to sweep the floor","pron":"kwet nyah","ex":{"vi":"Em quét nhà giúp mẹ.","en":"I sweep the floor to help Mom."}},
+        {"vi":"lau","en":"to wipe; to mop","pron":"low","ex":{"vi":"Tôi lau bàn sau bữa ăn.","en":"I wipe the table after meals."}},
+        {"vi":"giặt","en":"to wash (clothes)","pron":"zat","ex":{"vi":"Hôm nay tôi phải giặt quần áo.","en":"Today I have to do the laundry."}},
+        {"vi":"phơi","en":"to hang out to dry","pron":"fer-ee","ex":{"vi":"Phơi quần áo ngoài nắng.","en":"Hang the clothes out in the sun."}},
+        {"vi":"rửa bát","en":"to wash the dishes","pron":"zeu-uh baht","ex":{"vi":"Ai rửa bát hôm nay?","en":"Who's washing the dishes today?"},"note":"South: \"rửa chén\"."},
+        {"vi":"đổ rác","en":"to take out the rubbish","pron":"doh zahk","ex":{"vi":"Anh nhớ đổ rác nhé.","en":"Remember to take out the rubbish."}},
+        {"vi":"là quần áo","en":"to iron clothes","pron":"lah kwuhn ow","ex":{"vi":"Tôi đang là quần áo.","en":"I'm ironing clothes."},"note":"South: \"ủi đồ\"."},
+        {"vi":"sạch","en":"clean","pron":"saik","ex":{"vi":"Phòng của bạn rất sạch.","en":"Your room is very clean."}},
+        {"vi":"bẩn","en":"dirty","pron":"buhn","ex":{"vi":"Áo này bẩn rồi.","en":"This shirt is dirty."},"note":"South: \"dơ\"."},
+        {"vi":"gọn gàng","en":"neat; tidy","pron":"gawn gahng","ex":{"vi":"Bàn làm việc của anh ấy rất gọn gàng.","en":"His desk is very tidy."}},
+        {"vi":"sửa","en":"to repair; to fix","pron":"seu-uh","ex":{"vi":"Bố đang sửa cái quạt.","en":"Dad is fixing the fan."}}
+      ]
+    },
+    {
+      "id": "a2-p3-l4",
+      "title": "Daily Routine",
+      "icon": "🪥",
+      "words": [
+        {"vi":"thức dậy","en":"to wake up","pron":"theuk zay","ex":{"vi":"Tôi thức dậy lúc sáu giờ.","en":"I wake up at six."}},
+        {"vi":"đánh răng","en":"to brush teeth","pron":"daing zang","ex":{"vi":"Đánh răng trước khi đi ngủ.","en":"Brush your teeth before going to bed."}},
+        {"vi":"rửa mặt","en":"to wash one's face","pron":"zeu-uh mat","ex":{"vi":"Tôi rửa mặt bằng nước lạnh.","en":"I wash my face with cold water."}},
+        {"vi":"tắm","en":"to shower; to bathe","pron":"tam","ex":{"vi":"Tôi thường tắm vào buổi tối.","en":"I usually shower in the evening."}},
+        {"vi":"thay quần áo","en":"to get dressed; to change clothes","pron":"thai kwuhn ow","ex":{"vi":"Đợi mình thay quần áo nhé.","en":"Wait for me to get changed."}},
+        {"vi":"đi làm","en":"to go to work","pron":"dee lahm","ex":{"vi":"Bố tôi đi làm bằng xe máy.","en":"My father goes to work by motorbike."}},
+        {"vi":"tan làm","en":"to finish work","pron":"tahn lahm","ex":{"vi":"Mấy giờ anh tan làm?","en":"What time do you finish work?"}},
+        {"vi":"nghỉ trưa","en":"lunch break; midday rest","pron":"ngee cheu-uh","ex":{"vi":"Người Việt hay nghỉ trưa.","en":"Vietnamese people often take a midday rest."}},
+        {"vi":"đi ngủ","en":"to go to bed","pron":"dee ngoo","ex":{"vi":"Tôi đi ngủ lúc mười một giờ.","en":"I go to bed at eleven."}},
+        {"vi":"nấu ăn","en":"to cook","pron":"noh an","ex":{"vi":"Chồng tôi nấu ăn rất giỏi.","en":"My husband is a very good cook."}},
+        {"vi":"đi chợ","en":"to go to the market","pron":"dee cher","ex":{"vi":"Sáng nào mẹ cũng đi chợ.","en":"Mom goes to the market every morning."}},
+        {"vi":"thói quen","en":"habit","pron":"thoy kwen","ex":{"vi":"Đọc sách trước khi ngủ là thói quen tốt.","en":"Reading before bed is a good habit."}}
+      ]
+    },
+    {
+      "id": "a2-p3-l5",
+      "title": "Hobbies",
+      "icon": "🎸",
+      "words": [
+        {"vi":"sở thích","en":"hobby","pron":"ser thik","ex":{"vi":"Sở thích của bạn là gì?","en":"What is your hobby?"}},
+        {"vi":"âm nhạc","en":"music","pron":"uhm nyahk","ex":{"vi":"Tôi thích nghe âm nhạc Việt Nam.","en":"I like listening to Vietnamese music."}},
+        {"vi":"bài hát","en":"song","pron":"bai haht","ex":{"vi":"Bài hát này rất hay.","en":"This song is very good."}},
+        {"vi":"hát","en":"to sing","pron":"haht","ex":{"vi":"Cô ấy hát rất hay.","en":"She sings very well."}},
+        {"vi":"nhảy","en":"to dance; to jump","pron":"nyai","ex":{"vi":"Chúng ta đi nhảy không?","en":"Shall we go dancing?"}},
+        {"vi":"vẽ","en":"to draw; to paint","pron":"veh","ex":{"vi":"Con gái tôi thích vẽ tranh.","en":"My daughter likes painting."}},
+        {"vi":"phim","en":"film; movie","pron":"feem","ex":{"vi":"Tối nay đi xem phim nhé.","en":"Let's go see a movie tonight."}},
+        {"vi":"rạp chiếu phim","en":"cinema","pron":"zahp chee-oo feem","ex":{"vi":"Rạp chiếu phim ở tầng ba.","en":"The cinema is on the third floor."}},
+        {"vi":"trò chơi","en":"game","pron":"chaw cher-ee","ex":{"vi":"Trẻ em thích trò chơi này.","en":"Children like this game."}},
+        {"vi":"câu cá","en":"to go fishing","pron":"koh kah","ex":{"vi":"Ông tôi hay đi câu cá.","en":"My grandfather often goes fishing."}},
+        {"vi":"nhiếp ảnh","en":"photography","pron":"nee-uhp aing","ex":{"vi":"Anh ấy đam mê nhiếp ảnh.","en":"He is passionate about photography."}},
+        {"vi":"sưu tầm","en":"to collect","pron":"seu-oo tuhm","ex":{"vi":"Tôi sưu tầm tem.","en":"I collect stamps."}}
+      ]
+    },
+    {
+      "id": "a2-p3-l6",
+      "title": "Sports",
+      "icon": "⚽",
+      "words": [
+        {"vi":"thể thao","en":"sport","pron":"thay thow","ex":{"vi":"Bạn chơi môn thể thao nào?","en":"Which sport do you play?"}},
+        {"vi":"bóng đá","en":"football; soccer","pron":"bawng dah","ex":{"vi":"Người Việt Nam rất thích bóng đá.","en":"Vietnamese people love football."}},
+        {"vi":"bơi","en":"to swim","pron":"ber-ee","ex":{"vi":"Tôi bơi mỗi sáng.","en":"I swim every morning."}},
+        {"vi":"chạy bộ","en":"to jog; running","pron":"chai boh","ex":{"vi":"Chúng tôi chạy bộ quanh hồ Tây.","en":"We jog around West Lake."}},
+        {"vi":"cầu lông","en":"badminton","pron":"koh lohng","ex":{"vi":"Buổi chiều tôi chơi cầu lông.","en":"I play badminton in the afternoon."}},
+        {"vi":"bóng chuyền","en":"volleyball","pron":"bawng chwee-uhn","ex":{"vi":"Họ chơi bóng chuyền trên bãi biển.","en":"They play volleyball on the beach."}},
+        {"vi":"quần vợt","en":"tennis","pron":"kwuhn vert","ex":{"vi":"Anh ấy chơi quần vợt rất giỏi.","en":"He plays tennis very well."}},
+        {"vi":"tập thể dục","en":"to exercise","pron":"tuhp thay zook","ex":{"vi":"Bà tôi tập thể dục mỗi sáng.","en":"My grandmother exercises every morning."}},
+        {"vi":"đội","en":"team","pron":"doy","ex":{"vi":"Đội của tôi thắng rồi!","en":"My team won!"}},
+        {"vi":"thắng","en":"to win","pron":"thang","ex":{"vi":"Ai thắng trận đấu?","en":"Who won the match?"}},
+        {"vi":"thua","en":"to lose (a game)","pron":"thoo-uh","ex":{"vi":"Chúng ta thua hai bàn.","en":"We lost by two goals."}},
+        {"vi":"trận đấu","en":"match; game","pron":"chuhn doh","ex":{"vi":"Trận đấu bắt đầu lúc tám giờ tối.","en":"The match starts at eight p.m."}}
+      ]
+    },
+    {
+      "id": "a2-p3-l7",
+      "title": "Free Time",
+      "icon": "🎉",
+      "words": [
+        {"vi":"rảnh rỗi","en":"free time; idle","pron":"zaing zoy","ex":{"vi":"Lúc rảnh rỗi bạn làm gì?","en":"What do you do in your free time?"}},
+        {"vi":"đi chơi","en":"to go out; to hang out","pron":"dee cher-ee","ex":{"vi":"Cuối tuần đi chơi không?","en":"Want to hang out this weekend?"}},
+        {"vi":"nghỉ ngơi","en":"to rest","pron":"ngee nger-ee","ex":{"vi":"Bạn nên nghỉ ngơi một chút.","en":"You should rest for a while."}},
+        {"vi":"dạo phố","en":"to stroll around town","pron":"zow foh","ex":{"vi":"Tối qua chúng tôi đi dạo phố.","en":"Last night we strolled around town."}},
+        {"vi":"hẹn","en":"to make an appointment; a date","pron":"hen","ex":{"vi":"Tôi có hẹn với bạn lúc bảy giờ.","en":"I have a date with a friend at seven."}},
+        {"vi":"mời","en":"to invite","pron":"mer-ee","ex":{"vi":"Tôi mời bạn đi ăn tối.","en":"I invite you to dinner."}},
+        {"vi":"tham gia","en":"to take part; to join","pron":"thahm zah","ex":{"vi":"Bạn có muốn tham gia không?","en":"Would you like to join?"}},
+        {"vi":"bữa tiệc","en":"party","pron":"beu-uh tee-uhk","ex":{"vi":"Bữa tiệc sinh nhật rất vui.","en":"The birthday party was a lot of fun."}},
+        {"vi":"lễ hội","en":"festival","pron":"lay hoy","ex":{"vi":"Lễ hội này có từ lâu rồi.","en":"This festival has existed for a long time."}},
+        {"vi":"dã ngoại","en":"picnic; outing","pron":"zah ngwai","ex":{"vi":"Lớp tôi đi dã ngoại ở Ba Vì.","en":"My class went on an outing to Ba Vi."}},
+        {"vi":"ca hát","en":"singing","pron":"kah haht","ex":{"vi":"Người Việt rất thích ca hát.","en":"Vietnamese people love singing."}},
+        {"vi":"cà phê vỉa hè","en":"street-side coffee","pron":"kah fay vee-uh heh","ex":{"vi":"Tôi thích ngồi cà phê vỉa hè.","en":"I like sitting at street-side cafés."}}
+      ]
+    },
+    {
+      "id": "a2-p3-l8",
+      "title": "Neighbors & Community",
+      "icon": "🏘️",
+      "words": [
+        {"vi":"hàng xóm","en":"neighbor","pron":"hahng sawm","ex":{"vi":"Hàng xóm của tôi rất tốt bụng.","en":"My neighbors are very kind."}},
+        {"vi":"khu phố","en":"neighborhood","pron":"khoo foh","ex":{"vi":"Khu phố này rất yên tĩnh.","en":"This neighborhood is very quiet."}},
+        {"vi":"địa chỉ","en":"address","pron":"dee-uh chee","ex":{"vi":"Địa chỉ nhà bạn là gì?","en":"What is your home address?"}},
+        {"vi":"quận","en":"district (urban)","pron":"kwuhn","ex":{"vi":"Tôi sống ở quận Hoàn Kiếm.","en":"I live in Hoan Kiem District."}},
+        {"vi":"ngõ","en":"lane; alley","pron":"ngaw","ex":{"vi":"Nhà tôi ở trong ngõ nhỏ.","en":"My house is in a small lane."},"note":"South: \"hẻm\"."},
+        {"vi":"số nhà","en":"house number","pron":"soh nyah","ex":{"vi":"Số nhà của bạn là bao nhiêu?","en":"What is your house number?"}},
+        {"vi":"yên tĩnh","en":"quiet","pron":"ee-uhn ting","ex":{"vi":"Tôi thích những nơi yên tĩnh.","en":"I like quiet places."}},
+        {"vi":"ồn ào","en":"noisy","pron":"ohn ow","ex":{"vi":"Đường phố ở đây ồn ào quá.","en":"The streets here are too noisy."}},
+        {"vi":"sống","en":"to live","pron":"sohng","ex":{"vi":"Tôi sống ở Hà Nội ba năm rồi.","en":"I have lived in Hanoi for three years."}},
+        {"vi":"chuyển nhà","en":"to move house","pron":"chwee-uhn nyah","ex":{"vi":"Tháng sau chúng tôi chuyển nhà.","en":"We're moving house next month."}},
+        {"vi":"thân thiện","en":"friendly","pron":"thuhn thee-uhn","ex":{"vi":"Người dân ở đây rất thân thiện.","en":"The people here are very friendly."}},
+        {"vi":"tốt bụng","en":"kind-hearted","pron":"toht boong","ex":{"vi":"Bà ấy là người rất tốt bụng.","en":"She is a very kind-hearted person."}}
+      ]
+    }
+  ]
+}

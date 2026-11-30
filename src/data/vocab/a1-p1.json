@@ -1,0 +1,160 @@
+{
+  "level": "A1",
+  "part": 1,
+  "title": "Hello & People",
+  "desc": "Greetings, pronouns, family, numbers and languages",
+  "lessons": [
+    {
+      "id": "a1-p1-l1",
+      "title": "Greetings 1",
+      "icon": "👋",
+      "words": [
+        {"vi":"xin chào","en":"hello","pron":"seen chow","ex":{"vi":"Xin chào, tôi là Nam.","en":"Hello, I am Nam."}},
+        {"vi":"chào","en":"hi; to greet","pron":"chow","ex":{"vi":"Chào bạn!","en":"Hi there!"}},
+        {"vi":"tạm biệt","en":"goodbye","pron":"tahm bee-uht","ex":{"vi":"Tạm biệt, hẹn gặp lại!","en":"Goodbye, see you again!"}},
+        {"vi":"cảm ơn","en":"thank you","pron":"kahm ern","ex":{"vi":"Cảm ơn bạn rất nhiều.","en":"Thank you very much."}},
+        {"vi":"xin lỗi","en":"sorry; excuse me","pron":"seen loy","ex":{"vi":"Xin lỗi, tôi đến muộn.","en":"Sorry, I am late."}},
+        {"vi":"không sao","en":"it's okay; no problem","pron":"khohng sow","ex":{"vi":"Không sao đâu.","en":"It's okay."}},
+        {"vi":"vâng","en":"yes (polite, Northern)","pron":"vuhng","ex":{"vi":"Vâng, tôi hiểu.","en":"Yes, I understand."},"note":"South: \"dạ\" is more common."},
+        {"vi":"không","en":"no; not","pron":"khohng","ex":{"vi":"Không, cảm ơn.","en":"No, thank you."}},
+        {"vi":"có","en":"yes; to have","pron":"kaw","ex":{"vi":"Có, tôi có một con mèo.","en":"Yes, I have a cat."}},
+        {"vi":"hẹn gặp lại","en":"see you again","pron":"hen gap lai","ex":{"vi":"Hẹn gặp lại bạn ngày mai.","en":"See you again tomorrow."}},
+        {"vi":"rất vui được gặp bạn","en":"nice to meet you","pron":"zuht voo-ee deu-uhk gap bahn","ex":{"vi":"Rất vui được gặp bạn, chị Lan.","en":"Nice to meet you, Lan."}},
+        {"vi":"chúc ngủ ngon","en":"good night","pron":"chook ngoo ngawn","ex":{"vi":"Chúc ngủ ngon, mẹ nhé.","en":"Good night, Mom."}}
+      ]
+    },
+    {
+      "id": "a1-p1-l2",
+      "title": "Greetings 2",
+      "icon": "🙂",
+      "words": [
+        {"vi":"bạn khỏe không","en":"how are you?","pron":"bahn khweh khohng","ex":{"vi":"Hôm nay bạn khỏe không?","en":"How are you today?"}},
+        {"vi":"khỏe","en":"well; healthy","pron":"khweh","ex":{"vi":"Tôi khỏe, cảm ơn.","en":"I'm fine, thanks."}},
+        {"vi":"tên","en":"name","pron":"tayn","ex":{"vi":"Tên tôi là Mai.","en":"My name is Mai."}},
+        {"vi":"là","en":"to be","pron":"lah","ex":{"vi":"Tôi là sinh viên.","en":"I am a student."}},
+        {"vi":"gì","en":"what","pron":"zee","ex":{"vi":"Bạn tên là gì?","en":"What is your name?"}},
+        {"vi":"rất","en":"very","pron":"zuht","ex":{"vi":"Tôi rất vui.","en":"I am very happy."}},
+        {"vi":"vui","en":"happy; glad","pron":"voo-ee","ex":{"vi":"Hôm nay tôi rất vui.","en":"Today I am very happy."}},
+        {"vi":"gặp","en":"to meet","pron":"gap","ex":{"vi":"Tôi gặp cô ấy ở trường.","en":"I met her at school."}},
+        {"vi":"xin mời","en":"please (inviting)","pron":"seen mer-ee","ex":{"vi":"Xin mời vào.","en":"Please come in."}},
+        {"vi":"làm ơn","en":"please (asking a favor)","pron":"lahm ern","ex":{"vi":"Làm ơn nói chậm lại.","en":"Please speak more slowly."}},
+        {"vi":"dạ","en":"yes (polite reply)","pron":"zah","ex":{"vi":"Dạ, em hiểu rồi.","en":"Yes, I understand."},"note":"Very common in the South; also polite in the North."},
+        {"vi":"chúc mừng","en":"congratulations","pron":"chook meung","ex":{"vi":"Chúc mừng sinh nhật!","en":"Happy birthday!"}}
+      ]
+    },
+    {
+      "id": "a1-p1-l3",
+      "title": "Pronouns & People",
+      "icon": "🧑",
+      "words": [
+        {"vi":"tôi","en":"I; me","pron":"toy","ex":{"vi":"Tôi là người Mỹ.","en":"I am American."}},
+        {"vi":"bạn","en":"you (friend); friend","pron":"bahn","ex":{"vi":"Bạn là sinh viên à?","en":"Are you a student?"}},
+        {"vi":"anh","en":"you (older man); older brother","pron":"aing","ex":{"vi":"Anh ấy là bác sĩ.","en":"He is a doctor."}},
+        {"vi":"chị","en":"you (older woman); older sister","pron":"chee","ex":{"vi":"Chị ơi, cho em hỏi.","en":"Excuse me (to an older woman), may I ask?"}},
+        {"vi":"em","en":"you (younger person); younger sibling","pron":"em","ex":{"vi":"Em mấy tuổi?","en":"How old are you? (to a child)"}},
+        {"vi":"ông","en":"grandfather; Mr.; you (elderly man)","pron":"ohng","ex":{"vi":"Ông tôi năm nay tám mươi tuổi.","en":"My grandfather is eighty this year."}},
+        {"vi":"bà","en":"grandmother; Mrs.; you (elderly woman)","pron":"bah","ex":{"vi":"Bà ơi, bà có khỏe không?","en":"Grandma, are you well?"}},
+        {"vi":"chúng tôi","en":"we (not including the listener)","pron":"choong toy","ex":{"vi":"Chúng tôi là sinh viên.","en":"We are students."}},
+        {"vi":"chúng ta","en":"we (including the listener)","pron":"choong tah","ex":{"vi":"Chúng ta đi ăn nhé.","en":"Let's go eat."}},
+        {"vi":"họ","en":"they","pron":"haw","ex":{"vi":"Họ là bạn của tôi.","en":"They are my friends."}},
+        {"vi":"người","en":"person; people","pron":"ngeu-ee","ex":{"vi":"Người Việt Nam rất thân thiện.","en":"Vietnamese people are very friendly."}},
+        {"vi":"cô","en":"Ms.; aunt; female teacher","pron":"koh","ex":{"vi":"Cô Hoa dạy tiếng Việt.","en":"Ms. Hoa teaches Vietnamese."}}
+      ]
+    },
+    {
+      "id": "a1-p1-l4",
+      "title": "Family 1",
+      "icon": "👪",
+      "words": [
+        {"vi":"gia đình","en":"family","pron":"zah ding","ex":{"vi":"Gia đình tôi có bốn người.","en":"My family has four people."}},
+        {"vi":"bố","en":"father","pron":"boh","ex":{"vi":"Bố tôi là kỹ sư.","en":"My father is an engineer."},"note":"South: \"ba\"."},
+        {"vi":"mẹ","en":"mother","pron":"meh","ex":{"vi":"Mẹ tôi nấu ăn rất ngon.","en":"My mother cooks very well."},"note":"South: \"má\" (also \"mẹ\")."},
+        {"vi":"con","en":"child (of parents)","pron":"kawn","ex":{"vi":"Họ có hai con.","en":"They have two children."}},
+        {"vi":"con trai","en":"son; boy","pron":"kawn chai","ex":{"vi":"Con trai tôi năm tuổi.","en":"My son is five years old."}},
+        {"vi":"con gái","en":"daughter; girl","pron":"kawn gai","ex":{"vi":"Con gái chị ấy rất xinh.","en":"Her daughter is very pretty."}},
+        {"vi":"anh trai","en":"older brother","pron":"aing chai","ex":{"vi":"Anh trai tôi sống ở Hà Nội.","en":"My older brother lives in Hanoi."}},
+        {"vi":"chị gái","en":"older sister","pron":"chee gai","ex":{"vi":"Chị gái tôi là giáo viên.","en":"My older sister is a teacher."}},
+        {"vi":"em trai","en":"younger brother","pron":"em chai","ex":{"vi":"Em trai tôi học lớp năm.","en":"My younger brother is in fifth grade."}},
+        {"vi":"em gái","en":"younger sister","pron":"em gai","ex":{"vi":"Em gái tôi thích hát.","en":"My younger sister likes singing."}},
+        {"vi":"anh chị em","en":"siblings","pron":"aing chee em","ex":{"vi":"Bạn có anh chị em không?","en":"Do you have any siblings?"}},
+        {"vi":"bố mẹ","en":"parents","pron":"boh meh","ex":{"vi":"Bố mẹ tôi sống ở quê.","en":"My parents live in the countryside."},"note":"South: \"ba má\"."}
+      ]
+    },
+    {
+      "id": "a1-p1-l5",
+      "title": "Family 2",
+      "icon": "👵",
+      "words": [
+        {"vi":"ông bà","en":"grandparents","pron":"ohng bah","ex":{"vi":"Ông bà tôi rất khỏe.","en":"My grandparents are very healthy."}},
+        {"vi":"cháu","en":"grandchild; niece; nephew","pron":"chow","ex":{"vi":"Bà có năm đứa cháu.","en":"Grandma has five grandchildren."}},
+        {"vi":"chồng","en":"husband","pron":"chohng","ex":{"vi":"Chồng chị ấy là người Pháp.","en":"Her husband is French."}},
+        {"vi":"vợ","en":"wife","pron":"ver","ex":{"vi":"Vợ tôi làm ở ngân hàng.","en":"My wife works at a bank."}},
+        {"vi":"chú","en":"uncle (father's younger brother)","pron":"choo","ex":{"vi":"Chú tôi có một cửa hàng nhỏ.","en":"My uncle has a small shop."}},
+        {"vi":"bác","en":"uncle; aunt (parent's older sibling)","pron":"bahk","ex":{"vi":"Bác tôi năm nay sáu mươi tuổi.","en":"My uncle is sixty this year."}},
+        {"vi":"dì","en":"aunt (mother's sister)","pron":"zee","ex":{"vi":"Dì tôi sống ở Đà Nẵng.","en":"My aunt lives in Da Nang."}},
+        {"vi":"họ hàng","en":"relatives","pron":"haw hahng","ex":{"vi":"Tết là dịp gặp họ hàng.","en":"Tet is a time to meet relatives."}},
+        {"vi":"kết hôn","en":"to get married","pron":"kayt hohn","ex":{"vi":"Họ kết hôn năm ngoái.","en":"They got married last year."}},
+        {"vi":"độc thân","en":"single (not married)","pron":"dohk thuhn","ex":{"vi":"Anh ấy vẫn còn độc thân.","en":"He is still single."}},
+        {"vi":"em bé","en":"baby","pron":"em beh","ex":{"vi":"Em bé đang ngủ.","en":"The baby is sleeping."}},
+        {"vi":"sinh nhật","en":"birthday","pron":"sing nyuht","ex":{"vi":"Hôm nay là sinh nhật mẹ tôi.","en":"Today is my mother's birthday."}}
+      ]
+    },
+    {
+      "id": "a1-p1-l6",
+      "title": "Numbers 1",
+      "icon": "🔢",
+      "words": [
+        {"vi":"một","en":"one","pron":"moht","ex":{"vi":"Tôi có một con chó.","en":"I have one dog."}},
+        {"vi":"hai","en":"two","pron":"hai","ex":{"vi":"Tôi có hai anh trai.","en":"I have two older brothers."}},
+        {"vi":"ba","en":"three","pron":"bah","ex":{"vi":"Ba người bạn đi ăn phở.","en":"Three friends go to eat pho."},"note":"South: \"ba\" also means \"dad\"."},
+        {"vi":"bốn","en":"four","pron":"bohn","ex":{"vi":"Một năm có bốn mùa.","en":"A year has four seasons."}},
+        {"vi":"năm","en":"five; year","pron":"nam","ex":{"vi":"Cháu tôi năm tuổi.","en":"My grandchild is five years old."}},
+        {"vi":"sáu","en":"six","pron":"sow","ex":{"vi":"Tôi dậy lúc sáu giờ.","en":"I get up at six o'clock."}},
+        {"vi":"bảy","en":"seven","pron":"bai","ex":{"vi":"Một tuần có bảy ngày.","en":"A week has seven days."}},
+        {"vi":"tám","en":"eight","pron":"tahm","ex":{"vi":"Lớp học bắt đầu lúc tám giờ.","en":"Class starts at eight."}},
+        {"vi":"chín","en":"nine; ripe","pron":"cheen","ex":{"vi":"Bây giờ là chín giờ.","en":"It is nine o'clock now."}},
+        {"vi":"mười","en":"ten","pron":"meu-ee","ex":{"vi":"Tôi có mười nghìn đồng.","en":"I have ten thousand dong."},"note":"Becomes \"mươi\" in 20–90: hai mươi."},
+        {"vi":"số","en":"number","pron":"soh","ex":{"vi":"Số điện thoại của bạn là gì?","en":"What is your phone number?"}},
+        {"vi":"mấy","en":"how many (small numbers)","pron":"may","ex":{"vi":"Bạn mấy tuổi?","en":"How old are you?"}}
+      ]
+    },
+    {
+      "id": "a1-p1-l7",
+      "title": "Numbers 2",
+      "icon": "💯",
+      "words": [
+        {"vi":"mười một","en":"eleven","pron":"meu-ee moht","ex":{"vi":"Con tôi mười một tuổi.","en":"My child is eleven."}},
+        {"vi":"hai mươi","en":"twenty","pron":"hai meu-ee","ex":{"vi":"Tôi hai mươi tuổi.","en":"I am twenty years old."}},
+        {"vi":"hai mươi mốt","en":"twenty-one","pron":"hai meu-ee moht","ex":{"vi":"Cô ấy hai mươi mốt tuổi.","en":"She is twenty-one."},"note":"\"một\" becomes \"mốt\" after mươi."},
+        {"vi":"mười lăm","en":"fifteen","pron":"meu-ee lam","ex":{"vi":"Tôi đợi mười lăm phút.","en":"I waited fifteen minutes."},"note":"\"năm\" becomes \"lăm\" after mười/mươi."},
+        {"vi":"trăm","en":"hundred","pron":"cham","ex":{"vi":"Cái áo này giá một trăm nghìn.","en":"This shirt costs one hundred thousand."}},
+        {"vi":"nghìn","en":"thousand","pron":"ngeen","ex":{"vi":"Một cốc cà phê giá hai mươi nghìn.","en":"A cup of coffee costs twenty thousand."},"note":"South: \"ngàn\"."},
+        {"vi":"triệu","en":"million","pron":"chee-oo","ex":{"vi":"Chiếc xe máy này giá ba mươi triệu.","en":"This motorbike costs thirty million."}},
+        {"vi":"tỷ","en":"billion","pron":"tee","ex":{"vi":"Dân số thế giới khoảng tám tỷ người.","en":"The world population is about eight billion."}},
+        {"vi":"linh","en":"and (the zero in 101, 105…)","pron":"ling","ex":{"vi":"Phòng tôi là phòng một trăm linh năm.","en":"My room is room 105."},"note":"South: \"lẻ\"."},
+        {"vi":"thứ nhất","en":"first (ranking)","pron":"theu nyuht","ex":{"vi":"Anh ấy về thứ nhất.","en":"He finished first."}},
+        {"vi":"đầu tiên","en":"first (in order)","pron":"doh tee-uhn","ex":{"vi":"Đây là lần đầu tiên tôi đến Việt Nam.","en":"This is my first time in Vietnam."}},
+        {"vi":"nửa","en":"half","pron":"neu-uh","ex":{"vi":"Tôi ăn nửa cái bánh.","en":"I ate half a cake."}}
+      ]
+    },
+    {
+      "id": "a1-p1-l8",
+      "title": "Languages & Countries",
+      "icon": "🌏",
+      "words": [
+        {"vi":"Việt Nam","en":"Vietnam","pron":"vee-uht nahm","ex":{"vi":"Tôi yêu Việt Nam.","en":"I love Vietnam."}},
+        {"vi":"tiếng Việt","en":"Vietnamese (language)","pron":"tee-uhng vee-uht","ex":{"vi":"Tôi đang học tiếng Việt.","en":"I am learning Vietnamese."}},
+        {"vi":"tiếng Anh","en":"English (language)","pron":"tee-uhng aing","ex":{"vi":"Bạn có nói tiếng Anh không?","en":"Do you speak English?"}},
+        {"vi":"người Mỹ","en":"American (person)","pron":"ngeu-ee mee","ex":{"vi":"Anh ấy là người Mỹ.","en":"He is American."}},
+        {"vi":"nước","en":"country; water","pron":"neu-uhk","ex":{"vi":"Bạn là người nước nào?","en":"Which country are you from?"}},
+        {"vi":"nói","en":"to speak","pron":"noy","ex":{"vi":"Tôi nói tiếng Việt chưa giỏi.","en":"My Vietnamese is not good yet."}},
+        {"vi":"hiểu","en":"to understand","pron":"hee-oo","ex":{"vi":"Tôi không hiểu.","en":"I don't understand."}},
+        {"vi":"học","en":"to study; to learn","pron":"hawk","ex":{"vi":"Tôi học tiếng Việt mỗi ngày.","en":"I study Vietnamese every day."}},
+        {"vi":"biết","en":"to know","pron":"bee-uht","ex":{"vi":"Tôi không biết.","en":"I don't know."}},
+        {"vi":"một chút","en":"a little; a moment","pron":"moht choot","ex":{"vi":"Chờ tôi một chút.","en":"Wait for me a moment."}},
+        {"vi":"đến từ","en":"to come from","pron":"dayn teu","ex":{"vi":"Tôi đến từ nước Anh.","en":"I come from England."}},
+        {"vi":"người nước ngoài","en":"foreigner","pron":"ngeu-ee neu-uhk ngwai","ex":{"vi":"Nhiều người nước ngoài học tiếng Việt.","en":"Many foreigners learn Vietnamese."}}
+      ]
+    }
+  ]
+}
