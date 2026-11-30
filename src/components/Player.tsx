@@ -3,7 +3,7 @@ import type { Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/exercises';
 import type { Word } from '../types';
 import { canonical, sameVietnamese, stripTones } from '../lib/viet';
-import { speak, speechSupported } from '../lib/speech';
+import { hasVietnameseVoice, speak, speechSupported } from '../lib/speech';
 import { useStore } from '../store';
 import { SpeakButton } from './SpeakButton';
 import { ToneTags } from './ToneTags';
@@ -120,8 +120,8 @@ function ListenPrompt({ w }: { w: Word }) {
         <SpeakButton text={w.vi} size="lg" label="Play the audio" />
         <SpeakButton text={w.vi} slow size="lg" label="Play the audio slowly" />
       </div>
-      {(!settings.sound || !speechSupported()) && (
-        <p className="text-sm font-bold text-ink-500" data-testid="muted-fallback">🔇 Sound is off — read the pronunciation: <span className="text-sky-700">/{w.pron}/</span></p>
+      {(!settings.sound || !speechSupported() || !hasVietnameseVoice()) && (
+        <p className="text-sm font-bold text-ink-500" data-testid="muted-fallback">{settings.sound ? 'No Vietnamese voice on this device' : '🔇 Sound is off'} — read the pronunciation: <span className="text-sky-700">/{w.pron}/</span></p>
       )}
     </div>
   );
