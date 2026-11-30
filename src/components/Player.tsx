@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/exercises';
 import type { Word } from '../types';
-import { normalize, sameVietnamese, stripTones } from '../lib/viet';
+import { canonical, normalize, sameVietnamese, stripTones } from '../lib/viet';
 import { speak, speechSupported } from '../lib/speech';
 import { useStore } from '../store';
 import { SpeakButton } from './SpeakButton';
@@ -284,7 +284,7 @@ export function Player({ exercises, mode, hearts, onAnswer, onFinish, onQuit, ti
 
         {ex.kind === 'speak' && !result && (
           <SpeakTask w={ex.word} onResult={(heard) => {
-            const ok = heard === null || normalize(heard).includes(normalize(ex.word.vi));
+            const ok = heard === null || canonical(heard).includes(canonical(ex.word.vi));
             setResult({ ok, msg: heard === null ? undefined : ok ? `We heard “${heard}”. Great!` : `We heard “${heard}”. Listen again and keep practising the tones.` });
             if (ok) onAnswer([ex.word], true);
           }} />
