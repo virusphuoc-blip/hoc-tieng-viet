@@ -27,6 +27,10 @@ export const syllablesOf = (text: string): string[] => text.match(/[\p{L}]+/gu) 
 export const normalize = (s: string) =>
   s.normalize('NFC').toLowerCase().replace(/[.,!?;:…"“”]/g, '').replace(/\s+/g, ' ').trim();
 
+/** True when both texts have the same letters and tones, whatever tone-mark placement (khỏe = khoẻ). */
+export const sameVietnamese = (a: string, b: string) =>
+  stripTones(a) === stripTones(b) && syllablesOf(normalize(a)).map(toneOf).join() === syllablesOf(normalize(b)).map(toneOf).join();
+
 /** Same as normalize but also drops tone marks and đ: used to tell "almost right (tone missing)". */
 export const stripTones = (s: string) =>
   normalize(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');

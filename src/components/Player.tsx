@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/exercises';
 import type { Word } from '../types';
-import { normalize, stripTones } from '../lib/viet';
+import { normalize, sameVietnamese, stripTones } from '../lib/viet';
 import { speak } from '../lib/speech';
 import { useStore } from '../store';
 import { SpeakButton } from './SpeakButton';
@@ -152,7 +152,7 @@ export function Player({ exercises, mode, hearts, onAnswer, onFinish, onQuit, ti
     if (ex.kind === 'reverse' || ex.kind === 'listen' || ex.kind === 'fill') return record(value === w.id, [w]);
     if (ex.kind === 'arrange') return record(tiles.map((t) => ex.tiles[t]).join(' ') === ex.answer.join(' '), [w]);
     if (ex.kind === 'type') {
-      const ok = normalize(value) === normalize(w.vi);
+      const ok = sameVietnamese(value, w.vi);
       const close = !ok && stripTones(value) === stripTones(w.vi);
       return record(ok, [w], close ? 'Almost! Check the tone marks and accents.' : undefined);
     }

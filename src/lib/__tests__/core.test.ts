@@ -3,7 +3,7 @@ import { lessons, levels, words } from '../../data';
 import { buildLesson, buildReview, buildTest, distractors } from '../exercises';
 import { updateWord, weakestWords, wordStatus, INTERVALS } from '../srs';
 import { addXp, checkAchievements, emptyProgress, liveStreak, MAX_HEARTS, regenHearts, HEART_REGEN_MS } from '../gamification';
-import { normalize, stripTones, toneOf } from '../viet';
+import { normalize, sameVietnamese, stripTones, toneOf } from '../viet';
 
 describe('course data', () => {
   it('has A1–B2 levels, Parts and 12-word lessons with 1,000+ words', () => {
@@ -25,6 +25,9 @@ describe('tones', () => {
     expect(normalize(' Xin  Chào! ')).toBe('xin chào');
     expect(stripTones('Xin chào')).toBe(stripTones('xin chao'));
     expect(normalize('xin chao')).not.toBe(normalize('xin chào'));
+    expect(sameVietnamese('khoẻ mạnh', 'khỏe mạnh')).toBe(true);
+    expect(sameVietnamese('Hoà bình!', 'hòa bình')).toBe(true);
+    expect(sameVietnamese('khỏe mảnh', 'khỏe mạnh')).toBe(false);
   });
 });
 
