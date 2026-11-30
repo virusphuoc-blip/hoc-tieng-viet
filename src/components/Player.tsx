@@ -287,6 +287,7 @@ export function Player({ exercises, mode, hearts, onAnswer, onFinish, onQuit, ti
             const ok = heard === null || canonical(heard).includes(canonical(ex.word.vi));
             setResult({ ok, msg: heard === null ? undefined : ok ? `We heard “${heard}”. Great!` : `We heard “${heard}”. Listen again and keep practising the tones.` });
             if (ok) onAnswer([ex.word], true);
+            else setStats((s) => ({ ...s, wrong: s.wrong + 1, combo: 0 }));
           }} />
         )}
       </div>
