@@ -3,7 +3,7 @@ import { alphabet, dialogues, grammar, tones } from '../data';
 import { useStore } from '../store';
 import { SpeakButton } from '../components/SpeakButton';
 import { shuffle } from '../lib/exercises';
-import { speak } from '../lib/speech';
+import { useSpeak } from '../lib/useSpeak';
 import { addXp, XP_PER_CORRECT } from '../lib/gamification';
 import { TONE_INFO, type ToneId } from '../lib/viet';
 import { go } from '../router';
@@ -22,7 +22,8 @@ function Contour({ points }: { points: number[] }) {
 }
 
 function ToneDrill() {
-  const { settings, update } = useStore();
+  const { update } = useStore();
+  const say = useSpeak();
   const pool = useMemo(() => tones.minimalSets.flatMap((s) => s.words.map((w) => ({ ...w, set: s }))), []);
   const [round, setRound] = useState(() => shuffle(pool).slice(0, 10));
   const [i, setI] = useState(0);
@@ -47,7 +48,7 @@ function ToneDrill() {
   return (
     <div className="card space-y-4" data-testid="tone-drill">
       <p className="text-sm font-bold text-ink-500">Question {i + 1}/{round.length} · Listen and choose the word you hear</p>
-      <div className="flex justify-center gap-3"><SpeakButton text={q.vi} size="lg" /><SpeakButton text={q.vi} slow size="lg" /></div>
+      <div className="flex justify-center gap-3"><SpeakButton text={q.vi} size="lg" label="Play the audio" /><SpeakButton text={q.vi} slow size="lg" label="Play the audio slowly" /></div>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {q.set.words.map((w) => (
           <button key={w.vi} lang="vi" onClick={() => answer(w.vi)}
@@ -57,13 +58,14 @@ function ToneDrill() {
           </button>
         ))}
       </div>
-      {pick && <button className="btn-primary w-full" onClick={() => { setI(i + 1); setPick(null); if (settings.sound && round[i + 1]) setTimeout(() => speak(round[i + 1].vi, settings.rate), 200); }}>Continue</button>}
+      {pick && <button className="btn-primary w-full" onClick={() => { setI(i + 1); setPick(null); if (round[i + 1]) setTimeout(() => say(round[i + 1].vi), 200); }}>Continue</button>}
     </div>
   );
 }
 
 export function BasicsScreen({ tab = 'alphabet' }: { tab?: string }) {
   const [open, setOpen] = useState<string | null>(null);
+  const say = useSpeak();
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 pt-4">
       <h1 className="text-2xl font-extrabold">Sounds, tones & grammar</h1>
@@ -78,7 +80,7 @@ export function BasicsScreen({ tab = 'alphabet' }: { tab?: string }) {
           <p className="text-ink-500">{alphabet.intro}</p>
           <div className="grid grid-cols-3 gap-2 sm:grid-cols-5" data-testid="alphabet">
             {alphabet.letters.map((l) => (
-              <button key={l.letter} onClick={() => { setOpen(open === l.letter ? null : l.letter); speak(l.examples[0].vi); }} className={`card p-2 text-center ${open === l.letter ? 'border-brand-400' : ''}`}>
+              <button key={l.letter} onClick={() => { setOpen(open === l.letter ? null : l.letter); say(l.examples[0].vi); }} className={`card p-2 text-center ${open === l.letter ? 'border-brand-400' : ''}`}>
                 <span className="block text-3xl font-extrabold" lang="vi">{l.letter.toUpperCase()}{l.letter}</span>
                 <span className="text-xs text-ink-500">{l.say.split(' (')[0]}</span>
               </button>
@@ -122,7 +124,7 @@ export function BasicsScreen({ tab = 'alphabet' }: { tab?: string }) {
           <h2 className="pt-2 text-xl font-extrabold">Same syllable, different tones</h2>
           {tones.minimalSets.map((s) => (
             <div key={s.base} className="card flex flex-wrap gap-2">
-              {s.words.map((w) => <button key={w.vi} onClick={() => speak(w.vi)} className={`chip px-3 py-2 text-sm ${TONE_INFO[w.tone as ToneId].color}`} lang="vi">🔊 <b>{w.vi}</b> {w.en}</button>)}
+              {s.words.map((w) => <button key={w.vi} onClick={() => say(w.vi)} className={`chip px-3 py-2 text-sm ${TONE_INFO[w.tone as ToneId].color}`} lang="vi">🔊 <b>{w.vi}</b> {w.en}</button>)}
             </div>
           ))}
           <button className="btn-primary w-full" onClick={() => go('basics/drill')}>Practise: tone drill</button>
@@ -142,7 +144,7 @@ export function BasicsScreen({ tab = 'alphabet' }: { tab?: string }) {
       {tab === 'dialogues' && dialogues.dialogues.map((d) => (
         <details key={d.id} className="card" data-testid={`dialogue-${d.id}`}>
           <summary className="cursor-pointer list-none text-lg font-extrabold">{d.icon} {d.title} <span className="chip bg-ink-100 text-ink-700">{d.level}</span><p className="text-sm font-normal text-ink-500">{d.setting}</p></summary>
-          <button className="btn-ghost mt-3 px-3 py-2 text-sm" onClick={() => speak(d.lines.map((l) => l.vi).join(' '))}>▶️ Play whole dialogue</button>
+          <button className="btn-ghost mt-3 px-3 py-2 text-sm" onClick={() => say(d.lines.map((l) => l.vi).join(' '))}>▶️ Play whole dialogue</button>
           <div className="mt-3 space-y-3">
             {d.lines.map((l, k) => (
               <div key={k} className={`flex items-start gap-2 ${k % 2 ? 'flex-row-reverse text-right' : ''}`}>
