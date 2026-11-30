@@ -10,6 +10,7 @@ import type { Level } from '../types';
 export function TestScreen() {
   const { progress: p, update } = useStore();
   const [lv, setLv] = useState<Level | null>(null);
+  const [deadline, setDeadline] = useState(0);
   const [left, setLeft] = useState(0);
   const [score, setScore] = useState<null | number>(null);
   const exercises = useMemo(() => (lv ? buildTest(wordsOfLevel(lv.id), wordsOfLevel(lv.id), lv.test.questions) : []), [lv]);
@@ -23,12 +24,21 @@ export function TestScreen() {
     setScore(pct);
   };
 
+  // Time left comes from a fixed deadline, so a suspended tab cannot gain extra time.
   useEffect(() => {
     if (!lv || score !== null) return;
-    if (left <= 0) return finish(tally.c, tally.n);
-    const t = setTimeout(() => setLeft(left - 1), 1000);
-    return () => clearTimeout(t);
-  }, [lv, left, score]); // eslint-disable-line react-hooks/exhaustive-deps
+    const tick = () => setLeft(Math.max(0, Math.ceil((deadline - Date.now()) / 1000)));
+    const t = setInterval(tick, 500);
+    document.addEventListener('visibilitychange', tick);
+    return () => {
+      clearInterval(t);
+      document.removeEventListener('visibilitychange', tick);
+    };
+  }, [lv, score, deadline]);
+
+  useEffect(() => {
+    if (lv && score === null && deadline && left <= 0) finish(tally.c, tally.n);
+  }, [left]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (lv && score !== null) {
     const pass = score >= lv.test.pass;
@@ -41,8 +51,8 @@ export function TestScreen() {
   }
   if (lv) {
     return <Player exercises={exercises} mode="test" timeLeft={left} onQuit={() => setLv(null)}
-      onAnswer={(_, ok) => setTally((t) => ({ c: t.c + (ok ? 1 : 0), n: t.n + 1 }))}
-      onFinish={(s) => finish(s.correct, s.correct + s.wrong)} />;
+      onAnswer={(_, ok) => { if (Date.now() <= deadline) setTally((t) => ({ c: t.c + (ok ? 1 : 0), n: t.n + 1 })); }}
+      onFinish={(s) => finish(Date.now() <= deadline ? s.correct : tally.c, s.correct + s.wrong)} />;
   }
   return (
     <div className="mx-auto max-w-2xl space-y-4 px-4 pt-4">
@@ -55,7 +65,7 @@ export function TestScreen() {
             <p className="font-extrabold">{l.title}</p>
             <p className="text-xs text-ink-500">{l.test.questions} questions · {l.test.minutes} min · pass {l.test.pass}%{p.tests[l.id] ? ` · best ${p.tests[l.id].best}%` : ''}</p>
           </div>
-          <button className="btn-primary px-4 py-2" data-testid={`start-test-${l.id}`} onClick={() => { setTally({ c: 0, n: 0 }); setLeft(l.test.minutes * 60); setScore(null); setLv(l); }}>Start</button>
+          <button className="btn-primary px-4 py-2" data-testid={`start-test-${l.id}`} onClick={() => { setTally({ c: 0, n: 0 }); setLeft(l.test.minutes * 60); setDeadline(Date.now() + l.test.minutes * 60_000); setScore(null); setLv(l); }}>Start</button>
         </div>
       ))}
     </div>
