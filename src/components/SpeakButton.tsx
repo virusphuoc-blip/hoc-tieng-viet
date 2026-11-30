@@ -7,7 +7,7 @@ export function SpeakButton({ text, size = 'md', slow = false, label }: { text: 
   return (
     <button
       type="button"
-      aria-label={label ?? `Play "${text}"`}
+      aria-label={label ?? `Play "${text}"${slow ? ' slowly' : ''}`}
       title={slow ? 'Play slowly' : 'Play'}
       data-testid="speak"
       onClick={(e) => {

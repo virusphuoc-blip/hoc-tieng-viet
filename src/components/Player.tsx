@@ -3,7 +3,7 @@ import type { Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/exercises';
 import type { Word } from '../types';
 import { normalize, sameVietnamese, stripTones } from '../lib/viet';
-import { speak } from '../lib/speech';
+import { speak, speechSupported } from '../lib/speech';
 import { useStore } from '../store';
 import { SpeakButton } from './SpeakButton';
 import { ToneTags } from './ToneTags';
@@ -111,6 +111,21 @@ function SpeakTask({ w, onResult }: { w: Word; onResult: (heard: string | null) 
     </div>
   );
 }
+/** Audio prompt for listening tasks; labels never reveal the answer, and muted/voiceless learners get the pronunciation guide instead. */
+function ListenPrompt({ w }: { w: Word }) {
+  const { settings } = useStore();
+  return (
+    <div className="mb-6 space-y-2 text-center">
+      <div className="flex justify-center gap-3">
+        <SpeakButton text={w.vi} size="lg" label="Play the audio" />
+        <SpeakButton text={w.vi} slow size="lg" label="Play the audio slowly" />
+      </div>
+      {(!settings.sound || !speechSupported()) && (
+        <p className="text-sm font-bold text-ink-500" data-testid="muted-fallback">🔇 Sound is off — read the pronunciation: <span className="text-sky-700">/{w.pron}/</span></p>
+      )}
+    </div>
+  );
+}
 interface SpeechRec { lang: string; interimResults: boolean; start(): void; onresult: (e: { results: { [i: number]: { [j: number]: { transcript: string } } } }) => void; onerror: () => void; onend: () => void }
 
 export function Player({ exercises, mode, hearts, onAnswer, onFinish, onQuit, timeLeft }: Props) {
@@ -211,7 +226,7 @@ export function Player({ exercises, mode, hearts, onAnswer, onFinish, onQuit, ti
         {(ex.kind === 'reverse' || ex.kind === 'listen') && (
           <>
             {ex.kind === 'reverse' ? <p className="mb-6 text-center text-2xl font-extrabold">“{ex.word.en}”</p> : (
-              <div className="mb-6 flex justify-center gap-3"><SpeakButton text={ex.word.vi} size="lg" /><SpeakButton text={ex.word.vi} slow size="lg" /></div>
+              <ListenPrompt w={ex.word} />
             )}
             <div className="grid grid-cols-2 gap-3">
               {ex.options.map((o) => (
@@ -253,7 +268,7 @@ export function Player({ exercises, mode, hearts, onAnswer, onFinish, onQuit, ti
 
         {ex.kind === 'type' && (
           <>
-            <div className="mb-6 flex justify-center gap-3"><SpeakButton text={ex.word.vi} size="lg" /><SpeakButton text={ex.word.vi} slow size="lg" /></div>
+            <ListenPrompt w={ex.word} />
             <p className="mb-3 text-center text-ink-500">Meaning: <b>{ex.word.en}</b></p>
             <input
               autoFocus disabled={!!result} lang="vi" value={value} onChange={(e) => setValue(e.target.value)}
