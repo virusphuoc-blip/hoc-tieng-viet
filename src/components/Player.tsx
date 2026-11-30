@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import type { Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/exercises';
 import type { Word } from '../types';
-import { canonical, normalize, sameVietnamese, stripTones } from '../lib/viet';
+import { canonical, sameVietnamese, stripTones } from '../lib/viet';
 import { speak, speechSupported } from '../lib/speech';
 import { useStore } from '../store';
 import { SpeakButton } from './SpeakButton';
