@@ -1,8 +1,8 @@
 import type { Progress, Settings } from '../types';
 import { emptyProgress } from './gamification';
 
-const PROGRESS_KEY = 'htv-progress-v1';
-const SETTINGS_KEY = 'htv-settings-v1';
+export const PROGRESS_KEY = 'htv-progress-v1';
+export const SETTINGS_KEY = 'htv-settings-v1';
 
 export const defaultSettings: Settings = { dailyGoal: 20, sound: true, rate: 0.85, fontSize: 'md', showPron: true, editAnswers: true };
 

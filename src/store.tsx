@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { Progress, Settings } from './types';
-import { loadProgress, loadSettings, saveProgress, saveSettings } from './lib/storage';
+import { loadProgress, loadSettings, PROGRESS_KEY, saveProgress, saveSettings, SETTINGS_KEY } from './lib/storage';
 import { checkAchievements, regenHearts, type Achievement } from './lib/gamification';
 
 interface Store {
@@ -36,7 +36,15 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, [settings]);
   useEffect(() => {
     const t = setInterval(() => setProgress((p) => regenHearts(p)), 30_000);
-    return () => clearInterval(t);
+    const sync = (e: StorageEvent) => {
+      if (e.key === PROGRESS_KEY) setProgress(regenHearts(loadProgress()));
+      if (e.key === SETTINGS_KEY) setS(loadSettings());
+    };
+    window.addEventListener('storage', sync);
+    return () => {
+      clearInterval(t);
+      window.removeEventListener('storage', sync);
+    };
   }, []);
 
   const value = useMemo<Store>(

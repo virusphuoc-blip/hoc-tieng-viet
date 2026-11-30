@@ -20,7 +20,7 @@ export const emptyProgress = (): Progress => ({
 
 /** Refills hearts over time (1 every 30 minutes). */
 export function regenHearts(p: Progress, now = Date.now()): Progress {
-  if (p.hearts >= MAX_HEARTS) return p.heartsAt === now ? p : { ...p, heartsAt: now };
+  if (p.hearts >= MAX_HEARTS) return p;
   const gained = Math.floor((now - p.heartsAt) / HEART_REGEN_MS);
   if (gained <= 0) return p;
   const hearts = Math.min(MAX_HEARTS, p.hearts + gained);
