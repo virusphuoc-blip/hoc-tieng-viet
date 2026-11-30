@@ -17,7 +17,13 @@ export function SpeakButton({ text, size = 'md', slow = false, label }: { text: 
       className={`${cls} inline-flex shrink-0 items-center justify-center rounded-2xl bg-sky-500 text-white shadow-btn transition hover:bg-sky-600 active:translate-y-0.5 disabled:opacity-40`}
       disabled={!settings.sound}
     >
-      {slow ? '🐢' : '🔊'}
+      {slow ? (
+        <span className="text-xs font-extrabold">0.5×</span>
+      ) : (
+        <svg viewBox="0 0 24 24" className="h-1/2 w-1/2" fill="currentColor" aria-hidden>
+          <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.47 4.47 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z" />
+        </svg>
+      )}
     </button>
   );
 }
