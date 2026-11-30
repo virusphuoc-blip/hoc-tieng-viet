@@ -28,6 +28,9 @@ describe('tones', () => {
     expect(sameVietnamese('khoẻ mạnh', 'khỏe mạnh')).toBe(true);
     expect(sameVietnamese('Hoà bình!', 'hòa bình')).toBe(true);
     expect(sameVietnamese('khỏe mảnh', 'khỏe mạnh')).toBe(false);
+    expect(sameVietnamese('khong sao', 'không sao')).toBe(false);
+    expect(sameVietnamese('di', 'đi')).toBe(false);
+    expect(sameVietnamese('Cảm ơn', 'cám ơn')).toBe(false);
   });
 });
 
