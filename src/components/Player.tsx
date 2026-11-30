@@ -265,13 +265,13 @@ export function Player({ exercises, mode, hearts, onAnswer, onFinish, onQuit, ti
           </>
         )}
 
-        {ex.kind === 'match' && <Match words={ex.words} onDone={(m, wrongWords) => { if (wrongWords.length) onAnswer(wrongWords, false); onAnswer(ex.words.filter((w) => !wrongWords.includes(w)), true); setResult({ ok: m === 0, msg: m ? `${m} mismatch${m > 1 ? 'es' : ''}` : undefined }); setStats((s) => ({ ...s, correct: s.correct + 1 })); }} />}
+        {ex.kind === 'match' && <Match words={ex.words} onDone={(m, wrongWords) => { if (wrongWords.length) onAnswer(wrongWords, false); onAnswer(ex.words.filter((w) => !wrongWords.includes(w)), true); setResult({ ok: m === 0, msg: m ? `${m} mismatch${m > 1 ? 'es' : ''}` : undefined }); setStats((s) => (m ? { ...s, wrong: s.wrong + 1, combo: 0 } : { ...s, correct: s.correct + 1, combo: s.combo + 1, bestCombo: Math.max(s.bestCombo, s.combo + 1) })); }} />}
 
         {ex.kind === 'speak' && !result && (
           <SpeakTask w={ex.word} onResult={(heard) => {
-            const ok = heard === null || normalize(heard).includes(normalize(ex.word.vi)) || stripTones(heard).includes(stripTones(ex.word.vi));
-            setResult({ ok: true, msg: heard === null ? undefined : ok ? `We heard “${heard}”. Great!` : `We heard “${heard}”. Keep practising the tones!` });
-            onAnswer([ex.word], true);
+            const ok = heard === null || normalize(heard).includes(normalize(ex.word.vi));
+            setResult({ ok, msg: heard === null ? undefined : ok ? `We heard “${heard}”. Great!` : `We heard “${heard}”. Listen again and keep practising the tones.` });
+            if (ok) onAnswer([ex.word], true);
           }} />
         )}
       </div>
@@ -299,7 +299,7 @@ export function Player({ exercises, mode, hearts, onAnswer, onFinish, onQuit, ti
           ) : result ? (
             <button className={`flex-1 ${result.ok ? 'btn-primary' : 'btn bg-red-500 text-white shadow-btn'}`} onClick={next} data-testid="continue">Continue</button>
           ) : ex.kind === 'match' || ex.kind === 'speak' ? (
-            <button className="btn-ghost flex-1" onClick={() => { onAnswer('word' in ex ? [ex.word] : [], true); next(); }}>Skip</button>
+            <button className="btn-ghost flex-1" onClick={next}>Skip</button>
           ) : (
             <button className="btn-primary flex-1" disabled={!canCheck} onClick={check} data-testid="check">Check</button>
           )}
