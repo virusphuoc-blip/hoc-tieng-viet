@@ -10,7 +10,7 @@ export function TopBar() {
       <div className="mx-auto flex max-w-2xl items-center justify-between px-4 py-2">
         <a href="#/learn" className="flex items-center gap-2 font-extrabold text-brand-500">
           <span className="text-2xl">🇻🇳</span>
-          <span className="hidden sm:inline">Learn Vietnamese</span>
+          <span className="text-sm sm:text-base">Learning Vietnamese</span>
         </a>
         <div className="flex items-center gap-3 text-sm font-extrabold">
           <span title="Day streak" data-testid="streak" className="text-orange-500">🔥 {liveStreak(p)}</span>

@@ -1,4 +1,4 @@
-# Learn Vietnamese · Học Tiếng Việt
+# Learning Vietnamese
 
 Free, Duolingo-style web app for foreigners (English speakers) to learn Vietnamese. No account, no backend, no paid APIs.
 
