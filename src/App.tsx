@@ -47,7 +47,12 @@ export default function App() {
       </main>
       {!focus && <Footer />}
       {!focus && <BottomNav active={page} />}
-      {focus && <p className="pb-4 text-center text-[10px] text-ink-300">© 2026 VH Phước. Mọi nội dung thuộc về VH Phước.</p>}
+      {focus && (
+        <div className="pb-4 text-center text-[10px] text-ink-300">
+          <p>© 2026 VH Phước. Mọi nội dung thuộc về VH Phước.</p>
+          <p>Liên hệ: <a href="mailto:lienhe@vhphuoc.io.vn" className="underline hover:text-brand-500">lienhe@vhphuoc.io.vn</a></p>
+        </div>
+      )}
     </div>
   );
 }
