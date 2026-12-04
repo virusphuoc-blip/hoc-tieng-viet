@@ -1,0 +1,122 @@
+{
+  "level": "B2",
+  "part": 1,
+  "title": "Culture & Ideas",
+  "desc": "History, society, beliefs, abstract ideas, formal speech and business",
+  "lessons": [
+    {
+      "id": "b2-p1-l1",
+      "title": "History & Heritage",
+      "icon": "🏯",
+      "words": [
+        {"vi":"lịch sử","en":"history","pron":"lik seu","ex":{"vi":"Tôi thích tìm hiểu lịch sử Việt Nam.","en":"I like learning about Vietnamese history."}},
+        {"vi":"di sản","en":"heritage","pron":"zee sahn","ex":{"vi":"Vịnh Hạ Long là di sản thiên nhiên thế giới.","en":"Ha Long Bay is a World Natural Heritage site."}},
+        {"vi":"di tích","en":"historical site; relic","pron":"zee tik","ex":{"vi":"Văn Miếu là một di tích nổi tiếng.","en":"The Temple of Literature is a famous historical site."}},
+        {"vi":"triều đại","en":"dynasty","pron":"chee-oo dai","ex":{"vi":"Nhà Nguyễn là triều đại cuối cùng của Việt Nam.","en":"The Nguyen was Vietnam's last dynasty."}},
+        {"vi":"vua","en":"king; emperor","pron":"voo-uh","ex":{"vi":"Vua Lý Thái Tổ dời đô về Thăng Long.","en":"King Ly Thai To moved the capital to Thang Long."}},
+        {"vi":"kinh đô","en":"royal capital","pron":"king doh","ex":{"vi":"Huế từng là kinh đô của nhà Nguyễn.","en":"Hue was once the capital of the Nguyen dynasty."}},
+        {"vi":"chiến tranh","en":"war","pron":"chee-uhn chaing","ex":{"vi":"Chiến tranh đã kết thúc từ lâu.","en":"The war ended long ago."}},
+        {"vi":"hòa bình","en":"peace","pron":"hwah bing","ex":{"vi":"Mọi người đều mong hòa bình.","en":"Everyone hopes for peace."}},
+        {"vi":"độc lập","en":"independence; independent","pron":"dohk luhp","ex":{"vi":"Ngày hai tháng chín là ngày Quốc khánh, kỷ niệm độc lập.","en":"September 2nd is National Day, commemorating independence."}},
+        {"vi":"dân tộc","en":"ethnic group; nation","pron":"zuhn tohk","ex":{"vi":"Việt Nam có năm mươi tư dân tộc.","en":"Vietnam has fifty-four ethnic groups."}},
+        {"vi":"cổ kính","en":"ancient; time-worn","pron":"koh king","ex":{"vi":"Phố cổ Hội An rất cổ kính.","en":"Hoi An's old town is very ancient-looking."}},
+        {"vi":"anh hùng","en":"hero","pron":"aing hoong","ex":{"vi":"Ông ấy là một anh hùng dân tộc.","en":"He is a national hero."}}
+      ]
+    },
+    {
+      "id": "b2-p1-l2",
+      "title": "Society & Economy",
+      "icon": "📈",
+      "words": [
+        {"vi":"xã hội","en":"society","pron":"sah hoy","ex":{"vi":"Xã hội đang thay đổi nhanh.","en":"Society is changing fast."}},
+        {"vi":"kinh tế","en":"economy","pron":"king tay","ex":{"vi":"Kinh tế Việt Nam tăng trưởng nhanh.","en":"Vietnam's economy is growing fast."}},
+        {"vi":"chính phủ","en":"government","pron":"ching foo","ex":{"vi":"Chính phủ vừa ban hành chính sách mới.","en":"The government has just issued a new policy."}},
+        {"vi":"chính sách","en":"policy","pron":"ching saik","ex":{"vi":"Chính sách này có lợi cho người dân.","en":"This policy benefits the people."}},
+        {"vi":"thị trường","en":"market (economic)","pron":"thee cheu-uhng","ex":{"vi":"Thị trường bất động sản đang sôi động.","en":"The real-estate market is lively."}},
+        {"vi":"đầu tư","en":"to invest; investment","pron":"doh teu","ex":{"vi":"Nhiều công ty nước ngoài đầu tư vào Việt Nam.","en":"Many foreign companies invest in Vietnam."}},
+        {"vi":"xuất khẩu","en":"to export","pron":"swuht khoh","ex":{"vi":"Việt Nam xuất khẩu nhiều gạo và cà phê.","en":"Vietnam exports a lot of rice and coffee."}},
+        {"vi":"nhập khẩu","en":"to import","pron":"nyuhp khoh","ex":{"vi":"Xe này được nhập khẩu từ Nhật.","en":"This car is imported from Japan."}},
+        {"vi":"thất nghiệp","en":"unemployed; unemployment","pron":"thuht ngee-uhp","ex":{"vi":"Tỷ lệ thất nghiệp đang giảm.","en":"The unemployment rate is falling."}},
+        {"vi":"giàu","en":"rich","pron":"zow","ex":{"vi":"Anh ấy rất giàu nhưng sống giản dị.","en":"He is very rich but lives simply."}},
+        {"vi":"nghèo","en":"poor","pron":"ngeh-oo","ex":{"vi":"Gia đình cô ấy từng rất nghèo.","en":"Her family used to be very poor."}},
+        {"vi":"bình đẳng","en":"equal; equality","pron":"bing dang","ex":{"vi":"Nam nữ bình đẳng.","en":"Men and women are equal."}}
+      ]
+    },
+    {
+      "id": "b2-p1-l3",
+      "title": "Beliefs",
+      "icon": "🛕",
+      "words": [
+        {"vi":"tôn giáo","en":"religion","pron":"tohn zow","ex":{"vi":"Việt Nam có nhiều tôn giáo.","en":"Vietnam has many religions."}},
+        {"vi":"đạo Phật","en":"Buddhism","pron":"dow fuht","ex":{"vi":"Đạo Phật du nhập vào Việt Nam từ rất sớm.","en":"Buddhism came to Vietnam very early."}},
+        {"vi":"Công giáo","en":"Catholicism","pron":"kohng zow","ex":{"vi":"Gia đình tôi theo Công giáo.","en":"My family is Catholic."}},
+        {"vi":"tín ngưỡng","en":"folk belief","pron":"teen ngeu-uhng","ex":{"vi":"Thờ cúng tổ tiên là tín ngưỡng phổ biến.","en":"Ancestor worship is a widespread belief."}},
+        {"vi":"thờ cúng","en":"to worship","pron":"ther koong","ex":{"vi":"Nhà nào cũng thờ cúng ông bà.","en":"Every family worships its grandparents."}},
+        {"vi":"bàn thờ","en":"altar","pron":"bahn ther","ex":{"vi":"Bàn thờ thường đặt ở nơi trang trọng nhất.","en":"The altar is usually placed in the most solemn spot."}},
+        {"vi":"đền","en":"temple (to a deity or hero)","pron":"dayn","ex":{"vi":"Đền Ngọc Sơn nằm trên hồ Hoàn Kiếm.","en":"Ngoc Son Temple is on Hoan Kiem Lake."}},
+        {"vi":"ngày giỗ","en":"death anniversary","pron":"ngai zoh","ex":{"vi":"Hôm nay là ngày giỗ ông nội.","en":"Today is my grandfather's death anniversary."}},
+        {"vi":"may mắn","en":"lucky; luck","pron":"mai man","ex":{"vi":"Chúc bạn may mắn!","en":"Good luck!"}},
+        {"vi":"xui xẻo","en":"unlucky","pron":"soo-ee seh-oo","ex":{"vi":"Hôm nay thật xui xẻo.","en":"Today is really unlucky."}},
+        {"vi":"số phận","en":"fate; destiny","pron":"soh fuhn","ex":{"vi":"Không ai biết trước số phận.","en":"No one knows their fate in advance."}},
+        {"vi":"xem bói","en":"to have one's fortune told","pron":"sem boy","ex":{"vi":"Đầu năm nhiều người đi xem bói.","en":"At the start of the year many people get their fortunes told."}}
+      ]
+    },
+    {
+      "id": "b2-p1-l4",
+      "title": "Abstract Ideas",
+      "icon": "💡",
+      "words": [
+        {"vi":"sự thật","en":"truth","pron":"seu thuht","ex":{"vi":"Hãy nói sự thật.","en":"Please tell the truth."}},
+        {"vi":"kinh nghiệm","en":"experience","pron":"king ngee-uhm","ex":{"vi":"Anh ấy có nhiều kinh nghiệm làm việc.","en":"He has a lot of work experience."}},
+        {"vi":"trách nhiệm","en":"responsibility","pron":"chaik nee-uhm","ex":{"vi":"Đây là trách nhiệm của tôi.","en":"This is my responsibility."}},
+        {"vi":"cơ hội","en":"opportunity; chance","pron":"ker hoy","ex":{"vi":"Đây là cơ hội tốt.","en":"This is a good opportunity."}},
+        {"vi":"thử thách","en":"challenge","pron":"theu thaik","ex":{"vi":"Học tiếng Việt là một thử thách thú vị.","en":"Learning Vietnamese is an interesting challenge."}},
+        {"vi":"mục tiêu","en":"goal; target","pron":"mook tee-oo","ex":{"vi":"Mục tiêu của tôi là nói tiếng Việt trôi chảy.","en":"My goal is to speak Vietnamese fluently."}},
+        {"vi":"thành công","en":"success; successful","pron":"thaing kohng","ex":{"vi":"Chúc bạn thành công!","en":"Wishing you success!"}},
+        {"vi":"thất bại","en":"failure; to fail","pron":"thuht bai","ex":{"vi":"Thất bại là mẹ thành công.","en":"Failure is the mother of success."}},
+        {"vi":"ước mơ","en":"dream; to dream","pron":"eu-uhk mer","ex":{"vi":"Ước mơ của tôi là đi khắp Việt Nam.","en":"My dream is to travel all over Vietnam."}},
+        {"vi":"niềm tin","en":"belief; faith; trust","pron":"nee-uhm teen","ex":{"vi":"Đừng đánh mất niềm tin.","en":"Don't lose faith."}},
+        {"vi":"tự do","en":"freedom; free","pron":"teu zaw","ex":{"vi":"Không có gì quý hơn độc lập, tự do.","en":"Nothing is more precious than independence and freedom."}},
+        {"vi":"giá trị","en":"value","pron":"zah chee","ex":{"vi":"Giá trị gia đình rất quan trọng với người Việt.","en":"Family values are very important to Vietnamese people."}}
+      ]
+    },
+    {
+      "id": "b2-p1-l5",
+      "title": "Formal & Polite Speech",
+      "icon": "🎩",
+      "words": [
+        {"vi":"ạ","en":"(polite particle at end of sentence)","pron":"ah","ex":{"vi":"Cháu chào bác ạ.","en":"Hello (to an elder), respectfully."}},
+        {"vi":"thưa","en":"(respectful address)","pron":"theu-uh","ex":{"vi":"Thưa thầy, em xin phép vào lớp.","en":"Excuse me, teacher, may I come into class?"}},
+        {"vi":"kính gửi","en":"dear (formal letter opening)","pron":"king geu-ee","ex":{"vi":"Kính gửi quý công ty.","en":"Dear Sir or Madam (to the company)."}},
+        {"vi":"quý khách","en":"valued customer(s); guests","pron":"kwee khaik","ex":{"vi":"Kính mời quý khách lên tàu.","en":"Passengers are kindly invited to board."}},
+        {"vi":"xin phép","en":"to ask permission","pron":"seen fep","ex":{"vi":"Tôi xin phép về trước.","en":"Please excuse me, I'll leave first."}},
+        {"vi":"vui lòng","en":"please (formal)","pron":"voo-ee lawng","ex":{"vi":"Vui lòng giữ trật tự.","en":"Please keep quiet."}},
+        {"vi":"trân trọng","en":"respectfully; to cherish","pron":"chuhn chawng","ex":{"vi":"Trân trọng cảm ơn.","en":"Respectfully, thank you."}},
+        {"vi":"làm phiền","en":"to bother; to disturb","pron":"lahm fee-uhn","ex":{"vi":"Xin lỗi đã làm phiền anh.","en":"Sorry to bother you."}},
+        {"vi":"lấy làm tiếc","en":"to regret; to be sorry","pron":"lay lahm tee-uhk","ex":{"vi":"Chúng tôi rất lấy làm tiếc.","en":"We are very sorry."}},
+        {"vi":"xin chia buồn","en":"my condolences","pron":"seen chee-uh boo-uhn","ex":{"vi":"Tôi xin chia buồn cùng gia đình.","en":"My condolences to the family."}},
+        {"vi":"chân thành","en":"sincere; sincerely","pron":"chuhn thaing","ex":{"vi":"Tôi chân thành cảm ơn sự giúp đỡ của anh.","en":"I sincerely thank you for your help."}},
+        {"vi":"hân hạnh","en":"honored; pleased","pron":"huhn haing","ex":{"vi":"Rất hân hạnh được gặp ông.","en":"Very honored to meet you, sir."}}
+      ]
+    },
+    {
+      "id": "b2-p1-l6",
+      "title": "Business",
+      "icon": "🤝",
+      "words": [
+        {"vi":"hợp đồng","en":"contract","pron":"herp dohng","ex":{"vi":"Chúng tôi đã ký hợp đồng.","en":"We have signed the contract."}},
+        {"vi":"đàm phán","en":"to negotiate","pron":"dahm fahn","ex":{"vi":"Hai bên đang đàm phán về giá.","en":"The two sides are negotiating the price."}},
+        {"vi":"đối tác","en":"partner (business)","pron":"doy tahk","ex":{"vi":"Họ là đối tác lâu năm của chúng tôi.","en":"They are our long-term partner."}},
+        {"vi":"doanh nghiệp","en":"enterprise; business","pron":"zwaing ngee-uhp","ex":{"vi":"Doanh nghiệp nhỏ cần nhiều hỗ trợ.","en":"Small businesses need a lot of support."}},
+        {"vi":"doanh thu","en":"revenue","pron":"zwaing thoo","ex":{"vi":"Doanh thu năm nay tăng hai mươi phần trăm.","en":"Revenue rose twenty percent this year."}},
+        {"vi":"lợi nhuận","en":"profit","pron":"ler-ee nywuhn","ex":{"vi":"Lợi nhuận quý này khá cao.","en":"Profit this quarter is quite high."}},
+        {"vi":"cạnh tranh","en":"to compete; competition","pron":"kaing chaing","ex":{"vi":"Thị trường này cạnh tranh rất mạnh.","en":"This market is very competitive."}},
+        {"vi":"thương hiệu","en":"brand","pron":"theu-uhng hee-oo","ex":{"vi":"Đây là thương hiệu cà phê nổi tiếng.","en":"This is a famous coffee brand."}},
+        {"vi":"sản phẩm","en":"product","pron":"sahn fuhm","ex":{"vi":"Sản phẩm này được làm ở Việt Nam.","en":"This product is made in Vietnam."}},
+        {"vi":"dịch vụ","en":"service","pron":"zik voo","ex":{"vi":"Dịch vụ ở khách sạn này rất tốt.","en":"The service at this hotel is very good."}},
+        {"vi":"chất lượng","en":"quality","pron":"chuht leu-uhng","ex":{"vi":"Chất lượng quan trọng hơn số lượng.","en":"Quality is more important than quantity."}},
+        {"vi":"hiệu quả","en":"effective; efficiency","pron":"hee-oo kwah","ex":{"vi":"Cách học này rất hiệu quả.","en":"This way of learning is very effective."}}
+      ]
+    }
+  ]
+}

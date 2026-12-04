@@ -1,0 +1,160 @@
+{
+  "level": "A1",
+  "part": 4,
+  "title": "Everyday Basics",
+  "desc": "Common verbs, adjectives, objects, animals, clothes and places",
+  "lessons": [
+    {
+      "id": "a1-p4-l1",
+      "title": "Basic Verbs 1",
+      "icon": "🏃",
+      "words": [
+        {"vi":"đi","en":"to go","pron":"dee","ex":{"vi":"Tôi đi chợ.","en":"I go to the market."}},
+        {"vi":"đến","en":"to arrive; to come","pron":"dayn","ex":{"vi":"Xe buýt đến rồi.","en":"The bus has arrived."}},
+        {"vi":"về","en":"to return; to go back","pron":"vay","ex":{"vi":"Tôi về nhà lúc sáu giờ.","en":"I go home at six."}},
+        {"vi":"làm","en":"to do; to make; to work","pron":"lahm","ex":{"vi":"Bạn làm gì?","en":"What do you do?"}},
+        {"vi":"xem","en":"to watch","pron":"sem","ex":{"vi":"Tối nay chúng ta xem phim nhé.","en":"Let's watch a movie tonight."}},
+        {"vi":"nghe","en":"to listen; to hear","pron":"ngeh","ex":{"vi":"Tôi thích nghe nhạc.","en":"I like listening to music."}},
+        {"vi":"đọc","en":"to read","pron":"dawk","ex":{"vi":"Tôi đọc sách trước khi ngủ.","en":"I read before going to sleep."}},
+        {"vi":"viết","en":"to write","pron":"vee-uht","ex":{"vi":"Viết tên bạn ở đây.","en":"Write your name here."}},
+        {"vi":"ngủ","en":"to sleep","pron":"ngoo","ex":{"vi":"Tôi ngủ lúc mười một giờ.","en":"I go to sleep at eleven."}},
+        {"vi":"mua","en":"to buy","pron":"moo-uh","ex":{"vi":"Tôi muốn mua cái này.","en":"I want to buy this."}},
+        {"vi":"bán","en":"to sell","pron":"bahn","ex":{"vi":"Chị ấy bán hoa quả ở chợ.","en":"She sells fruit at the market."}},
+        {"vi":"chơi","en":"to play","pron":"cher-ee","ex":{"vi":"Trẻ em chơi trong công viên.","en":"Children play in the park."}}
+      ]
+    },
+    {
+      "id": "a1-p4-l2",
+      "title": "Basic Verbs 2",
+      "icon": "💬",
+      "words": [
+        {"vi":"muốn","en":"to want","pron":"moo-uhn","ex":{"vi":"Tôi muốn đi Đà Lạt.","en":"I want to go to Da Lat."}},
+        {"vi":"thích","en":"to like","pron":"thik","ex":{"vi":"Tôi thích Việt Nam.","en":"I like Vietnam."}},
+        {"vi":"yêu","en":"to love","pron":"ee-oo","ex":{"vi":"Anh yêu em.","en":"I love you. (a man to a woman)"}},
+        {"vi":"cần","en":"to need","pron":"kuhn","ex":{"vi":"Tôi cần giúp đỡ.","en":"I need help."}},
+        {"vi":"có thể","en":"can; to be able to","pron":"kaw thay","ex":{"vi":"Tôi có thể giúp bạn.","en":"I can help you."}},
+        {"vi":"giúp","en":"to help","pron":"zoop","ex":{"vi":"Bạn giúp tôi được không?","en":"Can you help me?"}},
+        {"vi":"hỏi","en":"to ask","pron":"hoy","ex":{"vi":"Cho tôi hỏi một chút.","en":"May I ask something?"}},
+        {"vi":"trả lời","en":"to answer","pron":"chah ler-ee","ex":{"vi":"Anh ấy không trả lời điện thoại.","en":"He doesn't answer the phone."}},
+        {"vi":"đợi","en":"to wait","pron":"der-ee","ex":{"vi":"Tôi đợi bạn ở quán cà phê.","en":"I'll wait for you at the café."},"note":"South: \"chờ\" is more common."},
+        {"vi":"ngồi","en":"to sit","pron":"ngoy","ex":{"vi":"Mời bạn ngồi.","en":"Please sit down."}},
+        {"vi":"đứng","en":"to stand","pron":"deung","ex":{"vi":"Anh ấy đứng ở cửa.","en":"He is standing at the door."}},
+        {"vi":"mở","en":"to open","pron":"mer","ex":{"vi":"Mở cửa sổ ra đi.","en":"Open the window."}}
+      ]
+    },
+    {
+      "id": "a1-p4-l3",
+      "title": "Adjectives 1",
+      "icon": "📏",
+      "words": [
+        {"vi":"to","en":"big","pron":"taw","ex":{"vi":"Nhà này rất to.","en":"This house is very big."},"note":"South: \"lớn\" is more common."},
+        {"vi":"nhỏ","en":"small","pron":"nyaw","ex":{"vi":"Phòng tôi nhỏ.","en":"My room is small."}},
+        {"vi":"dài","en":"long","pron":"zai","ex":{"vi":"Con đường này rất dài.","en":"This road is very long."}},
+        {"vi":"ngắn","en":"short (length)","pron":"ngan","ex":{"vi":"Tóc tôi ngắn.","en":"My hair is short."}},
+        {"vi":"cao","en":"tall; high","pron":"kow","ex":{"vi":"Anh ấy rất cao.","en":"He is very tall."}},
+        {"vi":"thấp","en":"short (height); low","pron":"thuhp","ex":{"vi":"Em gái tôi thấp hơn tôi.","en":"My younger sister is shorter than me."}},
+        {"vi":"mới","en":"new","pron":"mer-ee","ex":{"vi":"Đây là điện thoại mới của tôi.","en":"This is my new phone."}},
+        {"vi":"cũ","en":"old (things)","pron":"koo","ex":{"vi":"Xe máy của tôi cũ rồi.","en":"My motorbike is old."}},
+        {"vi":"già","en":"old (people)","pron":"zah","ex":{"vi":"Ông ấy già rồi nhưng vẫn khỏe.","en":"He is old but still healthy."}},
+        {"vi":"trẻ","en":"young","pron":"cheh","ex":{"vi":"Cô giáo tôi rất trẻ.","en":"My teacher is very young."}},
+        {"vi":"nhanh","en":"fast","pron":"nyaing","ex":{"vi":"Anh ấy đi xe rất nhanh.","en":"He rides very fast."}},
+        {"vi":"chậm","en":"slow","pron":"chuhm","ex":{"vi":"Mạng hôm nay chậm quá.","en":"The internet is so slow today."}}
+      ]
+    },
+    {
+      "id": "a1-p4-l4",
+      "title": "Adjectives 2",
+      "icon": "✨",
+      "words": [
+        {"vi":"đẹp","en":"beautiful","pron":"dep","ex":{"vi":"Hội An rất đẹp.","en":"Hoi An is very beautiful."}},
+        {"vi":"xấu","en":"ugly; bad","pron":"soh","ex":{"vi":"Thời tiết hôm nay xấu.","en":"The weather is bad today."}},
+        {"vi":"tốt","en":"good","pron":"toht","ex":{"vi":"Đây là một ý kiến tốt.","en":"That's a good idea."}},
+        {"vi":"nhiều","en":"many; much","pron":"nee-oo","ex":{"vi":"Hà Nội có nhiều xe máy.","en":"Hanoi has many motorbikes."}},
+        {"vi":"ít","en":"few; little","pron":"eet","ex":{"vi":"Tôi có ít thời gian.","en":"I have little time."}},
+        {"vi":"dễ","en":"easy","pron":"zay","ex":{"vi":"Bài này dễ.","en":"This exercise is easy."}},
+        {"vi":"khó","en":"difficult","pron":"khaw","ex":{"vi":"Tiếng Việt khó không?","en":"Is Vietnamese difficult?"}},
+        {"vi":"đắt","en":"expensive","pron":"dat","ex":{"vi":"Cái này đắt quá!","en":"This is too expensive!"},"note":"South: \"mắc\"."},
+        {"vi":"rẻ","en":"cheap","pron":"zeh","ex":{"vi":"Đồ ăn ở đây rất rẻ.","en":"The food here is very cheap."}},
+        {"vi":"bận","en":"busy","pron":"buhn","ex":{"vi":"Hôm nay tôi rất bận.","en":"I'm very busy today."}},
+        {"vi":"rảnh","en":"free (not busy)","pron":"zaing","ex":{"vi":"Tối nay bạn rảnh không?","en":"Are you free tonight?"}},
+        {"vi":"mệt","en":"tired","pron":"mayt","ex":{"vi":"Tôi mệt quá.","en":"I'm so tired."}}
+      ]
+    },
+    {
+      "id": "a1-p4-l5",
+      "title": "Everyday Things",
+      "icon": "📱",
+      "words": [
+        {"vi":"điện thoại","en":"phone","pron":"dee-uhn thwai","ex":{"vi":"Điện thoại của tôi hết pin.","en":"My phone's battery is dead."}},
+        {"vi":"sách","en":"book","pron":"saik","ex":{"vi":"Đây là sách tiếng Việt.","en":"This is a Vietnamese book."}},
+        {"vi":"bút","en":"pen","pron":"boot","ex":{"vi":"Cho tôi mượn cái bút.","en":"Lend me a pen."}},
+        {"vi":"túi","en":"bag","pron":"too-ee","ex":{"vi":"Túi này của ai?","en":"Whose bag is this?"}},
+        {"vi":"chìa khóa","en":"key","pron":"chee-uh khwah","ex":{"vi":"Tôi bị mất chìa khóa.","en":"I lost my key."}},
+        {"vi":"ví","en":"wallet","pron":"vee","ex":{"vi":"Ví của tôi ở trong túi.","en":"My wallet is in the bag."}},
+        {"vi":"máy tính","en":"computer","pron":"mai ting","ex":{"vi":"Tôi làm việc trên máy tính.","en":"I work on the computer."}},
+        {"vi":"bàn","en":"table; desk","pron":"bahn","ex":{"vi":"Sách ở trên bàn.","en":"The book is on the table."}},
+        {"vi":"ghế","en":"chair","pron":"gay","ex":{"vi":"Cái ghế này rất thoải mái.","en":"This chair is very comfortable."}},
+        {"vi":"cửa","en":"door","pron":"keu-uh","ex":{"vi":"Đóng cửa lại giúp tôi.","en":"Please close the door for me."}},
+        {"vi":"xe máy","en":"motorbike","pron":"seh mai","ex":{"vi":"Ở Việt Nam ai cũng đi xe máy.","en":"In Vietnam everyone rides a motorbike."}},
+        {"vi":"tiền","en":"money","pron":"tee-uhn","ex":{"vi":"Tôi không có tiền.","en":"I have no money."}}
+      ]
+    },
+    {
+      "id": "a1-p4-l6",
+      "title": "Animals",
+      "icon": "🐶",
+      "words": [
+        {"vi":"con chó","en":"dog","pron":"kawn chaw","ex":{"vi":"Con chó nhà tôi rất thông minh.","en":"My dog is very smart."}},
+        {"vi":"con mèo","en":"cat","pron":"kawn meh-oo","ex":{"vi":"Con mèo đang ngủ trên ghế.","en":"The cat is sleeping on the chair."}},
+        {"vi":"con trâu","en":"water buffalo","pron":"kawn choh","ex":{"vi":"Con trâu giúp nông dân cày ruộng.","en":"Water buffaloes help farmers plough the fields."}},
+        {"vi":"con bò","en":"cow","pron":"kawn baw","ex":{"vi":"Con bò đang ăn cỏ.","en":"The cow is eating grass."}},
+        {"vi":"con lợn","en":"pig","pron":"kawn lern","ex":{"vi":"Nhà bà tôi nuôi hai con lợn.","en":"My grandma raises two pigs."},"note":"South: \"con heo\"."},
+        {"vi":"con chim","en":"bird","pron":"kawn cheem","ex":{"vi":"Con chim hót rất hay.","en":"The bird sings beautifully."}},
+        {"vi":"con voi","en":"elephant","pron":"kawn voy","ex":{"vi":"Con voi rất to.","en":"The elephant is very big."}},
+        {"vi":"con khỉ","en":"monkey","pron":"kawn khee","ex":{"vi":"Con khỉ thích ăn chuối.","en":"Monkeys like bananas."}},
+        {"vi":"con vịt","en":"duck","pron":"kawn veet","ex":{"vi":"Con vịt bơi dưới ao.","en":"The duck swims in the pond."}},
+        {"vi":"con rắn","en":"snake","pron":"kawn zan","ex":{"vi":"Có một con rắn trong vườn!","en":"There's a snake in the garden!"}},
+        {"vi":"con muỗi","en":"mosquito","pron":"kawn moo-oy","ex":{"vi":"Một con muỗi vừa cắn tôi.","en":"A mosquito just bit me."}},
+        {"vi":"con vật","en":"animal","pron":"kawn vuht","ex":{"vi":"Bạn thích con vật nào?","en":"Which animal do you like?"}}
+      ]
+    },
+    {
+      "id": "a1-p4-l7",
+      "title": "Clothes",
+      "icon": "👕",
+      "words": [
+        {"vi":"quần áo","en":"clothes","pron":"kwuhn ow","ex":{"vi":"Tôi cần mua quần áo mới.","en":"I need to buy new clothes."}},
+        {"vi":"áo","en":"shirt; top","pron":"ow","ex":{"vi":"Cái áo này đẹp quá.","en":"This shirt is so pretty."}},
+        {"vi":"quần","en":"trousers","pron":"kwuhn","ex":{"vi":"Quần này hơi dài.","en":"These trousers are a bit long."}},
+        {"vi":"váy","en":"skirt; dress","pron":"vai","ex":{"vi":"Cô ấy mặc váy đỏ.","en":"She's wearing a red dress."}},
+        {"vi":"áo dài","en":"ao dai (traditional dress)","pron":"ow zai","ex":{"vi":"Áo dài là trang phục truyền thống của Việt Nam.","en":"The ao dai is Vietnam's traditional dress."}},
+        {"vi":"giày","en":"shoes","pron":"zai","ex":{"vi":"Đôi giày này bao nhiêu tiền?","en":"How much are these shoes?"}},
+        {"vi":"dép","en":"sandals; slippers","pron":"zep","ex":{"vi":"Để dép ở ngoài nhé.","en":"Leave your sandals outside."}},
+        {"vi":"mũ","en":"hat","pron":"moo","ex":{"vi":"Đội mũ bảo hiểm khi đi xe máy.","en":"Wear a helmet when riding a motorbike."},"note":"South: \"nón\"."},
+        {"vi":"áo khoác","en":"jacket","pron":"ow khwahk","ex":{"vi":"Trời lạnh, mặc áo khoác vào.","en":"It's cold, put on a jacket."}},
+        {"vi":"mặc","en":"to wear (clothes)","pron":"mak","ex":{"vi":"Hôm nay bạn mặc gì?","en":"What are you wearing today?"}},
+        {"vi":"nón lá","en":"conical hat","pron":"nawn lah","ex":{"vi":"Nón lá là biểu tượng của Việt Nam.","en":"The conical hat is a symbol of Vietnam."}},
+        {"vi":"kính","en":"glasses","pron":"king","ex":{"vi":"Tôi phải đeo kính để đọc.","en":"I have to wear glasses to read."}}
+      ]
+    },
+    {
+      "id": "a1-p4-l8",
+      "title": "Places",
+      "icon": "🏠",
+      "words": [
+        {"vi":"nhà","en":"house; home","pron":"nyah","ex":{"vi":"Nhà tôi ở gần đây.","en":"My house is near here."}},
+        {"vi":"trường","en":"school","pron":"cheu-uhng","ex":{"vi":"Trường tôi rất lớn.","en":"My school is very big."}},
+        {"vi":"chợ","en":"market","pron":"cher","ex":{"vi":"Mẹ tôi đi chợ mỗi sáng.","en":"My mother goes to the market every morning."}},
+        {"vi":"bệnh viện","en":"hospital","pron":"bayng vee-uhn","ex":{"vi":"Bệnh viện ở đâu?","en":"Where is the hospital?"}},
+        {"vi":"quán cà phê","en":"café","pron":"kwahn kah fay","ex":{"vi":"Chúng ta gặp nhau ở quán cà phê nhé.","en":"Let's meet at the café."}},
+        {"vi":"nhà hàng","en":"restaurant","pron":"nyah hahng","ex":{"vi":"Nhà hàng này rất nổi tiếng.","en":"This restaurant is very famous."}},
+        {"vi":"công viên","en":"park","pron":"kohng vee-uhn","ex":{"vi":"Buổi sáng nhiều người tập thể dục ở công viên.","en":"In the morning many people exercise in the park."}},
+        {"vi":"siêu thị","en":"supermarket","pron":"see-oo thee","ex":{"vi":"Siêu thị mở cửa đến mười giờ tối.","en":"The supermarket is open until 10 p.m."}},
+        {"vi":"ngân hàng","en":"bank","pron":"nguhn hahng","ex":{"vi":"Ngân hàng đóng cửa vào chủ nhật.","en":"The bank is closed on Sundays."}},
+        {"vi":"nhà vệ sinh","en":"toilet","pron":"nyah vay sing","ex":{"vi":"Nhà vệ sinh ở đâu ạ?","en":"Where is the toilet, please?"}},
+        {"vi":"khách sạn","en":"hotel","pron":"khaik sahn","ex":{"vi":"Khách sạn của tôi ở gần biển.","en":"My hotel is near the beach."}},
+        {"vi":"thành phố","en":"city","pron":"thaing foh","ex":{"vi":"Thành phố Hồ Chí Minh là thành phố lớn nhất Việt Nam.","en":"Ho Chi Minh City is the largest city in Vietnam."}}
+      ]
+    }
+  ]
+}

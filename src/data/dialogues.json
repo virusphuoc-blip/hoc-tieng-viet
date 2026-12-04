@@ -1,0 +1,53 @@
+{
+  "dialogues": [
+    { "id": "greeting", "level": "A1", "title": "Saying hello", "icon": "👋", "setting": "Two neighbors meet in the morning.", "lines": [
+      { "who": "Lan", "vi": "Chào anh! Anh khỏe không?", "en": "Hi! How are you?" },
+      { "who": "Minh", "vi": "Chào em! Anh khỏe, cảm ơn em. Còn em?", "en": "Hi! I'm fine, thank you. And you?" },
+      { "who": "Lan", "vi": "Em cũng khỏe. Anh đi làm à?", "en": "I'm fine too. Are you going to work?" },
+      { "who": "Minh", "vi": "Ừ, anh đi làm. Hẹn gặp lại em nhé!", "en": "Yes, I'm going to work. See you later!" },
+      { "who": "Lan", "vi": "Vâng, tạm biệt anh!", "en": "Okay, goodbye!" }
+    ], "vocab": [{ "vi": "khỏe", "en": "well; healthy" }, { "vi": "còn", "en": "and (what about)" }, { "vi": "cũng", "en": "also; too" }, { "vi": "à", "en": "(question particle: right?)" }, { "vi": "hẹn gặp lại", "en": "see you again" }] },
+    { "id": "introduce", "level": "A1", "title": "Introducing yourself", "icon": "🙋", "setting": "A foreigner meets a Vietnamese student.", "lines": [
+      { "who": "Hoa", "vi": "Xin chào! Tôi tên là Hoa. Bạn tên là gì?", "en": "Hello! My name is Hoa. What's your name?" },
+      { "who": "John", "vi": "Chào Hoa! Tôi tên là John. Rất vui được gặp bạn.", "en": "Hi Hoa! My name is John. Nice to meet you." },
+      { "who": "Hoa", "vi": "Bạn là người nước nào?", "en": "Which country are you from?" },
+      { "who": "John", "vi": "Tôi là người Mỹ. Tôi đến từ New York.", "en": "I'm American. I come from New York." },
+      { "who": "Hoa", "vi": "Bạn nói tiếng Việt giỏi quá!", "en": "You speak Vietnamese so well!" },
+      { "who": "John", "vi": "Cảm ơn bạn. Tôi đang học tiếng Việt.", "en": "Thank you. I'm learning Vietnamese." }
+    ], "vocab": [{ "vi": "tên", "en": "name" }, { "vi": "người nước nào", "en": "which nationality" }, { "vi": "đến từ", "en": "to come from" }, { "vi": "giỏi", "en": "good at; skilled" }, { "vi": "đang học", "en": "am learning" }] },
+    { "id": "ordering", "level": "A1", "title": "Ordering food", "icon": "🍜", "setting": "At a pho restaurant in Hanoi.", "lines": [
+      { "who": "Waiter", "vi": "Mời anh ngồi. Anh ăn gì ạ?", "en": "Please have a seat. What would you like to eat?" },
+      { "who": "Tom", "vi": "Cho tôi một bát phở bò.", "en": "One bowl of beef pho, please." },
+      { "who": "Waiter", "vi": "Anh uống gì không ạ?", "en": "Anything to drink?" },
+      { "who": "Tom", "vi": "Cho tôi một cốc trà đá. Đừng cho rau mùi nhé.", "en": "An iced tea, please. No coriander, okay?" },
+      { "who": "Waiter", "vi": "Vâng, anh đợi một chút ạ.", "en": "Sure, please wait a moment." },
+      { "who": "Tom", "vi": "Em ơi, tính tiền!", "en": "Excuse me, the bill please!" },
+      { "who": "Waiter", "vi": "Của anh tất cả là năm mươi lăm nghìn ạ.", "en": "Yours is fifty-five thousand in total." }
+    ], "vocab": [{ "vi": "mời", "en": "please (invite)" }, { "vi": "bát", "en": "bowl" }, { "vi": "trà đá", "en": "iced tea" }, { "vi": "rau mùi", "en": "coriander" }, { "vi": "em ơi", "en": "excuse me (calling a younger person)" }, { "vi": "tính tiền", "en": "the bill; to pay" }] },
+    { "id": "directions", "level": "A2", "title": "Asking for directions", "icon": "🧭", "setting": "A tourist asks a local in Hanoi's Old Quarter.", "lines": [
+      { "who": "Anna", "vi": "Xin lỗi chị, hồ Hoàn Kiếm ở đâu ạ?", "en": "Excuse me, where is Hoan Kiem Lake?" },
+      { "who": "Local", "vi": "Em đi thẳng đường này, đến ngã tư thì rẽ trái.", "en": "Go straight along this street, and at the intersection turn left." },
+      { "who": "Anna", "vi": "Có xa không ạ?", "en": "Is it far?" },
+      { "who": "Local", "vi": "Không xa đâu, đi bộ khoảng mười phút thôi.", "en": "Not far at all, only about a ten-minute walk." },
+      { "who": "Anna", "vi": "Em cảm ơn chị nhiều.", "en": "Thank you very much." },
+      { "who": "Local", "vi": "Không có gì.", "en": "You're welcome." }
+    ], "vocab": [{ "vi": "đi thẳng", "en": "go straight" }, { "vi": "ngã tư", "en": "intersection" }, { "vi": "rẽ trái", "en": "turn left" }, { "vi": "đi bộ", "en": "on foot" }, { "vi": "khoảng", "en": "about; approximately" }, { "vi": "không có gì", "en": "you're welcome" }] },
+    { "id": "shopping", "level": "A2", "title": "Buying at the market", "icon": "🛍️", "setting": "Buying fruit at Ben Thanh Market.", "lines": [
+      { "who": "Mai", "vi": "Chị ơi, xoài này bao nhiêu tiền một cân?", "en": "Excuse me, how much is a kilo of these mangoes?" },
+      { "who": "Seller", "vi": "Sáu mươi nghìn một cân em ạ.", "en": "Sixty thousand a kilo." },
+      { "who": "Mai", "vi": "Đắt quá! Năm mươi nghìn được không chị?", "en": "Too expensive! Is fifty thousand okay?" },
+      { "who": "Seller", "vi": "Thôi được, chị bán cho em. Em lấy mấy cân?", "en": "Alright, I'll sell it to you. How many kilos?" },
+      { "who": "Mai", "vi": "Em lấy hai cân. Gửi chị một trăm nghìn.", "en": "I'll take two kilos. Here's one hundred thousand." },
+      { "who": "Seller", "vi": "Cảm ơn em. Lần sau lại đến nhé!", "en": "Thank you. Come again next time!" }
+    ], "vocab": [{ "vi": "bao nhiêu tiền", "en": "how much" }, { "vi": "cân", "en": "kilogram" }, { "vi": "đắt quá", "en": "too expensive" }, { "vi": "được không", "en": "is that okay?" }, { "vi": "lấy", "en": "to take" }, { "vi": "lần sau", "en": "next time" }] },
+    { "id": "hotel", "level": "A2", "title": "Booking a hotel room", "icon": "🏨", "setting": "At the hotel reception.", "lines": [
+      { "who": "Receptionist", "vi": "Chào anh. Anh cần gì ạ?", "en": "Hello. How can I help you?" },
+      { "who": "David", "vi": "Tôi muốn đặt một phòng đôi cho hai đêm.", "en": "I'd like to book a double room for two nights." },
+      { "who": "Receptionist", "vi": "Dạ, còn phòng ạ. Giá là tám trăm nghìn một đêm, có ăn sáng.", "en": "Yes, we have a room. It's eight hundred thousand a night, breakfast included." },
+      { "who": "David", "vi": "Phòng có điều hòa và Wi-Fi không?", "en": "Does the room have air conditioning and Wi-Fi?" },
+      { "who": "Receptionist", "vi": "Có ạ. Cho em xin hộ chiếu của anh.", "en": "Yes. May I have your passport, please?" },
+      { "who": "David", "vi": "Đây. Mấy giờ phải trả phòng?", "en": "Here you are. What time is check-out?" },
+      { "who": "Receptionist", "vi": "Trả phòng trước mười hai giờ trưa ạ. Phòng anh ở tầng năm.", "en": "Check-out is before twelve noon. Your room is on the fifth floor." }
+    ], "vocab": [{ "vi": "đặt", "en": "to book" }, { "vi": "phòng đôi", "en": "double room" }, { "vi": "ăn sáng", "en": "breakfast" }, { "vi": "điều hòa", "en": "air conditioning" }, { "vi": "hộ chiếu", "en": "passport" }, { "vi": "trả phòng", "en": "to check out" }] }
+  ]
+}

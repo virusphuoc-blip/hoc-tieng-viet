@@ -1,0 +1,141 @@
+{
+  "level": "B1",
+  "part": 1,
+  "title": "Social Life",
+  "desc": "Conversation, opinions, relationships, phone and study",
+  "lessons": [
+    {
+      "id": "b1-p1-l1",
+      "title": "Conversation",
+      "icon": "🗣️",
+      "words": [
+        {"vi":"trò chuyện","en":"to chat","pron":"chaw chwee-uhn","ex":{"vi":"Chúng tôi trò chuyện suốt buổi tối.","en":"We chatted all evening."}},
+        {"vi":"giới thiệu","en":"to introduce","pron":"zer-ee thee-oo","ex":{"vi":"Tôi xin giới thiệu, đây là chị Lan.","en":"Let me introduce, this is Lan."}},
+        {"vi":"làm quen","en":"to get acquainted","pron":"lahm kwen","ex":{"vi":"Rất vui được làm quen với anh.","en":"Very nice to get to know you."}},
+        {"vi":"câu chuyện","en":"story; conversation","pron":"koh chwee-uhn","ex":{"vi":"Câu chuyện này rất thú vị.","en":"This story is very interesting."}},
+        {"vi":"chủ đề","en":"topic","pron":"choo day","ex":{"vi":"Chúng ta đổi chủ đề nhé.","en":"Let's change the topic."}},
+        {"vi":"ý kiến","en":"opinion","pron":"ee kee-uhn","ex":{"vi":"Ý kiến của bạn thế nào?","en":"What is your opinion?"}},
+        {"vi":"đồng ý","en":"to agree","pron":"dohng ee","ex":{"vi":"Tôi hoàn toàn đồng ý với bạn.","en":"I completely agree with you."}},
+        {"vi":"phản đối","en":"to object; to oppose","pron":"fahn doy","ex":{"vi":"Nhiều người phản đối kế hoạch này.","en":"Many people oppose this plan."}},
+        {"vi":"giải thích","en":"to explain","pron":"zai thik","ex":{"vi":"Bạn giải thích lại được không?","en":"Could you explain again?"}},
+        {"vi":"hiểu lầm","en":"to misunderstand","pron":"hee-oo luhm","ex":{"vi":"Xin lỗi, tôi hiểu lầm ý bạn.","en":"Sorry, I misunderstood what you meant."}},
+        {"vi":"thật ra","en":"actually; in fact","pron":"thuht zah","ex":{"vi":"Thật ra tôi không thích cà phê.","en":"Actually, I don't like coffee."}},
+        {"vi":"nói chung","en":"in general","pron":"noy choong","ex":{"vi":"Nói chung, mọi thứ đều ổn.","en":"In general, everything is fine."}}
+      ]
+    },
+    {
+      "id": "b1-p1-l2",
+      "title": "Opinions",
+      "icon": "💭",
+      "words": [
+        {"vi":"nghĩ","en":"to think","pron":"ngee","ex":{"vi":"Tôi nghĩ là ngày mai trời sẽ mưa.","en":"I think it will rain tomorrow."}},
+        {"vi":"cho rằng","en":"to consider; to hold that","pron":"chaw zang","ex":{"vi":"Nhiều người cho rằng tiếng Việt khó.","en":"Many people consider Vietnamese difficult."}},
+        {"vi":"theo tôi","en":"in my opinion","pron":"theh-oo toy","ex":{"vi":"Theo tôi, món này ngon nhất.","en":"In my opinion, this dish is the best."}},
+        {"vi":"tin","en":"to believe","pron":"teen","ex":{"vi":"Tôi tin bạn sẽ làm được.","en":"I believe you can do it."}},
+        {"vi":"chắc chắn","en":"certainly; sure","pron":"chak chan","ex":{"vi":"Tôi chắc chắn sẽ đến.","en":"I will certainly come."}},
+        {"vi":"có lẽ","en":"perhaps; maybe","pron":"kaw leh","ex":{"vi":"Có lẽ anh ấy quên rồi.","en":"Perhaps he forgot."}},
+        {"vi":"quan trọng","en":"important","pron":"kwahn chawng","ex":{"vi":"Điều quan trọng là phải kiên nhẫn.","en":"The important thing is to be patient."}},
+        {"vi":"thú vị","en":"interesting","pron":"thoo vee","ex":{"vi":"Đây là một cuốn sách thú vị.","en":"This is an interesting book."}},
+        {"vi":"nhàm chán","en":"boring","pron":"nyahm chahn","ex":{"vi":"Bộ phim này nhàm chán quá.","en":"This film is so boring."}},
+        {"vi":"hợp lý","en":"reasonable; logical","pron":"herp lee","ex":{"vi":"Giá này rất hợp lý.","en":"This price is very reasonable."}},
+        {"vi":"lợi ích","en":"benefit","pron":"ler-ee ik","ex":{"vi":"Học ngoại ngữ có nhiều lợi ích.","en":"Learning a foreign language has many benefits."}},
+        {"vi":"bất lợi","en":"disadvantage","pron":"buht ler-ee","ex":{"vi":"Không biết tiếng Việt là một bất lợi.","en":"Not knowing Vietnamese is a disadvantage."}}
+      ]
+    },
+    {
+      "id": "b1-p1-l3",
+      "title": "Relationships",
+      "icon": "❤️",
+      "words": [
+        {"vi":"bạn bè","en":"friends","pron":"bahn beh","ex":{"vi":"Tôi có nhiều bạn bè ở Đà Nẵng.","en":"I have many friends in Da Nang."}},
+        {"vi":"bạn thân","en":"close friend","pron":"bahn thuhn","ex":{"vi":"Lan là bạn thân nhất của tôi.","en":"Lan is my best friend."}},
+        {"vi":"người yêu","en":"boyfriend; girlfriend","pron":"ngeu-ee ee-oo","ex":{"vi":"Người yêu của anh ấy là người Huế.","en":"His girlfriend is from Hue."}},
+        {"vi":"hẹn hò","en":"to date","pron":"hen haw","ex":{"vi":"Họ hẹn hò được hai năm rồi.","en":"They have been dating for two years."}},
+        {"vi":"đám cưới","en":"wedding","pron":"dahm keu-ee","ex":{"vi":"Đám cưới của chị tôi vào tháng mười.","en":"My sister's wedding is in October."}},
+        {"vi":"ly hôn","en":"to divorce","pron":"lee hohn","ex":{"vi":"Họ đã ly hôn năm ngoái.","en":"They divorced last year."}},
+        {"vi":"tin tưởng","en":"to trust","pron":"teen teu-uhng","ex":{"vi":"Tôi tin tưởng bạn.","en":"I trust you."}},
+        {"vi":"quan tâm","en":"to care about; interested","pron":"kwahn tuhm","ex":{"vi":"Cảm ơn bạn đã quan tâm.","en":"Thank you for caring."}},
+        {"vi":"cãi nhau","en":"to quarrel","pron":"kai nyow","ex":{"vi":"Hai anh em hay cãi nhau.","en":"The two brothers often quarrel."}},
+        {"vi":"làm lành","en":"to make up","pron":"lahm laing","ex":{"vi":"Họ đã làm lành với nhau.","en":"They have made up with each other."}},
+        {"vi":"tôn trọng","en":"to respect","pron":"tohn chawng","ex":{"vi":"Chúng ta phải tôn trọng người già.","en":"We must respect the elderly."}},
+        {"vi":"chia tay","en":"to break up; to part","pron":"chee-uh tai","ex":{"vi":"Họ chia tay rồi.","en":"They broke up."}}
+      ]
+    },
+    {
+      "id": "b1-p1-l4",
+      "title": "Phone & Internet",
+      "icon": "📲",
+      "words": [
+        {"vi":"gọi điện","en":"to phone; to call","pron":"goy dee-uhn","ex":{"vi":"Tối nay tôi sẽ gọi điện cho bạn.","en":"I'll call you tonight."}},
+        {"vi":"nhắn tin","en":"to text","pron":"nyan teen","ex":{"vi":"Nhắn tin cho tôi khi bạn đến nơi.","en":"Text me when you arrive."}},
+        {"vi":"số điện thoại","en":"phone number","pron":"soh dee-uhn thwai","ex":{"vi":"Cho tôi xin số điện thoại của bạn.","en":"Could I have your phone number?"}},
+        {"vi":"mạng","en":"network; the internet","pron":"mahng","ex":{"vi":"Ở đây mạng rất chậm.","en":"The internet is very slow here."}},
+        {"vi":"trang web","en":"website","pron":"chahng web","ex":{"vi":"Trang web này có tiếng Việt.","en":"This website has a Vietnamese version."}},
+        {"vi":"tải","en":"to download","pron":"tai","ex":{"vi":"Tôi đang tải ứng dụng này.","en":"I'm downloading this app."}},
+        {"vi":"ứng dụng","en":"app; application","pron":"eung zoong","ex":{"vi":"Ứng dụng này giúp học tiếng Việt.","en":"This app helps you learn Vietnamese."}},
+        {"vi":"mạng xã hội","en":"social media","pron":"mahng sah hoy","ex":{"vi":"Giới trẻ dùng mạng xã hội rất nhiều.","en":"Young people use social media a lot."}},
+        {"vi":"đăng","en":"to post","pron":"dang","ex":{"vi":"Cô ấy đăng ảnh lên mạng.","en":"She posted a photo online."}},
+        {"vi":"sạc","en":"to charge (a battery)","pron":"sahk","ex":{"vi":"Tôi cần sạc điện thoại.","en":"I need to charge my phone."}},
+        {"vi":"hết pin","en":"(battery) dead","pron":"hayt peen","ex":{"vi":"Điện thoại tôi hết pin rồi.","en":"My phone battery is dead."}},
+        {"vi":"tín hiệu","en":"signal","pron":"teen hee-oo","ex":{"vi":"Trên núi không có tín hiệu.","en":"There is no signal in the mountains."}}
+      ]
+    },
+    {
+      "id": "b1-p1-l5",
+      "title": "Education",
+      "icon": "🎓",
+      "words": [
+        {"vi":"giáo dục","en":"education","pron":"zow zook","ex":{"vi":"Giáo dục rất được coi trọng ở Việt Nam.","en":"Education is highly valued in Vietnam."}},
+        {"vi":"đại học","en":"university","pron":"dai hawk","ex":{"vi":"Anh ấy học đại học ở Hà Nội.","en":"He studies at university in Hanoi."}},
+        {"vi":"lớp học","en":"class; classroom","pron":"lerp hawk","ex":{"vi":"Lớp học có ba mươi học sinh.","en":"The class has thirty pupils."}},
+        {"vi":"bài tập","en":"exercise; homework","pron":"bai tuhp","ex":{"vi":"Hôm nay có nhiều bài tập quá.","en":"There's so much homework today."}},
+        {"vi":"kỳ thi","en":"exam","pron":"kee thee","ex":{"vi":"Kỳ thi tốt nghiệp sắp đến.","en":"The graduation exam is coming soon."}},
+        {"vi":"điểm","en":"mark; grade; point","pron":"dee-uhm","ex":{"vi":"Em được điểm mười môn toán.","en":"I got a ten in maths."}},
+        {"vi":"tốt nghiệp","en":"to graduate","pron":"toht ngee-uhp","ex":{"vi":"Tôi tốt nghiệp năm hai nghìn hai mươi.","en":"I graduated in 2020."}},
+        {"vi":"học bổng","en":"scholarship","pron":"hawk bohng","ex":{"vi":"Cô ấy được học bổng đi Nhật.","en":"She got a scholarship to Japan."}},
+        {"vi":"môn học","en":"subject (school)","pron":"mohn hawk","ex":{"vi":"Bạn thích môn học nào nhất?","en":"Which subject do you like most?"}},
+        {"vi":"ôn tập","en":"to revise; to review","pron":"ohn tuhp","ex":{"vi":"Tôi đang ôn tập cho kỳ thi.","en":"I'm revising for the exam."}},
+        {"vi":"luyện tập","en":"to practise","pron":"lwee-uhn tuhp","ex":{"vi":"Luyện tập mỗi ngày sẽ giỏi.","en":"Practise every day and you'll be good."}},
+        {"vi":"kiến thức","en":"knowledge","pron":"kee-uhn theuk","ex":{"vi":"Sách cho ta nhiều kiến thức.","en":"Books give us a lot of knowledge."}}
+      ]
+    },
+    {
+      "id": "b1-p1-l6",
+      "title": "Personality",
+      "icon": "🧠",
+      "words": [
+        {"vi":"tính cách","en":"personality","pron":"ting kaik","ex":{"vi":"Tính cách của hai chị em rất khác nhau.","en":"The two sisters have very different personalities."}},
+        {"vi":"hiền","en":"gentle; good-natured","pron":"hee-uhn","ex":{"vi":"Bà tôi rất hiền.","en":"My grandmother is very gentle."}},
+        {"vi":"chăm chỉ","en":"hard-working","pron":"cham chee","ex":{"vi":"Cô ấy là sinh viên chăm chỉ.","en":"She is a hard-working student."}},
+        {"vi":"lười","en":"lazy","pron":"leu-ee","ex":{"vi":"Đừng lười thế!","en":"Don't be so lazy!"}},
+        {"vi":"thông minh","en":"intelligent; smart","pron":"thohng ming","ex":{"vi":"Con bé rất thông minh.","en":"The little girl is very smart."}},
+        {"vi":"hài hước","en":"humorous; funny","pron":"hai heu-uhk","ex":{"vi":"Thầy giáo của tôi rất hài hước.","en":"My teacher is very funny."}},
+        {"vi":"nghiêm túc","en":"serious","pron":"ngee-uhm took","ex":{"vi":"Anh ấy làm việc rất nghiêm túc.","en":"He works very seriously."}},
+        {"vi":"kiên nhẫn","en":"patient","pron":"kee-uhn nyuhn","ex":{"vi":"Học tiếng Việt cần kiên nhẫn.","en":"Learning Vietnamese requires patience."}},
+        {"vi":"nóng tính","en":"hot-tempered","pron":"nawng ting","ex":{"vi":"Ông ấy hơi nóng tính.","en":"He is a bit hot-tempered."}},
+        {"vi":"ích kỷ","en":"selfish","pron":"ik kee","ex":{"vi":"Đừng ích kỷ như vậy.","en":"Don't be so selfish."}},
+        {"vi":"hào phóng","en":"generous","pron":"how fawng","ex":{"vi":"Chị ấy rất hào phóng.","en":"She is very generous."}},
+        {"vi":"nhút nhát","en":"timid; shy","pron":"nyoot nyaht","ex":{"vi":"Hồi nhỏ tôi rất nhút nhát.","en":"I was very shy as a child."}}
+      ]
+    },
+    {
+      "id": "b1-p1-l7",
+      "title": "Plans & Invitations",
+      "icon": "📨",
+      "words": [
+        {"vi":"kế hoạch","en":"plan","pron":"kay hwaik","ex":{"vi":"Kế hoạch cuối tuần của bạn là gì?","en":"What are your plans for the weekend?"}},
+        {"vi":"dự định","en":"to intend; intention","pron":"zeu ding","ex":{"vi":"Tôi dự định học thạc sĩ.","en":"I intend to do a master's degree."}},
+        {"vi":"chuẩn bị","en":"to prepare","pron":"chwuhn bee","ex":{"vi":"Chúng tôi đang chuẩn bị cho chuyến đi.","en":"We are preparing for the trip."}},
+        {"vi":"lời mời","en":"invitation","pron":"ler-ee mer-ee","ex":{"vi":"Cảm ơn lời mời của bạn.","en":"Thank you for your invitation."}},
+        {"vi":"nhận lời","en":"to accept (an invitation)","pron":"nyuhn ler-ee","ex":{"vi":"Tôi nhận lời đi ăn cưới.","en":"I accepted the wedding invitation."}},
+        {"vi":"từ chối","en":"to refuse; to decline","pron":"teu choy","ex":{"vi":"Tôi phải từ chối lời mời này.","en":"I have to decline this invitation."}},
+        {"vi":"hoãn","en":"to postpone","pron":"hwahn","ex":{"vi":"Cuộc họp bị hoãn đến thứ sáu.","en":"The meeting is postponed until Friday."}},
+        {"vi":"hủy","en":"to cancel","pron":"hwee","ex":{"vi":"Chuyến bay bị hủy vì bão.","en":"The flight was cancelled because of the storm."}},
+        {"vi":"đúng giờ","en":"on time; punctual","pron":"doong zer","ex":{"vi":"Xin hãy đến đúng giờ.","en":"Please arrive on time."}},
+        {"vi":"trễ","en":"late","pron":"chay","ex":{"vi":"Xin lỗi, tôi đến trễ.","en":"Sorry, I'm late."},"note":"More common in the South; North also says \"muộn\"."},
+        {"vi":"rủ","en":"to ask (someone) along","pron":"zoo","ex":{"vi":"Bạn tôi rủ tôi đi xem phim.","en":"My friend asked me to go to a movie."}},
+        {"vi":"sắp xếp","en":"to arrange","pron":"sap sayp","ex":{"vi":"Để tôi sắp xếp thời gian.","en":"Let me arrange my time."}}
+      ]
+    }
+  ]
+}

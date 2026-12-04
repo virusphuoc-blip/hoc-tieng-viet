@@ -1,0 +1,160 @@
+{
+  "level": "A2",
+  "part": 2,
+  "title": "Getting Around",
+  "desc": "Directions, transport, the city, travel and hotels",
+  "lessons": [
+    {
+      "id": "a2-p2-l1",
+      "title": "Directions 1",
+      "icon": "🧭",
+      "words": [
+        {"vi":"ở đâu","en":"where","pron":"er doh","ex":{"vi":"Nhà vệ sinh ở đâu?","en":"Where is the toilet?"}},
+        {"vi":"bên trái","en":"on the left","pron":"bayn chai","ex":{"vi":"Ngân hàng ở bên trái.","en":"The bank is on the left."}},
+        {"vi":"bên phải","en":"on the right","pron":"bayn fai","ex":{"vi":"Hiệu sách ở bên phải.","en":"The bookshop is on the right."}},
+        {"vi":"rẽ","en":"to turn","pron":"zeh","ex":{"vi":"Rẽ trái ở đèn đỏ.","en":"Turn left at the traffic light."},"note":"South: \"quẹo\"."},
+        {"vi":"đi thẳng","en":"to go straight","pron":"dee thang","ex":{"vi":"Đi thẳng khoảng hai trăm mét.","en":"Go straight about two hundred meters."}},
+        {"vi":"ngã tư","en":"intersection; crossroads","pron":"ngah teu","ex":{"vi":"Dừng ở ngã tư kia nhé.","en":"Stop at that intersection."}},
+        {"vi":"gần","en":"near","pron":"guhn","ex":{"vi":"Khách sạn ở gần chợ.","en":"The hotel is near the market."}},
+        {"vi":"xa","en":"far","pron":"sah","ex":{"vi":"Sân bay có xa không?","en":"Is the airport far?"}},
+        {"vi":"đối diện","en":"opposite","pron":"doy zee-uhn","ex":{"vi":"Quán phở ở đối diện bưu điện.","en":"The pho shop is opposite the post office."}},
+        {"vi":"bên cạnh","en":"next to","pron":"bayn kaing","ex":{"vi":"Hiệu thuốc ở bên cạnh siêu thị.","en":"The pharmacy is next to the supermarket."}},
+        {"vi":"giữa","en":"between; middle","pron":"zeu-uh","ex":{"vi":"Nhà tôi ở giữa hai cửa hàng.","en":"My house is between two shops."}},
+        {"vi":"đằng sau","en":"behind","pron":"dang sow","ex":{"vi":"Bãi đỗ xe ở đằng sau nhà hàng.","en":"The car park is behind the restaurant."}}
+      ]
+    },
+    {
+      "id": "a2-p2-l2",
+      "title": "Directions 2",
+      "icon": "🗺️",
+      "words": [
+        {"vi":"bản đồ","en":"map","pron":"bahn doh","ex":{"vi":"Bạn có bản đồ không?","en":"Do you have a map?"}},
+        {"vi":"phía trước","en":"in front; ahead","pron":"fee-uh cheu-uhk","ex":{"vi":"Phía trước có một cây xăng.","en":"There's a petrol station ahead."}},
+        {"vi":"trên","en":"on; above","pron":"chayn","ex":{"vi":"Con mèo ở trên bàn.","en":"The cat is on the table."}},
+        {"vi":"dưới","en":"under; below","pron":"zeu-ee","ex":{"vi":"Đôi dép ở dưới gầm giường.","en":"The sandals are under the bed."}},
+        {"vi":"trong","en":"in; inside","pron":"chawng","ex":{"vi":"Chìa khóa ở trong túi.","en":"The key is in the bag."}},
+        {"vi":"ngoài","en":"outside","pron":"ngwai","ex":{"vi":"Trời ngoài kia rất lạnh.","en":"It's very cold outside."}},
+        {"vi":"hướng","en":"direction","pron":"heu-uhng","ex":{"vi":"Đi hướng nào ạ?","en":"Which direction should I go?"}},
+        {"vi":"bắc","en":"north","pron":"bak","ex":{"vi":"Hà Nội ở miền Bắc.","en":"Hanoi is in the North."}},
+        {"vi":"nam","en":"south","pron":"nahm","ex":{"vi":"Cần Thơ ở miền Nam.","en":"Can Tho is in the South."}},
+        {"vi":"đông","en":"east; crowded","pron":"dohng","ex":{"vi":"Mặt trời mọc ở hướng đông.","en":"The sun rises in the east."}},
+        {"vi":"tây","en":"west","pron":"tay","ex":{"vi":"Mặt trời lặn ở hướng tây.","en":"The sun sets in the west."}},
+        {"vi":"lạc đường","en":"to get lost","pron":"lahk deu-uhng","ex":{"vi":"Tôi bị lạc đường rồi.","en":"I'm lost."}}
+      ]
+    },
+    {
+      "id": "a2-p2-l3",
+      "title": "Transport 1",
+      "icon": "🚌",
+      "words": [
+        {"vi":"xe buýt","en":"bus","pron":"seh bweet","ex":{"vi":"Tôi đi làm bằng xe buýt.","en":"I go to work by bus."}},
+        {"vi":"xe đạp","en":"bicycle","pron":"seh dahp","ex":{"vi":"Ở Hội An nhiều người đi xe đạp.","en":"In Hoi An many people ride bicycles."}},
+        {"vi":"ô tô","en":"car","pron":"oh toh","ex":{"vi":"Gia đình tôi có một chiếc ô tô.","en":"My family has a car."},"note":"South also: \"xe hơi\"."},
+        {"vi":"tắc xi","en":"taxi","pron":"tak see","ex":{"vi":"Chúng ta đi tắc xi nhé.","en":"Let's take a taxi."}},
+        {"vi":"xe ôm","en":"motorbike taxi","pron":"seh ohm","ex":{"vi":"Đi xe ôm đến chợ mất mười phút.","en":"Taking a motorbike taxi to the market takes ten minutes."}},
+        {"vi":"tàu hỏa","en":"train","pron":"tow hwah","ex":{"vi":"Tôi đi tàu hỏa từ Hà Nội vào Huế.","en":"I took the train from Hanoi to Hue."},"note":"South: \"xe lửa\"."},
+        {"vi":"máy bay","en":"airplane","pron":"mai bai","ex":{"vi":"Máy bay cất cánh lúc tám giờ.","en":"The plane takes off at eight o'clock."}},
+        {"vi":"thuyền","en":"boat","pron":"thwee-uhn","ex":{"vi":"Chúng tôi đi thuyền trên vịnh Hạ Long.","en":"We took a boat on Ha Long Bay."}},
+        {"vi":"lái xe","en":"to drive","pron":"lai seh","ex":{"vi":"Anh có biết lái xe không?","en":"Can you drive?"}},
+        {"vi":"bằng lái","en":"driving licence","pron":"bang lai","ex":{"vi":"Tôi chưa có bằng lái.","en":"I don't have a driving licence yet."}},
+        {"vi":"đi bộ","en":"to walk; on foot","pron":"dee boh","ex":{"vi":"Từ đây đi bộ năm phút là đến.","en":"It's a five-minute walk from here."}},
+        {"vi":"mũ bảo hiểm","en":"helmet","pron":"moo bow hee-uhm","ex":{"vi":"Đi xe máy phải đội mũ bảo hiểm.","en":"You must wear a helmet on a motorbike."}}
+      ]
+    },
+    {
+      "id": "a2-p2-l4",
+      "title": "Transport 2",
+      "icon": "🚆",
+      "words": [
+        {"vi":"bến xe","en":"bus station","pron":"bayn seh","ex":{"vi":"Bến xe ở đâu?","en":"Where is the bus station?"}},
+        {"vi":"ga","en":"train station","pron":"gah","ex":{"vi":"Tôi đợi bạn ở ga Hà Nội.","en":"I'll wait for you at Hanoi Station."}},
+        {"vi":"sân bay","en":"airport","pron":"suhn bai","ex":{"vi":"Sân bay cách đây hai mươi cây số.","en":"The airport is twenty kilometers from here."}},
+        {"vi":"vé","en":"ticket","pron":"veh","ex":{"vi":"Tôi muốn mua hai vé đi Đà Nẵng.","en":"I'd like two tickets to Da Nang."}},
+        {"vi":"một chiều","en":"one-way","pron":"moht chee-oo","ex":{"vi":"Cho tôi một vé một chiều.","en":"One one-way ticket, please."}},
+        {"vi":"khứ hồi","en":"round-trip","pron":"kheu hoy","ex":{"vi":"Vé khứ hồi giá bao nhiêu?","en":"How much is a round-trip ticket?"}},
+        {"vi":"xuất phát","en":"to depart","pron":"swuht faht","ex":{"vi":"Xe xuất phát lúc bảy giờ sáng.","en":"The bus departs at seven a.m."}},
+        {"vi":"lên xe","en":"to get on (a vehicle)","pron":"layn seh","ex":{"vi":"Mời mọi người lên xe.","en":"Everyone, please get on the bus."}},
+        {"vi":"xuống xe","en":"to get off (a vehicle)","pron":"soo-uhng seh","ex":{"vi":"Tôi muốn xuống xe ở đây.","en":"I want to get off here."}},
+        {"vi":"tắc đường","en":"traffic jam","pron":"tak deu-uhng","ex":{"vi":"Giờ cao điểm hay bị tắc đường.","en":"There are often traffic jams at rush hour."},"note":"South: \"kẹt xe\"."},
+        {"vi":"dừng","en":"to stop","pron":"zeung","ex":{"vi":"Anh dừng ở đây giúp tôi.","en":"Please stop here for me."}},
+        {"vi":"cây số","en":"kilometer","pron":"kay soh","ex":{"vi":"Từ đây đến đó khoảng ba cây số.","en":"It's about three kilometers from here."}}
+      ]
+    },
+    {
+      "id": "a2-p2-l5",
+      "title": "Around Town",
+      "icon": "🏙️",
+      "words": [
+        {"vi":"bưu điện","en":"post office","pron":"beu-oo dee-uhn","ex":{"vi":"Bưu điện mở cửa đến năm giờ.","en":"The post office is open until five."}},
+        {"vi":"hiệu thuốc","en":"pharmacy","pron":"hee-oo thoo-uhk","ex":{"vi":"Gần đây có hiệu thuốc không?","en":"Is there a pharmacy nearby?"},"note":"South: \"nhà thuốc\"."},
+        {"vi":"cây xăng","en":"petrol station","pron":"kay sang","ex":{"vi":"Xe sắp hết xăng, tìm cây xăng đi.","en":"We're almost out of petrol, let's find a petrol station."}},
+        {"vi":"bảo tàng","en":"museum","pron":"bow tahng","ex":{"vi":"Bảo tàng đóng cửa vào thứ hai.","en":"The museum is closed on Mondays."}},
+        {"vi":"chùa","en":"Buddhist temple; pagoda","pron":"choo-uh","ex":{"vi":"Chùa Một Cột ở Hà Nội.","en":"The One Pillar Pagoda is in Hanoi."}},
+        {"vi":"nhà thờ","en":"church","pron":"nyah ther","ex":{"vi":"Nhà thờ Đức Bà ở Thành phố Hồ Chí Minh.","en":"Notre-Dame Cathedral is in Ho Chi Minh City."}},
+        {"vi":"hồ","en":"lake","pron":"hoh","ex":{"vi":"Buổi sáng tôi đi bộ quanh hồ.","en":"In the morning I walk around the lake."}},
+        {"vi":"cầu","en":"bridge","pron":"koh","ex":{"vi":"Cầu Long Biên rất cũ.","en":"Long Bien Bridge is very old."}},
+        {"vi":"phố","en":"street (in town)","pron":"foh","ex":{"vi":"Phố cổ Hà Nội rất đông.","en":"Hanoi's Old Quarter is very crowded."}},
+        {"vi":"vỉa hè","en":"sidewalk; pavement","pron":"vee-uh heh","ex":{"vi":"Người Hà Nội hay ngồi uống trà trên vỉa hè.","en":"Hanoians often sit and drink tea on the sidewalk."}},
+        {"vi":"đèn giao thông","en":"traffic light","pron":"den zow thohng","ex":{"vi":"Dừng lại khi đèn giao thông màu đỏ.","en":"Stop when the traffic light is red."}},
+        {"vi":"bãi đỗ xe","en":"car park","pron":"bai doh seh","ex":{"vi":"Bãi đỗ xe ở tầng hầm.","en":"The car park is in the basement."},"note":"South: \"bãi đậu xe\"."}
+      ]
+    },
+    {
+      "id": "a2-p2-l6",
+      "title": "Travel",
+      "icon": "🧳",
+      "words": [
+        {"vi":"du lịch","en":"to travel; tourism","pron":"zoo lik","ex":{"vi":"Tôi thích đi du lịch.","en":"I love traveling."}},
+        {"vi":"khách du lịch","en":"tourist","pron":"khaik zoo lik","ex":{"vi":"Hội An có rất nhiều khách du lịch.","en":"Hoi An has many tourists."}},
+        {"vi":"hộ chiếu","en":"passport","pron":"hoh chee-oo","ex":{"vi":"Đừng quên mang hộ chiếu.","en":"Don't forget your passport."}},
+        {"vi":"thị thực","en":"visa","pron":"thee theuk","ex":{"vi":"Bạn cần thị thực để vào Việt Nam không?","en":"Do you need a visa to enter Vietnam?"},"note":"Also commonly \"visa\"."},
+        {"vi":"va li","en":"suitcase","pron":"vah lee","ex":{"vi":"Va li của tôi bị mất.","en":"My suitcase is lost."}},
+        {"vi":"hành lý","en":"luggage","pron":"haing lee","ex":{"vi":"Hành lý của bạn nặng bao nhiêu cân?","en":"How many kilos is your luggage?"}},
+        {"vi":"chuyến bay","en":"flight","pron":"chwee-uhn bai","ex":{"vi":"Chuyến bay bị hoãn hai tiếng.","en":"The flight is delayed by two hours."}},
+        {"vi":"biển","en":"sea; beach","pron":"bee-uhn","ex":{"vi":"Chúng tôi đi biển Nha Trang.","en":"We're going to the beach in Nha Trang."}},
+        {"vi":"núi","en":"mountain","pron":"noo-ee","ex":{"vi":"Sa Pa có nhiều núi đẹp.","en":"Sa Pa has many beautiful mountains."}},
+        {"vi":"đảo","en":"island","pron":"dow","ex":{"vi":"Phú Quốc là một hòn đảo lớn.","en":"Phu Quoc is a big island."}},
+        {"vi":"chụp ảnh","en":"to take photos","pron":"choop aing","ex":{"vi":"Ở đây có được chụp ảnh không?","en":"Can I take photos here?"},"note":"South: \"chụp hình\"."},
+        {"vi":"kỳ nghỉ","en":"holiday; vacation","pron":"kee ngee","ex":{"vi":"Kỳ nghỉ hè của bạn thế nào?","en":"How was your summer vacation?"}}
+      ]
+    },
+    {
+      "id": "a2-p2-l7",
+      "title": "At the Hotel",
+      "icon": "🏨",
+      "words": [
+        {"vi":"đặt phòng","en":"to book a room","pron":"dat fawng","ex":{"vi":"Tôi đã đặt phòng qua mạng.","en":"I booked a room online."}},
+        {"vi":"phòng đơn","en":"single room","pron":"fawng dern","ex":{"vi":"Tôi muốn một phòng đơn.","en":"I'd like a single room."}},
+        {"vi":"phòng đôi","en":"double room","pron":"fawng doy","ex":{"vi":"Còn phòng đôi không ạ?","en":"Do you still have a double room?"}},
+        {"vi":"lễ tân","en":"reception","pron":"lay tuhn","ex":{"vi":"Hỏi lễ tân nhé.","en":"Ask the reception."}},
+        {"vi":"nhận phòng","en":"to check in","pron":"nyuhn fawng","ex":{"vi":"Mấy giờ được nhận phòng?","en":"What time can we check in?"}},
+        {"vi":"trả phòng","en":"to check out","pron":"chah fawng","ex":{"vi":"Tôi trả phòng lúc mười hai giờ.","en":"I check out at twelve."}},
+        {"vi":"một đêm","en":"one night","pron":"moht daym","ex":{"vi":"Một đêm giá bao nhiêu?","en":"How much per night?"}},
+        {"vi":"điều hòa","en":"air conditioner","pron":"dee-oo hwah","ex":{"vi":"Điều hòa trong phòng bị hỏng.","en":"The air conditioner in the room is broken."},"note":"South: \"máy lạnh\"."},
+        {"vi":"khăn tắm","en":"bath towel","pron":"khan tam","ex":{"vi":"Cho tôi thêm hai cái khăn tắm.","en":"Two more bath towels, please."}},
+        {"vi":"mật khẩu","en":"password","pron":"muht khoh","ex":{"vi":"Mật khẩu Wi-Fi là gì?","en":"What is the Wi-Fi password?"}},
+        {"vi":"tầng","en":"floor; storey","pron":"tuhng","ex":{"vi":"Phòng tôi ở tầng năm.","en":"My room is on the fifth floor."}},
+        {"vi":"thang máy","en":"lift; elevator","pron":"thahng mai","ex":{"vi":"Thang máy ở bên phải.","en":"The elevator is on the right."}}
+      ]
+    },
+    {
+      "id": "a2-p2-l8",
+      "title": "Asking for Help",
+      "icon": "🆘",
+      "words": [
+        {"vi":"giúp đỡ","en":"to help; help","pron":"zoop der","ex":{"vi":"Cảm ơn bạn đã giúp đỡ.","en":"Thank you for your help."}},
+        {"vi":"cứu","en":"to save; help!","pron":"keu-oo","ex":{"vi":"Cứu tôi với!","en":"Help me!"}},
+        {"vi":"mất","en":"to lose; to take (time)","pron":"muht","ex":{"vi":"Tôi bị mất điện thoại.","en":"I lost my phone."}},
+        {"vi":"tìm","en":"to look for; to find","pron":"teem","ex":{"vi":"Tôi đang tìm khách sạn này.","en":"I'm looking for this hotel."}},
+        {"vi":"công an","en":"police","pron":"kohng ahn","ex":{"vi":"Gọi công an đi!","en":"Call the police!"}},
+        {"vi":"nguy hiểm","en":"dangerous","pron":"ngwee hee-uhm","ex":{"vi":"Bơi ở đây nguy hiểm lắm.","en":"Swimming here is very dangerous."}},
+        {"vi":"cẩn thận","en":"careful","pron":"kuhn thuhn","ex":{"vi":"Cẩn thận, xe đấy!","en":"Careful, there's a vehicle!"}},
+        {"vi":"an toàn","en":"safe","pron":"ahn twahn","ex":{"vi":"Khu này có an toàn không?","en":"Is this area safe?"}},
+        {"vi":"khẩn cấp","en":"emergency; urgent","pron":"khuhn kuhp","ex":{"vi":"Số điện thoại khẩn cấp là gì?","en":"What is the emergency number?"}},
+        {"vi":"chỉ đường","en":"to give directions","pron":"chee deu-uhng","ex":{"vi":"Bạn chỉ đường giúp tôi được không?","en":"Could you give me directions?"}},
+        {"vi":"nói chậm","en":"to speak slowly","pron":"noy chuhm","ex":{"vi":"Bạn nói chậm một chút được không?","en":"Could you speak a bit more slowly?"}},
+        {"vi":"nhắc lại","en":"to repeat","pron":"nyak lai","ex":{"vi":"Xin nhắc lại một lần nữa.","en":"Please repeat that once more."}}
+      ]
+    }
+  ]
+}

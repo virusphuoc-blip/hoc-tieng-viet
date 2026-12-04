@@ -1,0 +1,141 @@
+{
+  "level": "B1",
+  "part": 2,
+  "title": "Vietnamese Society",
+  "desc": "Culture, Tết, customs, news, the environment and linking words",
+  "lessons": [
+    {
+      "id": "b1-p2-l1",
+      "title": "Tết & Holidays",
+      "icon": "🧧",
+      "words": [
+        {"vi":"Tết","en":"Lunar New Year","pron":"tayt","ex":{"vi":"Tết là ngày lễ quan trọng nhất ở Việt Nam.","en":"Tet is the most important holiday in Vietnam."}},
+        {"vi":"năm mới","en":"new year","pron":"nam mer-ee","ex":{"vi":"Chúc mừng năm mới!","en":"Happy New Year!"}},
+        {"vi":"lì xì","en":"lucky money","pron":"lee see","ex":{"vi":"Trẻ em được lì xì ngày Tết.","en":"Children receive lucky money at Tet."}},
+        {"vi":"bánh chưng","en":"square sticky rice cake","pron":"baing cheung","ex":{"vi":"Gia đình tôi gói bánh chưng mỗi dịp Tết.","en":"My family wraps banh chung every Tet."}},
+        {"vi":"hoa đào","en":"peach blossom","pron":"hwah dow","ex":{"vi":"Người miền Bắc chơi hoa đào ngày Tết.","en":"Northerners display peach blossoms at Tet."}},
+        {"vi":"hoa mai","en":"yellow apricot blossom","pron":"hwah mai","ex":{"vi":"Người miền Nam chơi hoa mai ngày Tết.","en":"Southerners display yellow apricot blossoms at Tet."}},
+        {"vi":"giao thừa","en":"New Year's Eve","pron":"zow theu-uh","ex":{"vi":"Đêm giao thừa có bắn pháo hoa.","en":"There are fireworks on New Year's Eve."}},
+        {"vi":"pháo hoa","en":"fireworks","pron":"fow hwah","ex":{"vi":"Pháo hoa rất đẹp.","en":"The fireworks are very beautiful."}},
+        {"vi":"về quê","en":"to go back to one's hometown","pron":"vay kway","ex":{"vi":"Tết này tôi về quê.","en":"This Tet I'm going back to my hometown."}},
+        {"vi":"chúc Tết","en":"to give New Year wishes","pron":"chook tayt","ex":{"vi":"Chúng tôi đi chúc Tết ông bà.","en":"We went to give New Year wishes to our grandparents."}},
+        {"vi":"Trung thu","en":"Mid-Autumn Festival","pron":"choong thoo","ex":{"vi":"Trẻ em rước đèn vào dịp Trung thu.","en":"Children parade with lanterns at the Mid-Autumn Festival."}},
+        {"vi":"ngày lễ","en":"holiday","pron":"ngai lay","ex":{"vi":"Ngày lễ ngân hàng đóng cửa.","en":"Banks are closed on holidays."}}
+      ]
+    },
+    {
+      "id": "b1-p2-l2",
+      "title": "Customs & Etiquette",
+      "icon": "🙏",
+      "words": [
+        {"vi":"phong tục","en":"custom","pron":"fawng took","ex":{"vi":"Mỗi vùng có phong tục riêng.","en":"Each region has its own customs."}},
+        {"vi":"lễ phép","en":"polite; well-mannered","pron":"lay fep","ex":{"vi":"Trẻ em phải lễ phép với người lớn.","en":"Children must be polite to adults."}},
+        {"vi":"lịch sự","en":"polite; courteous","pron":"lik seu","ex":{"vi":"Anh ấy nói chuyện rất lịch sự.","en":"He speaks very politely."}},
+        {"vi":"cúi chào","en":"to bow in greeting","pron":"koo-ee chow","ex":{"vi":"Học sinh cúi chào thầy giáo.","en":"The pupils bow to greet the teacher."}},
+        {"vi":"bằng hai tay","en":"with both hands","pron":"bang hai tai","ex":{"vi":"Hãy đưa đồ cho người lớn bằng hai tay.","en":"Hand things to elders with both hands."}},
+        {"vi":"cởi giày","en":"to take off one's shoes","pron":"ker-ee zai","ex":{"vi":"Cởi giày trước khi vào nhà.","en":"Take off your shoes before entering the house."}},
+        {"vi":"xưng hô","en":"forms of address","pron":"seung hoh","ex":{"vi":"Xưng hô trong tiếng Việt khá phức tạp.","en":"Forms of address in Vietnamese are quite complex."}},
+        {"vi":"người lớn tuổi","en":"elderly person","pron":"ngeu-ee lern too-oy","ex":{"vi":"Hãy nhường ghế cho người lớn tuổi.","en":"Give your seat to elderly people."}},
+        {"vi":"mời trà","en":"to offer tea","pron":"mer-ee chah","ex":{"vi":"Chủ nhà mời trà khách.","en":"The host offers tea to the guests."}},
+        {"vi":"kiêng","en":"to abstain; taboo","pron":"kee-uhng","ex":{"vi":"Ngày Tết người ta kiêng quét nhà.","en":"People avoid sweeping the house at Tet."}},
+        {"vi":"thắp hương","en":"to burn incense","pron":"thap heu-uhng","ex":{"vi":"Bà tôi thắp hương mỗi tối.","en":"My grandmother burns incense every evening."},"note":"South: \"đốt nhang\"."},
+        {"vi":"tổ tiên","en":"ancestors","pron":"toh tee-uhn","ex":{"vi":"Người Việt thờ cúng tổ tiên.","en":"Vietnamese people worship their ancestors."}}
+      ]
+    },
+    {
+      "id": "b1-p2-l3",
+      "title": "Food Culture",
+      "icon": "🍲",
+      "words": [
+        {"vi":"ẩm thực","en":"cuisine","pron":"uhm theuk","ex":{"vi":"Ẩm thực Việt Nam rất phong phú.","en":"Vietnamese cuisine is very rich."}},
+        {"vi":"đặc sản","en":"local specialty","pron":"dak sahn","ex":{"vi":"Bánh đa cua là đặc sản Hải Phòng.","en":"Crab noodle soup is a Hai Phong specialty."}},
+        {"vi":"món chay","en":"vegetarian dish","pron":"mawn chai","ex":{"vi":"Tôi ăn món chay vào ngày rằm.","en":"I eat vegetarian food on the full-moon day."}},
+        {"vi":"quán ăn","en":"eatery","pron":"kwahn an","ex":{"vi":"Quán ăn này lúc nào cũng đông.","en":"This eatery is always crowded."}},
+        {"vi":"gánh hàng rong","en":"street vendor's carrying pole","pron":"gaing hahng zawng","ex":{"vi":"Gánh hàng rong là hình ảnh quen thuộc ở Hà Nội.","en":"Street vendors with carrying poles are a familiar sight in Hanoi."}},
+        {"vi":"gia vị","en":"spice; seasoning","pron":"zah vee","ex":{"vi":"Món này cần thêm gia vị.","en":"This dish needs more seasoning."}},
+        {"vi":"rau thơm","en":"fresh herbs","pron":"zow therm","ex":{"vi":"Người Việt ăn phở với rau thơm.","en":"Vietnamese people eat pho with fresh herbs."}},
+        {"vi":"nước chấm","en":"dipping sauce","pron":"neu-uhk chuhm","ex":{"vi":"Nước chấm này hơi cay.","en":"This dipping sauce is a little spicy."}},
+        {"vi":"mời cơm","en":"to invite to eat","pron":"mer-ee kerm","ex":{"vi":"Ở Việt Nam, trước khi ăn mọi người mời cơm nhau.","en":"In Vietnam, people invite each other to eat before the meal."}},
+        {"vi":"đậm đà","en":"rich (in flavor)","pron":"duhm dah","ex":{"vi":"Nước dùng rất đậm đà.","en":"The broth is very rich."}},
+        {"vi":"thanh đạm","en":"light; simple (food)","pron":"thaing dahm","ex":{"vi":"Bữa ăn của người Huế khá thanh đạm.","en":"Hue meals are quite light."}},
+        {"vi":"cỗ","en":"feast","pron":"koh","ex":{"vi":"Ngày giỗ ông, nhà tôi làm cỗ.","en":"On grandfather's death anniversary, my family makes a feast."}}
+      ]
+    },
+    {
+      "id": "b1-p2-l4",
+      "title": "News & Media",
+      "icon": "📰",
+      "words": [
+        {"vi":"tin tức","en":"news","pron":"teen teuk","ex":{"vi":"Tôi xem tin tức mỗi tối.","en":"I watch the news every evening."}},
+        {"vi":"báo","en":"newspaper","pron":"bow","ex":{"vi":"Ông tôi đọc báo mỗi sáng.","en":"My grandfather reads the newspaper every morning."}},
+        {"vi":"bài báo","en":"article","pron":"bai bow","ex":{"vi":"Bài báo này viết về Hội An.","en":"This article is about Hoi An."}},
+        {"vi":"truyền hình","en":"television (broadcasting)","pron":"chwee-uhn hing","ex":{"vi":"Chương trình truyền hình này rất hay.","en":"This TV programme is very good."}},
+        {"vi":"quảng cáo","en":"advertisement; to advertise","pron":"kwahng kow","ex":{"vi":"Có quá nhiều quảng cáo.","en":"There are too many ads."}},
+        {"vi":"thông tin","en":"information","pron":"thohng teen","ex":{"vi":"Thông tin này có chính xác không?","en":"Is this information accurate?"}},
+        {"vi":"sự kiện","en":"event","pron":"seu kee-uhn","ex":{"vi":"Đây là một sự kiện lớn.","en":"This is a big event."}},
+        {"vi":"xảy ra","en":"to happen","pron":"sai zah","ex":{"vi":"Chuyện gì đã xảy ra?","en":"What happened?"}},
+        {"vi":"nổi tiếng","en":"famous","pron":"noy tee-uhng","ex":{"vi":"Phở là món ăn nổi tiếng nhất.","en":"Pho is the most famous dish."}},
+        {"vi":"phỏng đoán","en":"to guess; speculation","pron":"fawng dwahn","ex":{"vi":"Đó chỉ là phỏng đoán thôi.","en":"That is only a guess."}},
+        {"vi":"tin đồn","en":"rumor","pron":"teen dohn","ex":{"vi":"Đừng tin tin đồn.","en":"Don't believe rumors."}},
+        {"vi":"cập nhật","en":"to update","pron":"kuhp nyuht","ex":{"vi":"Tin tức được cập nhật liên tục.","en":"The news is updated continuously."}}
+      ]
+    },
+    {
+      "id": "b1-p2-l5",
+      "title": "Environment",
+      "icon": "🌱",
+      "words": [
+        {"vi":"môi trường","en":"environment","pron":"moy cheu-uhng","ex":{"vi":"Chúng ta phải bảo vệ môi trường.","en":"We must protect the environment."}},
+        {"vi":"ô nhiễm","en":"pollution; polluted","pron":"oh nee-uhm","ex":{"vi":"Không khí ở thành phố bị ô nhiễm.","en":"The air in the city is polluted."}},
+        {"vi":"rác","en":"rubbish; trash","pron":"zahk","ex":{"vi":"Đừng vứt rác bừa bãi.","en":"Don't litter."}},
+        {"vi":"tái chế","en":"to recycle","pron":"tai chay","ex":{"vi":"Chai nhựa có thể tái chế.","en":"Plastic bottles can be recycled."}},
+        {"vi":"nhựa","en":"plastic","pron":"nyeu-uh","ex":{"vi":"Hạn chế dùng túi nhựa.","en":"Limit the use of plastic bags."}},
+        {"vi":"không khí","en":"air","pron":"khohng khee","ex":{"vi":"Không khí ở quê rất trong lành.","en":"The air in the countryside is very fresh."}},
+        {"vi":"trồng cây","en":"to plant trees","pron":"chohng kay","ex":{"vi":"Học sinh trồng cây trong sân trường.","en":"The pupils plant trees in the schoolyard."}},
+        {"vi":"tiết kiệm điện","en":"to save electricity","pron":"tee-uht kee-uhm dee-uhn","ex":{"vi":"Tắt đèn để tiết kiệm điện.","en":"Turn off the lights to save electricity."}},
+        {"vi":"biến đổi khí hậu","en":"climate change","pron":"bee-uhn doy khee hoh","ex":{"vi":"Biến đổi khí hậu ảnh hưởng đến đồng bằng sông Cửu Long.","en":"Climate change affects the Mekong Delta."}},
+        {"vi":"thiên nhiên","en":"nature","pron":"thee-uhn nee-uhn","ex":{"vi":"Tôi yêu thiên nhiên Việt Nam.","en":"I love Vietnam's nature."}},
+        {"vi":"bảo vệ","en":"to protect","pron":"bow vay","ex":{"vi":"Bảo vệ động vật hoang dã.","en":"Protect wild animals."}},
+        {"vi":"sạch sẽ","en":"clean and tidy","pron":"saik seh","ex":{"vi":"Bãi biển này rất sạch sẽ.","en":"This beach is very clean."}}
+      ]
+    },
+    {
+      "id": "b1-p2-l6",
+      "title": "City & Countryside",
+      "icon": "🌾",
+      "words": [
+        {"vi":"nông thôn","en":"countryside; rural area","pron":"nohng thohn","ex":{"vi":"Bố mẹ tôi sống ở nông thôn.","en":"My parents live in the countryside."}},
+        {"vi":"quê","en":"hometown; countryside","pron":"kway","ex":{"vi":"Quê tôi ở Nam Định.","en":"My hometown is in Nam Dinh."}},
+        {"vi":"làng","en":"village","pron":"lahng","ex":{"vi":"Làng tôi có một cây đa lớn.","en":"My village has a big banyan tree."}},
+        {"vi":"thủ đô","en":"capital city","pron":"thoo doh","ex":{"vi":"Hà Nội là thủ đô của Việt Nam.","en":"Hanoi is the capital of Vietnam."}},
+        {"vi":"tỉnh","en":"province","pron":"ting","ex":{"vi":"Việt Nam có nhiều tỉnh.","en":"Vietnam has many provinces."}},
+        {"vi":"dân số","en":"population","pron":"zuhn soh","ex":{"vi":"Dân số Việt Nam khoảng một trăm triệu người.","en":"Vietnam's population is about one hundred million."}},
+        {"vi":"đông đúc","en":"crowded; bustling","pron":"dohng dook","ex":{"vi":"Thành phố Hồ Chí Minh rất đông đúc.","en":"Ho Chi Minh City is very bustling."}},
+        {"vi":"hiện đại","en":"modern","pron":"hee-uhn dai","ex":{"vi":"Thành phố này rất hiện đại.","en":"This city is very modern."}},
+        {"vi":"truyền thống","en":"tradition; traditional","pron":"chwee-uhn thohng","ex":{"vi":"Áo dài là trang phục truyền thống.","en":"The ao dai is traditional dress."}},
+        {"vi":"cuộc sống","en":"life","pron":"koo-uhk sohng","ex":{"vi":"Cuộc sống ở quê rất bình yên.","en":"Life in the countryside is very peaceful."}},
+        {"vi":"bình yên","en":"peaceful","pron":"bing ee-uhn","ex":{"vi":"Tôi thích những ngày bình yên.","en":"I like peaceful days."}},
+        {"vi":"phát triển","en":"to develop; development","pron":"faht chee-uhn","ex":{"vi":"Kinh tế đang phát triển nhanh.","en":"The economy is developing quickly."}}
+      ]
+    },
+    {
+      "id": "b1-p2-l7",
+      "title": "Linking Words",
+      "icon": "🔗",
+      "words": [
+        {"vi":"vì","en":"because","pron":"vee","ex":{"vi":"Tôi ở nhà vì trời mưa.","en":"I stayed home because it rained."}},
+        {"vi":"nên","en":"so; therefore","pron":"nayn","ex":{"vi":"Trời mưa nên tôi ở nhà.","en":"It rained, so I stayed home."}},
+        {"vi":"nhưng","en":"but","pron":"nyeung","ex":{"vi":"Tôi muốn đi nhưng tôi bận.","en":"I want to go but I'm busy."}},
+        {"vi":"tuy","en":"although","pron":"twee","ex":{"vi":"Tuy mệt nhưng tôi vẫn đi làm.","en":"Although I'm tired, I still go to work."}},
+        {"vi":"nếu","en":"if","pron":"nay-oo","ex":{"vi":"Nếu rảnh thì đến chơi nhé.","en":"If you're free, come over."}},
+        {"vi":"thì","en":"then","pron":"thee","ex":{"vi":"Nếu mưa thì chúng ta ở nhà.","en":"If it rains, then we'll stay home."}},
+        {"vi":"khi","en":"when","pron":"khee","ex":{"vi":"Khi còn nhỏ, tôi sống ở Huế.","en":"When I was little, I lived in Hue."}},
+        {"vi":"trước khi","en":"before","pron":"cheu-uhk khee","ex":{"vi":"Rửa tay trước khi ăn.","en":"Wash your hands before eating."}},
+        {"vi":"sau khi","en":"after","pron":"sow khee","ex":{"vi":"Sau khi ăn, tôi đi dạo.","en":"After eating, I go for a walk."}},
+        {"vi":"mặc dù","en":"even though","pron":"mak zoo","ex":{"vi":"Mặc dù đắt, tôi vẫn mua.","en":"Even though it's expensive, I still bought it."}},
+        {"vi":"ngoài ra","en":"besides; in addition","pron":"ngwai zah","ex":{"vi":"Ngoài ra, tôi còn biết nấu ăn.","en":"In addition, I can also cook."}},
+        {"vi":"cho nên","en":"therefore","pron":"chaw nayn","ex":{"vi":"Tôi ốm, cho nên tôi nghỉ học.","en":"I was sick, therefore I missed school."}}
+      ]
+    }
+  ]
+}

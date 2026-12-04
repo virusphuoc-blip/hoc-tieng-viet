@@ -1,0 +1,141 @@
+{
+  "level": "A1",
+  "part": 2,
+  "title": "Food & Drink",
+  "desc": "Food, drinks, fruit, tastes and eating out",
+  "lessons": [
+    {
+      "id": "a1-p2-l1",
+      "title": "Food 1",
+      "icon": "🍚",
+      "words": [
+        {"vi":"ăn","en":"to eat","pron":"an","ex":{"vi":"Tôi muốn ăn phở.","en":"I want to eat pho."}},
+        {"vi":"cơm","en":"cooked rice; meal","pron":"kerm","ex":{"vi":"Chúng tôi ăn cơm lúc bảy giờ.","en":"We have dinner at seven."}},
+        {"vi":"phở","en":"pho (noodle soup)","pron":"fer","ex":{"vi":"Phở Hà Nội rất ngon.","en":"Hanoi pho is delicious."}},
+        {"vi":"bánh mì","en":"bread; Vietnamese sandwich","pron":"baing mee","ex":{"vi":"Sáng nay tôi ăn bánh mì.","en":"This morning I ate a banh mi."}},
+        {"vi":"thịt","en":"meat","pron":"theet","ex":{"vi":"Tôi không ăn thịt.","en":"I don't eat meat."}},
+        {"vi":"cá","en":"fish","pron":"kah","ex":{"vi":"Mẹ tôi nấu canh cá.","en":"My mother cooks fish soup."}},
+        {"vi":"gà","en":"chicken","pron":"gah","ex":{"vi":"Tôi thích ăn cơm gà.","en":"I like chicken rice."}},
+        {"vi":"trứng","en":"egg","pron":"cheung","ex":{"vi":"Tôi ăn hai quả trứng.","en":"I ate two eggs."}},
+        {"vi":"rau","en":"vegetables","pron":"zow","ex":{"vi":"Bạn nên ăn nhiều rau.","en":"You should eat lots of vegetables."}},
+        {"vi":"bún","en":"rice vermicelli","pron":"boon","ex":{"vi":"Bún chả là món ăn nổi tiếng ở Hà Nội.","en":"Bun cha is a famous dish in Hanoi."}},
+        {"vi":"mì","en":"wheat noodles","pron":"mee","ex":{"vi":"Tối nay tôi ăn mì.","en":"Tonight I'm eating noodles."}},
+        {"vi":"ngon","en":"delicious","pron":"ngawn","ex":{"vi":"Món này rất ngon!","en":"This dish is very tasty!"}}
+      ]
+    },
+    {
+      "id": "a1-p2-l2",
+      "title": "Food 2",
+      "icon": "🥢",
+      "words": [
+        {"vi":"thịt bò","en":"beef","pron":"theet baw","ex":{"vi":"Thịt bò ở đây rất mềm.","en":"The beef here is very tender."}},
+        {"vi":"thịt lợn","en":"pork","pron":"theet lern","ex":{"vi":"Bún chả làm từ thịt lợn.","en":"Bun cha is made from pork."},"note":"South: \"thịt heo\"."},
+        {"vi":"tôm","en":"shrimp","pron":"tohm","ex":{"vi":"Tôm này rất tươi.","en":"This shrimp is very fresh."}},
+        {"vi":"cua","en":"crab","pron":"koo-uh","ex":{"vi":"Tôi muốn ăn cua.","en":"I want to eat crab."}},
+        {"vi":"đậu phụ","en":"tofu","pron":"doh foo","ex":{"vi":"Tôi ăn chay nên ăn nhiều đậu phụ.","en":"I'm vegetarian, so I eat a lot of tofu."},"note":"South: \"đậu hũ\"."},
+        {"vi":"canh","en":"clear soup","pron":"kaing","ex":{"vi":"Bữa cơm Việt thường có canh.","en":"A Vietnamese meal usually has soup."}},
+        {"vi":"muối","en":"salt","pron":"moo-oy","ex":{"vi":"Cho thêm một chút muối.","en":"Add a little salt."}},
+        {"vi":"đường","en":"sugar; road","pron":"deu-uhng","ex":{"vi":"Tôi uống cà phê không đường.","en":"I drink coffee without sugar."}},
+        {"vi":"nước mắm","en":"fish sauce","pron":"neu-uhk mam","ex":{"vi":"Người Việt ăn nước mắm hằng ngày.","en":"Vietnamese people eat fish sauce every day."}},
+        {"vi":"gạo","en":"uncooked rice","pron":"gow","ex":{"vi":"Việt Nam xuất khẩu nhiều gạo.","en":"Vietnam exports a lot of rice."}},
+        {"vi":"bữa sáng","en":"breakfast","pron":"beu-uh sahng","ex":{"vi":"Bữa sáng của tôi là bánh mì.","en":"My breakfast is a banh mi."}},
+        {"vi":"bữa tối","en":"dinner","pron":"beu-uh toy","ex":{"vi":"Bữa tối nhà tôi lúc bảy giờ.","en":"Dinner at my home is at seven."}}
+      ]
+    },
+    {
+      "id": "a1-p2-l3",
+      "title": "Drinks",
+      "icon": "🥤",
+      "words": [
+        {"vi":"uống","en":"to drink","pron":"oo-uhng","ex":{"vi":"Bạn muốn uống gì?","en":"What would you like to drink?"}},
+        {"vi":"nước lọc","en":"drinking water","pron":"neu-uhk lawk","ex":{"vi":"Cho tôi một chai nước lọc.","en":"A bottle of water for me, please."},"note":"South also: \"nước suối\" (bottled water)."},
+        {"vi":"cà phê","en":"coffee","pron":"kah fay","ex":{"vi":"Tôi uống cà phê mỗi sáng.","en":"I drink coffee every morning."}},
+        {"vi":"cà phê sữa đá","en":"iced milk coffee","pron":"kah fay seu-uh dah","ex":{"vi":"Cho tôi một cà phê sữa đá.","en":"One iced milk coffee for me."}},
+        {"vi":"trà","en":"tea","pron":"chah","ex":{"vi":"Người Việt hay uống trà xanh.","en":"Vietnamese people often drink green tea."},"note":"North also: \"chè\"."},
+        {"vi":"sữa","en":"milk","pron":"seu-uh","ex":{"vi":"Em bé uống sữa.","en":"The baby drinks milk."}},
+        {"vi":"bia","en":"beer","pron":"bee-uh","ex":{"vi":"Anh ấy uống hai chai bia.","en":"He drank two bottles of beer."}},
+        {"vi":"nước cam","en":"orange juice","pron":"neu-uhk kahm","ex":{"vi":"Tôi muốn một cốc nước cam.","en":"I'd like a glass of orange juice."}},
+        {"vi":"đá","en":"ice; stone","pron":"dah","ex":{"vi":"Không đá, cảm ơn.","en":"No ice, thanks."}},
+        {"vi":"cốc","en":"glass; cup","pron":"kohk","ex":{"vi":"Cho tôi một cốc trà.","en":"A cup of tea for me."},"note":"South: \"ly\"."},
+        {"vi":"chai","en":"bottle","pron":"chai","ex":{"vi":"Một chai nước bao nhiêu tiền?","en":"How much is a bottle of water?"}},
+        {"vi":"khát","en":"thirsty","pron":"khaht","ex":{"vi":"Tôi khát quá!","en":"I'm so thirsty!"}}
+      ]
+    },
+    {
+      "id": "a1-p2-l4",
+      "title": "Fruit",
+      "icon": "🥭",
+      "words": [
+        {"vi":"hoa quả","en":"fruit","pron":"hwah kwah","ex":{"vi":"Tôi thích ăn hoa quả.","en":"I like eating fruit."},"note":"South: \"trái cây\"."},
+        {"vi":"quả","en":"(classifier for fruit); fruit","pron":"kwah","ex":{"vi":"Cho tôi hai quả xoài.","en":"Give me two mangoes."},"note":"South: \"trái\"."},
+        {"vi":"chuối","en":"banana","pron":"choo-oy","ex":{"vi":"Chuối ở Việt Nam rất rẻ.","en":"Bananas in Vietnam are very cheap."}},
+        {"vi":"xoài","en":"mango","pron":"swai","ex":{"vi":"Xoài này rất ngọt.","en":"This mango is very sweet."}},
+        {"vi":"táo","en":"apple","pron":"tow","ex":{"vi":"Tôi ăn một quả táo mỗi ngày.","en":"I eat an apple every day."}},
+        {"vi":"cam","en":"orange","pron":"kahm","ex":{"vi":"Cam này chua quá.","en":"This orange is too sour."}},
+        {"vi":"dưa hấu","en":"watermelon","pron":"zeu-uh hoh","ex":{"vi":"Dưa hấu rất mát vào mùa hè.","en":"Watermelon is refreshing in summer."}},
+        {"vi":"dứa","en":"pineapple","pron":"zeu-uh","ex":{"vi":"Dứa có vị chua ngọt.","en":"Pineapple tastes sweet and sour."},"note":"South: \"thơm\" or \"khóm\"."},
+        {"vi":"dừa","en":"coconut","pron":"zeu-uh","ex":{"vi":"Bến Tre có rất nhiều dừa.","en":"Ben Tre has a lot of coconuts."}},
+        {"vi":"nho","en":"grape","pron":"nyaw","ex":{"vi":"Nho này không có hạt.","en":"These grapes are seedless."}},
+        {"vi":"sầu riêng","en":"durian","pron":"soh zee-uhng","ex":{"vi":"Sầu riêng có mùi rất mạnh.","en":"Durian has a very strong smell."}},
+        {"vi":"thanh long","en":"dragon fruit","pron":"thaing lawng","ex":{"vi":"Ruột thanh long màu trắng hoặc đỏ.","en":"Dragon fruit flesh is white or red."}}
+      ]
+    },
+    {
+      "id": "a1-p2-l5",
+      "title": "At the Table",
+      "icon": "🍽️",
+      "words": [
+        {"vi":"bữa trưa","en":"lunch","pron":"beu-uh cheu-uh","ex":{"vi":"Chúng ta ăn bữa trưa ở đâu?","en":"Where shall we have lunch?"}},
+        {"vi":"đũa","en":"chopsticks","pron":"doo-uh","ex":{"vi":"Bạn biết dùng đũa không?","en":"Can you use chopsticks?"}},
+        {"vi":"bát","en":"bowl","pron":"baht","ex":{"vi":"Cho tôi một bát phở.","en":"One bowl of pho for me."},"note":"South: \"tô\" (big bowl), \"chén\" (small bowl)."},
+        {"vi":"thìa","en":"spoon","pron":"thee-uh","ex":{"vi":"Cho tôi xin một cái thìa.","en":"Could I have a spoon?"},"note":"South: \"muỗng\"."},
+        {"vi":"đĩa","en":"plate","pron":"dee-uh","ex":{"vi":"Đĩa này bẩn rồi.","en":"This plate is dirty."},"note":"South: \"dĩa\"."},
+        {"vi":"đói","en":"hungry","pron":"doy","ex":{"vi":"Tôi đói rồi.","en":"I'm hungry now."}},
+        {"vi":"no","en":"full (after eating)","pron":"naw","ex":{"vi":"Tôi no rồi, cảm ơn.","en":"I'm full, thank you."}},
+        {"vi":"nấu","en":"to cook","pron":"noh","ex":{"vi":"Mẹ tôi đang nấu cơm.","en":"My mother is cooking."}},
+        {"vi":"món ăn","en":"dish (food)","pron":"mawn an","ex":{"vi":"Món ăn yêu thích của bạn là gì?","en":"What is your favorite dish?"}},
+        {"vi":"thực đơn","en":"menu","pron":"theuk dern","ex":{"vi":"Cho tôi xem thực đơn.","en":"Let me see the menu."}},
+        {"vi":"gọi món","en":"to order (food)","pron":"goy mawn","ex":{"vi":"Chúng tôi muốn gọi món.","en":"We'd like to order."}},
+        {"vi":"tính tiền","en":"to pay the bill","pron":"ting tee-uhn","ex":{"vi":"Em ơi, tính tiền!","en":"Excuse me, the bill please!"}}
+      ]
+    },
+    {
+      "id": "a1-p2-l6",
+      "title": "Tastes",
+      "icon": "😋",
+      "words": [
+        {"vi":"ngọt","en":"sweet","pron":"ngawt","ex":{"vi":"Bánh này ngọt quá.","en":"This cake is too sweet."}},
+        {"vi":"chua","en":"sour","pron":"choo-uh","ex":{"vi":"Canh chua là món ăn miền Nam.","en":"Sour soup is a Southern dish."}},
+        {"vi":"cay","en":"spicy","pron":"kai","ex":{"vi":"Tôi không ăn được cay.","en":"I can't eat spicy food."}},
+        {"vi":"mặn","en":"salty","pron":"man","ex":{"vi":"Món này hơi mặn.","en":"This dish is a bit salty."}},
+        {"vi":"đắng","en":"bitter","pron":"dang","ex":{"vi":"Cà phê đen rất đắng.","en":"Black coffee is very bitter."}},
+        {"vi":"nóng","en":"hot","pron":"nawng","ex":{"vi":"Phở còn nóng.","en":"The pho is still hot."}},
+        {"vi":"lạnh","en":"cold","pron":"laing","ex":{"vi":"Tôi muốn uống bia lạnh.","en":"I want a cold beer."}},
+        {"vi":"tươi","en":"fresh","pron":"teu-ee","ex":{"vi":"Rau ở chợ rất tươi.","en":"Vegetables at the market are very fresh."}},
+        {"vi":"ớt","en":"chili","pron":"ert","ex":{"vi":"Cho thêm ớt nhé.","en":"Add more chili, please."}},
+        {"vi":"tỏi","en":"garlic","pron":"toy","ex":{"vi":"Món này có nhiều tỏi.","en":"This dish has a lot of garlic."}},
+        {"vi":"chanh","en":"lime; lemon","pron":"chaing","ex":{"vi":"Cho tôi một ít chanh.","en":"Give me a little lime."}},
+        {"vi":"thơm","en":"fragrant","pron":"therm","ex":{"vi":"Phở thơm quá!","en":"The pho smells so good!"},"note":"South: \"thơm\" also means pineapple."}
+      ]
+    },
+    {
+      "id": "a1-p2-l7",
+      "title": "Cooking & Dishes",
+      "icon": "🥬",
+      "words": [
+        {"vi":"rau muống","en":"water spinach","pron":"zow moo-uhng","ex":{"vi":"Rau muống xào tỏi rất ngon.","en":"Stir-fried water spinach with garlic is delicious."}},
+        {"vi":"cà chua","en":"tomato","pron":"kah choo-uh","ex":{"vi":"Cho thêm cà chua vào canh.","en":"Add tomato to the soup."}},
+        {"vi":"khoai tây","en":"potato","pron":"khwai tay","ex":{"vi":"Tôi thích khoai tây chiên.","en":"I like French fries."}},
+        {"vi":"hành","en":"onion; scallion","pron":"haing","ex":{"vi":"Phở có nhiều hành.","en":"Pho has a lot of scallions."}},
+        {"vi":"ngô","en":"corn","pron":"ngoh","ex":{"vi":"Ngô nướng rất thơm.","en":"Grilled corn smells great."},"note":"South: \"bắp\"."},
+        {"vi":"nấm","en":"mushroom","pron":"nuhm","ex":{"vi":"Tôi không thích nấm.","en":"I don't like mushrooms."}},
+        {"vi":"xào","en":"to stir-fry","pron":"sow","ex":{"vi":"Mẹ xào rau cho bữa tối.","en":"Mom stir-fries vegetables for dinner."}},
+        {"vi":"chiên","en":"to fry","pron":"chee-uhn","ex":{"vi":"Cơm chiên này rất ngon.","en":"This fried rice is very good."},"note":"North also: \"rán\"."},
+        {"vi":"nướng","en":"to grill","pron":"neu-uhng","ex":{"vi":"Thịt nướng thơm quá.","en":"The grilled meat smells great."}},
+        {"vi":"luộc","en":"to boil","pron":"loo-uhk","ex":{"vi":"Tôi thích ăn rau luộc.","en":"I like boiled vegetables."}},
+        {"vi":"gỏi cuốn","en":"fresh spring roll","pron":"goy koo-uhn","ex":{"vi":"Gỏi cuốn có tôm và rau.","en":"Fresh spring rolls have shrimp and vegetables."},"note":"North also: \"nem cuốn\"."},
+        {"vi":"nem rán","en":"fried spring roll","pron":"nem zahn","ex":{"vi":"Nem rán là món ăn ngày Tết ở miền Bắc.","en":"Fried spring rolls are a Tet dish in the North."},"note":"South: \"chả giò\"."}
+      ]
+    }
+  ]
+}
